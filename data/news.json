@@ -1,21 +1,896 @@
 {
   "source": "Google News RSS + site-filtered sources",
   "query": "Taiwan + China + Lai Ching-te + William Lai",
-  "updated_at": "2026-12-21T18:48:11.182760Z",
-  "article_count": 199,
+  "updated_at": "2026-12-22T01:18:05.131077Z",
+  "article_count": 251,
   "articles": [
     {
+      "source": "BNN Bloomberg",
+      "title": "What does the Canada Deposit Insurance Corporation actually cover? Here’s what experts say - BNN Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNcjBDTU0wOTE4VHNzUTZpa18zbDNTRGl2eWlqNGYyWFFPRzBUZ18xQl80MkI0V0RFdlB4ZzhkZ2NXLTdwTFNEbWFKR1VlcUtuYW1UclVVU1BTWGNuTlBmMWljR0o1ZTRkY3haU1hmZHRjcGQ2RG1UcUZSRUVhM3JaNUlnLXl5T3dDcnF6MUFrSkF3ZXExdzFRNEhwa3RuemdrYjJuLTJSYkJwa1dsamNiVzlQNWxteTdySFdYd1FEb19ub2p3LU5HR1RCVG5DUU5sQ0ZqUk16STVxNTZmZGkxRC1sTVBtX040WXhn?oc=5",
+      "published": "2026-12-22T01:09:00",
+      "date": "2026-12-22"
+    },
+    {
       "source": "CTV News",
-      "title": "Missing 3-year-old Massachusetts girl believed to be dead; Haverhill mother now facing charges - CTV News",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQWMwWFJXdS1CYkVHMW52bFFUM1FuUlNseThJa1FvZTNoZ1BWZ0pJSVZmM01Wdm5DWUk4NWtuQzFDWURlNVF4Y1RzbWNfUkNjRi1reEYyVkVaTVhUT3F0U2FMY3dmVDAxMGUzSGd5bjdxMWVPSWxXSWdJSnFnM1owWHlrSHRyOU8wVzI4TDVCa1B0N0NFNVVfa3M4X0lPMnZoQ1V5NHF3RlV1cnpBR3hIbl9pYURxVHRDRTZQRnkycG5Ba0Y4MWhuR29YWQ?oc=5",
-      "published": "2026-12-21T18:37:06",
+      "title": "Ridge Meadows Hospital saw close to 90 days of maternity diversions in 2026, another is underway - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQjFZVklCYTJ0TDlZMlI0U2x6cm02ai1tM3BCVmxWVHZyUXJILXJiYl9jMThIQkxncDhMTzhURFpBamZSX0t3V1doWVVwZDB0RG9QM29nbnpiRk1MVW02ZjJwMmQzc2x6SElIVHNnZFI3OXpkMUUyeTNHVWZWektaQVREMTJQRlNENkNrZlM3T2hyb0l0U2s1RTVkV1JQODZNc3FjaGE3M0hwNEpZdDhlVFZTcEVqbVdibXBqcTVhWHk1T19LWTNZWDhZUGotdWc0NEZZ?oc=5",
+      "published": "2026-12-22T01:07:00",
+      "date": "2026-12-22"
+    },
+    {
+      "source": "CityNews",
+      "title": "14-year-old Calgary boy dies in B.C. mountain avalanche - CityNews Montreal",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSHJEMGZXRUx2MlY4X1VVQzZRLUlZeExBS2hrMTVpNDB6X0dPNzFWZDlYNlFGTWs2UldGdkVJamduYWhlWVA5TWxvZ3MtWWNUNmZPMFFYck8xWUIxajFUN05BV25ZSnVLQWNMVDVBR0JWRC00eHR1d1l4MzRzXzZKQzBEbjYtMjZDSkU3YzJOMFRhNXF1OVFDQUF1OUpqSDJmOS1R?oc=5",
+      "published": "2026-12-22T01:06:00",
+      "date": "2026-12-22"
+    },
+    {
+      "source": "CTV News",
+      "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027 - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObjI3U3E5QWNISS1rSERmY1ZlMTNLc3Z6T2pJLTVJdzdSLTQtUVJPREtUaTFpTzV3endMZWFjekNZMGlzRGw0bEotSzk2VzE1bzZHYUp2S3ctaDVyQ21xUkhnYnRpOWltY0t1eUpFdDFWLWtQMEhGVkdVZHRHeE0wOVlvWnk1SzZJWG9oOUpPaWZ5TTN2SkFiY0xkNURVYXhOY2lFOGV1ZUV1aktXaGV0ZnlHcXhEZw?oc=5",
+      "published": "2026-12-22T01:02:00",
+      "date": "2026-12-22"
+    },
+    {
+      "source": "The Globe and Mail",
+      "title": "China Sunshine Paper Agrees to Conditionally Sell Target Group Based on US$47.8 Million Enterprise Value - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOaEhidEJtYVl5b25YZFRZYkx6NFA3QWp3bFFlbE4zaEpFS1BKNjFPbTVqNDdrTkRYTVpuQl9tdHE4WGFKNEQ5ektPTmtPbks4ZjJOcVFzZmZlU05QbUVId2JXTFpIb3JhQVJwYnJrYndlbVpQMFlpckVRMVZUNXdBcnpCdS1vUGZ0NUw4NV9lQ1k5NFR6NHIzdC1zaDBvdG9odV9LcHFWQTkyUU1EVGJsN0MzYTJaMzI3X0d0S2w1WTg3Wi1NejBJQWdqelBLX3NIZ3JiUmoyeER1TFEzZjlnTVo1S01zQ01qaFB1VVJlR0xkUmxqTFJEVThOM0lyWHgxUldVSVY0OTFDeHdZYUFReER3?oc=5",
+      "published": "2026-12-22T01:01:52",
+      "date": "2026-12-22"
+    },
+    {
+      "source": "Global News",
+      "title": "Calgarians dig out after winter storm blankets city - Global News",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOEY0d1o1d3JSRE9pQ2ZCa3JqT3VWR00zbG54SC1ZSnQzbXVIUmwtU2lNempOcXBiQm5Dd2pvR0pBSlU0Wld5NXBMMkROcFE4RHRpREJ1RUR2YnFsQkNsdkYzS0htci10OXFNZGd0U2wzb3JhVS1BMnhCWnpjMEQtcEVmWV9VcGRvczRfUkE1czBqN3hiSlE?oc=5",
+      "published": "2026-12-22T00:55:09",
+      "date": "2026-12-22"
+    },
+    {
+      "source": "Global News",
+      "title": "Global News at 6 Montreal: Dec. 21 - Global News",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1DR3VfdlRodkVxNF9MVmJvdEpsU19makI2TFMzMHMzZ3ZGRDExZllvN0t2SmFVX1BSM212clBnSllhLTluY2ttQ2JRbnRwSGFyRkxoeHY1dWdpc0RJX1Q5SXowbkp5dmRScWxHSExFSE9PR3YxNzFiSlZ3dHM?oc=5",
+      "published": "2026-12-22T00:49:30",
+      "date": "2026-12-22"
+    },
+    {
+      "source": "Global News",
+      "title": "Construction continues on Calgary’s Scotia Place - Global News",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVmdHeF9IZFpYcGVtakNteG82ZmhDMkVIZ1dUb1M3TEpaSjFvOVpXY1pOaG1sV1Nrd1NWbjZSX1FNQkZkR3Z5WnFlSlJRblBUaGtqV3lLQzBRaTRsNngtZG9CWEZjYlVQREZOLUJydjNxWHd2UkZrdkRFNnZTYXNqMENmQ2tSNl9FSG9rTmZ5TG8?oc=5",
+      "published": "2026-12-22T00:49:00",
+      "date": "2026-12-22"
+    },
+    {
+      "source": "Global News",
+      "title": "Global News at 5:30 Durham: Dec. 21 - Global News",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1DODlGdzRMX0VwVk9Kcm5XQi05NDJ2cDNMbzZNYWZLMDJKcnd5QjFHdzVHdFNCRjBwMzZuNUxJSWg5X3VHRVZxTm1talViazNyRmFObDE2c2xMNW05ZGtZckwzcXQ0bzYtenJzeVpXWlp2RDM4cW5LRXlR?oc=5",
+      "published": "2026-12-22T00:47:05",
+      "date": "2026-12-22"
+    },
+    {
+      "source": "Global News",
+      "title": "Holiday travel in full swing at YYC International - Global News",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPM2E4X01SbnNfUnA0RTd4YV9qbl8zRDR4UkdVT1lxQ2tqdUprS2k3U3RBSVRLZjBJaVBKdURHRzdPMHNLRnZITlpnNUExV0c2Q21RNndYSlFOaHVnRTIwaktHZGxnTlJnT1hBUzBYT0Q0N1FNVkREb3BjRmRnXzhnY0tLUTNoYktONDZZVU90SEQ?oc=5",
+      "published": "2026-12-22T00:44:52",
+      "date": "2026-12-22"
+    },
+    {
+      "source": "Global News",
+      "title": "Wab Kinew year in review: Part 1 - Global News",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8xSFJLVWFxRUF5eVI4bXhXdGNSazRsRmU0SFlIUkpZakhvVjg3a2NoNHhJcHR6VEtBQTA4cng0M1Z2M2pkOTNjZ2dyVEVTcWxBejBzazBuWGwxT2xGLUVPbUNKM0JJeG1DVURoaG9iWHhjNEZzQWxFaA?oc=5",
+      "published": "2026-12-22T00:40:20",
+      "date": "2026-12-22"
+    },
+    {
+      "source": "Global News",
+      "title": "White Christmas likely across the Okanagan - Global News",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSXFJT2hyRm9RWC0xMnhyR3ZuelBfUGFkd2ZMM05INHJ0Y0RTOTBxb01Ya09JcDF1d3F6TGowdDNZLXpvU2lYZ2F6bFc5cUJJU2hkNTIwWVV1UFlwUGhjaU1ocVE4X1lNMi15UHdjX29zVmcwQ0FraFJqMGctelVzSXB2dlpuTDg?oc=5",
+      "published": "2026-12-22T00:32:58",
+      "date": "2026-12-22"
+    },
+    {
+      "source": "Global News",
+      "title": "Lowndes inquest verdict comes back - Global News",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9DUVFFRlhjNWZyXzlxclBvcXc1MmhGa0FoVmZCb2t1RWl3OVlEYnZaMnVPLVAwWUhHMlMxT016R2V3b2dJWC1GR2N2QWltOWYxbFZ4OWVZYm41cHBFMU5hN2lNSFFPaGFfSkNlWnU0a3NXdjVESVZTMkpwWVA?oc=5",
+      "published": "2026-12-22T00:31:59",
+      "date": "2026-12-22"
+    },
+    {
+      "source": "Global News",
+      "title": "High avalanche danger forecasted for parts of Alberta - Global News",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVjJqMDhIZ0tIcjZ4VXEwN3pKalZRYWNtVXJfc2ZsTDhRX3VWcW11czJRcXFkN2xncm9PTTJORXdfbFlQN2gwcm54NWMza1luenozRzNqZkxCS0tpdU9HOTZ6UHFFMU1ua3V0eUlfREdmUF9fUlVIOVFhMk9Ial9Eakh2TXhrX0M3XzFwQTAtNEpZdUViY18zag?oc=5",
+      "published": "2026-12-22T00:31:36",
+      "date": "2026-12-22"
+    },
+    {
+      "source": "The Globe and Mail",
+      "title": "Samsung and TSMC Just Shared Great News for This Top Semiconductor Stock - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPLTlfdVFLNzk3SXBFT041RW1TdVZKMFBjNEZLd0xkS0ozRDlwMGc0YlVPSENfQ2ZOa2hmalMzV1V3aUEybmt4X2lFMHVjU09USHdEWEtiUHB6bE52ZDdKWmFlbXBLaWozOXBXTVZUNUVlZzIzVmMwZF9vV3I4eVpYcXJlV3FQM25EMHFKYnRwclo0Zko0Vy1oTE1UdDc0V21uR0o2SDVYZ0JVN21Ob0xIbHdoU3dmR1VVSm9qTnY5WU8xcV9mNHRpMjNLXy1STXNGMmpNN2VodmlBOVVIdTRjR0ZlNWt2ZWRIZ3h2ZVFEWVY?oc=5",
+      "published": "2026-12-22T00:30:09",
+      "date": "2026-12-22"
+    },
+    {
+      "source": "Global News",
+      "title": "Manitoba NDP polling well before election year - Global News",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPejI0Z29XdlZnc2d4NVpGb0hNYTkwLUdtVTVfUi1VSHVXa212Q3VLeG5kY1lpc2JIcWxfMUp0QVdHQUIybGdmSkxCTmlzd1V1Vjl2ZWoySVNFcVRRRklTX29aOS1EajBFMFFrMTBiZ2xVNVlYbll2S3VnWU1CczVCZVI5alpNRzhIVzRCdQ?oc=5",
+      "published": "2026-12-22T00:28:03",
+      "date": "2026-12-22"
+    },
+    {
+      "source": "Global News",
+      "title": "DFO steelhead controversy - Global News",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE53SmdxLTlPaGlneE5WVk96blROcXp6SDBxZkVDdUxjOWJSdkNKem9FSk5HcW4tTXJhQ1Ayek9jRGpqN3VDVGgtRkoxSURpSXVNLUJENGR4b2tZSTZYV1lUaGFrR0dNVExJc3BlZmxLZlE?oc=5",
+      "published": "2026-12-22T00:26:02",
+      "date": "2026-12-22"
+    },
+    {
+      "source": "Global News",
+      "title": "3-year sentence for impaired driver of fatal 2025 Leduc County crash - Global News",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSkI5WFFhX0d0NFUtNF9SZWNhY2REeVh0bkFPM0ZKUUg0TVZJMnU3ZXdCeVFmSzZhWlZEbURFRUMtSF9DNUVSNnU2cW5hckhVaTJ5cWdKc2hFekhhN0l5SGZLTnhXQXFhdTJvQUUyTHBUdWQ2ZERpZENZWmdHT2tpMEROLWRST0pGNmx3LXRkVGlwU0NteW5GdDJEVHcwcGpTTncySG9VSXYydw?oc=5",
+      "published": "2026-12-22T00:25:59",
+      "date": "2026-12-22"
+    },
+    {
+      "source": "Global News",
+      "title": "Motorcyclists worried insurance rates could double under Alberta’s new ‘care-first’ model - Global News",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSkR1aXVvTHBmSlBxckNhQzdqaDRxTXZkSDJKTkhrNXJHYy1zMWlwZGQ1S3ZfNWtjY2EzMGtQQTVieG9ick1qUXVzOEF4Z21wSlNTcmxIdEpiSy1ZTThnSXRFTmtoOEdwS241T2JWNnR6bVd1SUozNW5DREh3aUQwbmRqbnc2ekJrM1BsMnJBOXpnbnk1bWlHdEV1UU1BSGozSFNMSnpfRDdMS0paaTlPWk9NWjl6bW81QlVIR3FwRzBKUQ?oc=5",
+      "published": "2026-12-22T00:25:47",
+      "date": "2026-12-22"
+    },
+    {
+      "source": "Global News",
+      "title": "Can Man Dan’s Christmas charity drive kicks off for Edmonton’s Food Bank - Global News",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbVlMQ1hqUEhuNk9jTWdEQktYRGVITnl1b2haWld6UDQ4ZVlkOXlxaDl3SHpPU2xWZUFweFNINW8wVmNIeVpqLTNQN3BObXZKU2RMWDlOZkt0M0ExUEJzSmZzdFZuSUFNTUVmaC1xYWFPSFlVWDh6VjJ6d250WVl4U2ZKaWNGWk5CemtvOGZ1bzJ5MFJTWTR3d0VPOEFTQ3hFZ0dyYlNMM3U0MEVh?oc=5",
+      "published": "2026-12-22T00:25:36",
+      "date": "2026-12-22"
+    },
+    {
+      "source": "CTV News",
+      "title": "U.S. approves sale of 16 Black Hawk helicopters to Canada in $1.8 billion package - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQd09kTEswZWQzR0NzX1FHWkY4dFAxdjdRSFBxQkttdzc5dlQ5Rnlyck9jQmtFSEZxSEptMTdTamZmcE5KSmNsUVFiTTVmdGZvLWRmM2JMamNMdVpNRjFhRjFGSEtxckpyTDlKRHJaSmtVY1dHR01rUTBwTmNlX2hWZFRKM09FM1RFc29JNHJRTjNTQ3U3cG5NZExneHVrWDA5U2FEU19vUmFON3NvOUhQcnNuNlpjVFlLbHc?oc=5",
+      "published": "2026-12-22T00:25:00",
+      "date": "2026-12-22"
+    },
+    {
+      "source": "CityNews",
+      "title": "Calgary Fire Department put out garage blaze at NW home, two vehicles destroyed - CityNews Calgary",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQd0RtX0R2M19fWXo2NHM3WTNYQU05bXVBMjRaaHBYUlM4ODdUbHpvcXpQWEI1eG5yalZsQTFVbUpsYTJnemlLeXB4bHlacjQ5QWdZYWVqMUJBOGpESkV1T2xHNlU5N3VBdkVURHdHcEZiYldueDhiZTBaODhNYWF5NVNKVUtQM043ek82TVV1N281YkNybkFSa1BSZGs2Mnd1LVp3cDVZbnQycVpxdW56Uk5FZnVSdHlpcWFVLUlub1IyUQ?oc=5",
+      "published": "2026-12-22T00:18:40",
+      "date": "2026-12-22"
+    },
+    {
+      "source": "CityNews",
+      "title": "Alberta man arrested for allegedly misappropriating over $10M in investor funds - CityNews Calgary",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTmFsUlEwQUwxaEo1SnlINWNkdlVwdVRHcTBHLWRxZmxLZjZBNG5ISnR0dktlQTYwUnhZellyRl80Mks4YjZTRnlpVDB0WHZvN0gxVDVKUzB1T01qLTVEcGFKOXh5S2VONTg2N2hhSmJIV0tSWWpHSEFLWGplaWxIclg3dW04S1VBaXhyLXRXTU5GVmMyZExoSkJ2RnZ0aVNhT1NzSHg3R2xvWUpSRmdsbGhweHZLcl9GUGJwRXJSVlh0Zw?oc=5",
+      "published": "2026-12-22T00:18:39",
+      "date": "2026-12-22"
+    },
+    {
+      "source": "Global News",
+      "title": "Palestinian family prevented from celebrating Christmas by Israeli settlers in West Bank - Global News",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOY1lub1EyM2V4RDFuTTRCNTVxYloxcE5LZzJlWmNTUTB6WEVXT21qQkI4V2lyUXNaZF9aNjdWQ2pNS01LWlRCN3RpNkd3SjV3RzJjT3pTWFJGNy1zT1p4ZEozclpYaGhIYzZpZTc0YzNoQWtKQ0FsOXhuVEdrVVVyY1BmbGVDSHZqZEwwTjZ6a0J5MDNnSUlyZG5xWk1WTW9kSUZKRXFxWUNyV3FlVWZuNEFXdmVSXzhnYXdlQ1BwMll5R3Yy?oc=5",
+      "published": "2026-12-22T00:17:51",
+      "date": "2026-12-22"
+    },
+    {
+      "source": "Global News",
+      "title": "Global News at 6 New Brunswick: Dec. 21 - Global News",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQekxNOWtoeEFYTk5hcUs0M2JWNHV4ZWQ1RUtLVUtiQllEUFNSN3FETEdzbHVMWTc3ZDFHMXJGMkppOTBodnRydmR0UWhyWFlaNnJCS0JFWkF5LXh1ZmRfTzJWMDZaTlVJVXZUcHlmbVVTd1REMnpGc09kUUxMYXVzZmN2aw?oc=5",
+      "published": "2026-12-22T00:14:39",
+      "date": "2026-12-22"
+    },
+    {
+      "source": "Global News",
+      "title": "Push to keep the Whitecaps in Vancouver - Global News",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQUt4NzkyeTFTUlpjdWFKaF9iMlMtRmFOUFJ1cXRuSlVvaDctQlhBUTl4ZkpWa1o1TkE4OUktamFHMV81OTg0NzBhMDNtYmNRYXJuT2t3Sk80VTl2S2ppYllidGdVaWF6Nm1LRF9iNjAwMU44MEhtVDluMWtVMlZwWldLQQ?oc=5",
+      "published": "2026-12-22T00:14:28",
+      "date": "2026-12-22"
+    },
+    {
+      "source": "Global News",
+      "title": "Global News at 6 Halifax: Dec. 21 - Global News",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ycEt0NXUtVUh2ZnBLQTdIR1A1dTgxT0l1dUNIMklaSHQzNEtEVXNXNW5LRFd0M085UjIwOGhIblhoaXA3R25Ed2pxN1diM1RLQUMzU0dkakRKSXpCUWkyQnhVOWJYUE5hUXNIMXU1bnVvZnFhb05LLV9GVQ?oc=5",
+      "published": "2026-12-22T00:11:33",
+      "date": "2026-12-22"
+    },
+    {
+      "source": "The Globe and Mail",
+      "title": "Carnival Earnings Call: Record Q4 FY2026, Strong Outlook - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRjFMMmNfT0pTcjEwN3N6c2k5cEZBTWRzcndiNHFrRU43Vl8xS2VMdDJsSGQ4UVZaNFJGWlpOMkpvLVFwdkhaMUxsNTVuT2dNZUpuLWthLW85NG9nOWhXM0lZTGpmQTlWSXU4VVhsQ3g0SW8yN0VBel93NDVINHpXMmFucWhHVWg1VXVQUE0tb01QMzVaRUVKR01uWDE0MzRwOEpjRk5NREJaSXJfbVRJSWduLVA1M1YtR0p0VkUwTTQ1a0VrVzZyWUxPRGE1VnU3SnlSZlJUSQ?oc=5",
+      "published": "2026-12-22T00:10:06",
+      "date": "2026-12-22"
+    },
+    {
+      "source": "CityNews",
+      "title": "CDIC apologizes for ill-timed warning on cyberattacks - CityNews Halifax",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNN29iTFR5bC1tcnZ5RjAtdkJYVk9hUGtjTDdINXFoVFdxcVZIM0NFQS1mNGplUnE5Z0hoWUVBaWdpcl85TTN5dHN1VzN5dGk0RkQ5Wk5pU0dXb2N2Vkcyakxtc0VZNFVFZ0RjdkVpVlFlRzVLRlJjMktUWjhYbnFyYVNXTXd3YkdvNlRaazhOR29tS2VzcVJfUEY2ZTZCdmVa?oc=5",
+      "published": "2026-12-22T00:04:34",
+      "date": "2026-12-22"
+    },
+    {
+      "source": "The Globe and Mail",
+      "title": "Will Bitcoin and XRP Holders Have to Move Their Coins for Quantum Security? - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPS2pxeDJsZWRtSXNxTTMwWnA4LUZNTDNBSHRqdENfclUzcHFEN09oV2Q5Rk1mVzRGWWhDQWFMREZjcVJURjI0MDBSWmE0bXNOcG9CekZuLUJBQUxxcG5ZLU1YRi16NndVNnp6NTRYZDg2V3ZSdURKQ1AxS1pnWXh5Y0daR2UybnhPZmcyTGY2cmhtYUhpc0U3enZ0Z1EyTGxsSnZELTVVWFlyVWI1aEk5bTZqem5xTjdOa2R2QzNlT3hFNG92TG9hVXJjUm9uNUpJdC16NzBSVERneW0wNFpmbHNqMV8xbWwxSWxBM25pNUs?oc=5",
+      "published": "2026-12-22T00:00:57",
+      "date": "2026-12-22"
+    },
+    {
+      "source": "Global News",
+      "title": "Holiday lights and fight at Candy Cane Lane in Kelowna - Global News",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN1h6WFdHT3ZoVm5jM243R2R4NHVlR0N2UE8xeWlCMjZrX0x0U1RRcXl2Ny1VdTByM0p2N2U3TEJ4YnpEaVczS3NMUENDSnNycHJrb2FNRldYcG9iRmloNGJKdTgxY0pFanJxYzRjaTVNV3RnUk9VYjh3TzBMbTJLN1M2YzV5SV9HM2ZEMGJyRFpxd3V3ZnVF?oc=5",
+      "published": "2026-12-21T23:58:42",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "The Globe and Mail",
+      "title": "Why Mineralys Therapeutics Zoomed More Than 8% Higher Today - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWEpWMVlVSlkxZnowV3B4TUU5M2p1Yk9ENEpVNm5iSEgtZng3LUZyY3hlSjFGUE4xbnBNR1NxQ2F3dmRiQW1DXzBCQ1JTcERLNE5JS1JkV3AxUWwzeS1SVkItOVlLclgtajQtU0tFYXQzUFpsR0kzTTc1UGNpbVhkbzZVR3N3TzFjWnYxc3F1aEJ1QkhUeE1vMmY2WDdqNkM1SHVDclREVzNUbnVYVmUxdHE0bmRMZllKMjZQTjhXelF5anpvamdfdGxaLXItd2Q1ZC1lSExBbVp2bUVLaEE?oc=5",
+      "published": "2026-12-21T23:53:01",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "Global News",
+      "title": "Teenage boy arrested after woman, 40, shot dead at west Edmonton home - Global News",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb3lyZW5WM1ZZS3lxczdWck1TM2N6THN1OHg4VFZ2aFFjVHVDVmwxd0FzSUR0UEZWam4yNFN5cWNRZlhUTnB6NnJRWGNnNVlHMlFaakFmOEp5dExJQm1hemNxZ3RXVDdGWVl1aFRnaEc5TnVCWkk2djF0SmdJNlltVDY5clJFYjVkTjFGdzZKUHQwRWNWVXM5OTZJeHY0M1N4QlJFSTI2RGk?oc=5",
+      "published": "2026-12-21T23:52:43",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "CBC",
+      "title": "Why are racialized young men a focus for overdose prevention training in Edmonton? - CBC",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5VnY0aG4tbkNoQ3hHXzh3cWhqbEZ3emxqS3d1WkNNUlh1NzJDaklsMXIzSXFMRGlDdmNkTEdjdkRIbG9fRzRHZGNsNGVTbkt5U1hxSUtoakVhZw?oc=5",
+      "published": "2026-12-21T23:40:33",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "Global News",
+      "title": "Calgarians dig out after winter storm blankets city - Global News",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUjBfcXQ3ekVoWjgwY3NNVzNkclFBWjY0bW93cjF2cjVjbDRVS2ZSdXN6NEEzekNFbHpCNnFCWmFnRFVIdEpFeGZ6UmRUZjdkUWFFbjM3YktsclJQQklOaXhncWJRYlRnbHVDcUUzUlNFR0hoSXRtSjdyVmVkYkQ1QWt0NzZjRnF5TVd6VmYyX3NvRWs?oc=5",
+      "published": "2026-12-21T23:39:37",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "Global News",
+      "title": "Construction continues on Calgary’s Scotia Place - Global News",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPS0wwN2JIRHI2ZVI2SWtUWGlQWS1PM3lBZF9HNnl3aTFWOUx1cWN3cUNJWWQycUp1aW9zM1hmaWhxZEI2Zl9tVXhqOENLN3F6YktRX3ZmMDVSdlJRamUwc2tESktiN2xfZEpxYzRIcnBZdGl3ZUI5UXZfQWtuS3dWMGRISG5qX2FLdnNoRHBB?oc=5",
+      "published": "2026-12-21T23:38:18",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "Global News",
+      "title": "High avalanche danger forecasted for parts of Alberta - Global News",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZ2lhNFRmMXlPdHJ6M01ReVFmLWE1TnpjWWQyNV9ocVFMYzFyYkxiYkpySndxT0pvRnFPWkVVQ2w1dDBzRnJMRkZ2Mm1qQzl2a241Y2NjZV9tcDEwcnh0Q0FWcDlycTR4NTg3OFAtWEE4V19YMnBFMFVMXzh0TkJHN0xJbXhHSGpTQ25CckoyZU80T0ZyZlE?oc=5",
+      "published": "2026-12-21T23:37:00",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "Global News",
+      "title": "Treacherous conditions from heavy snowfall triggers QEII tow ban - Global News",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbTJqTWFyUkRzeHU1SzFHUU1XOE1VYWNEaTNYa19vM1djcVBuckpScWl0NFpEbUVXdzhwcFRJd1R4UE5VMVNVdVVhS0VlWW16WlF0akFFcjhWWlh0cUlEdVFST3dQZTV4RlJRSEZIQjFPYzBBTEItQnQwY3FqYmJhZ0hhZmFHWDFYOGV0WTdYTllpRU9aenJwZC1LSFhfallfaWJ5cQ?oc=5",
+      "published": "2026-12-21T23:35:03",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "The Globe and Mail",
+      "title": "With Services Growth Slowing, Apple Is Capping Free Siri AI Usage to Push iCloud+ Upgrades. Will It Pay Off? - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPQkNqNkgwYVl2NXI3Qllab0J1SDZXNEUwdmJ1b1hVNW03bjdJbWIxeDBybmJKWXZ6Mm8wemdsOXBsS203MC0tU0hHUFNyQzJ2bmlGRGNHQmtKRGFEOVNrMUxQMGM2MWVoZERwNEpQM3V4d3B4dm1NUmdNVEF0WEZabl9WQXlzQV9QVU5FZnJCaGpzbHFTRVpRZ09XNW13RzRicFlnR05qVGRUQmlBdlpGdWtSVm1LNlRLSVhNQmJOd2I0Uy1LWHIwZFFUTm1fd0o2VktyRV9KNVc5NnA2MDZWOVU1WXRPTmtOZkdJZXBpZk54aEFMZDNDYk1Ba2tsVU5ibkQzdHRVZV96bko5R19hSVQ5R0dROFpMamtr?oc=5",
+      "published": "2026-12-21T23:29:21",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "Global News",
+      "title": "Saskatoon family rebuilding after devastating house fire - Global News",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZmk1Z1ZZeVgtNWdfLWt6MzBTYlBUQmxpS3UwZFR4QUxKLVB3Y2k1ejJYcVI2QVM0V0RYYjNReEY1SU1uTzRxVkZXS1FIWUdiZHFyVGRleHdwbFdxaTM0Snpxc2lHMW5kSFVaUy1GRWFNNDlZZHdIemZ0ZjRtNS1TZW9ZMFcyQ2h5RTFMNFFMR0RBc09WV1NhNkhR?oc=5",
+      "published": "2026-12-21T23:24:37",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "Global News",
+      "title": "Universities taking precautions against cyberattacks - Global News",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVkRNOFpNdHJqOS1XZzJnaFJwdUZMYk1HVWw3UVZoTE1kYkItNEVReTY5OFlleExQbFpZRkdmUnIyckg4clNFeUpVaklxZkxZMW50cmJ6LTE3VEdtcXZHSlYtbkN3aUp0eEhseFdGdDgxZ2FWU3UzU28yX3ItSER1aFBmYTI0aG1HTXdPcnBLc0ItMGY0?oc=5",
+      "published": "2026-12-21T23:23:50",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "CTV News",
+      "title": "Alberta’s government introducing new food safety standards - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRzFsVTA2ellkcngtV1VjN2o3SGh0OU02Y1FLTVVyUUN2dWhvQS1kSTUwSU4xeVByZlg5dGRoRGs3NUExZjFKdVNTZ1BYS1pSNDFNRzJEMTdVNnNiREgyNlFidzMzTi1idGM4R1pJVEVmWUtJNzRNek1QV0pmNHYtakYtRWRlaDM4SjI4aDh0N0kxR1E4MTlmOEl5OERfQQ?oc=5",
+      "published": "2026-12-21T23:21:42",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "CTV News",
+      "title": "Special mediators appointed for bargaining talks between province, CUPE 5430 - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQ282Z3J6am5neUdlTmp5a2hfekc1S2NjbFBVc0Q4QmVIa1Y0TUlvTnZ6OUdyeWRMdHJ1OFlmdmVDWXJ4Z1cxZFVKZ0wyUldIc0xMd2NLaUJpTjRGYTltejZxSjZHODB2U3phT3RKSmhzUkhhRGVEZDB5UUlkcTljNF8zVk5DZmtOZ0lidXlJVldnZy15eC1jTGx2d2I3RzlBVDZ3Z1ZERTVqSlNHNl9MQi0zRXQ?oc=5",
+      "published": "2026-12-21T23:20:36",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "Global News",
+      "title": "A year in review with Regina’s mayor - Global News",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByN3B3cWFHN3JjWnZUeXl3YVM1YVJwODFRNG03THpYZzBLOUc5elEwUmxJTFBPNkFta240QU9xTzNKRkYxX2FrekdxZExvV1AyZXNMT0xsME9jbnNfQ0JJdmRMTl9oMmtYTFc5cmpXOHV0TGpoT1NzZjJNMDZ2UQ?oc=5",
+      "published": "2026-12-21T23:09:42",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "The Globe and Mail",
+      "title": "The Pentagon's Ban on Chinese Rare-Earth Magnets Starts Jan. 1. Here's the Stock With the Most to Gain -- and It's Down About 80%. - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNYktZcFpyQVByUUZzSnZESGxnZ21GX1lZM0VPQTJQOUl2THNMcTVMLUlVYkNmNkxYQ3Q3cEh1Z0E2c0NqYzdCb1VfOGZHZkRSMnRpS0NRTFBYd3NKWWc0T2VVNWtzd25WdUR5dGNZaEhfVm80aHRLdmlwUnYwRlBPZUhIa0V3bjJ1MnZsMENZWE9wTnZqNmdzSFVJNmtsSGV5T2RJaW1kSjFHSVpINkFqYzdRalhqVzF6ZTRtMkIwSUtxV3ljTEpCaWRiRFNOMDhyRTEyWHZrMnhBMlJ4NndpVjA0ZWRLbFZjQ3d4SXpDM0hCbllYX1dnWkJEeHQyN0gtM3N1VmdET2dxb0JFcmd3ZElLN3pheEFISTlVanBWV3ZWWlZaOHVnNGNn?oc=5",
+      "published": "2026-12-21T22:59:23",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "Global News",
+      "title": "Christmas lights for mental health - Global News",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBjTXJvUWFPd1liR0QwaldRdG1zaDQ0OXpPZTJPOU9feE9LNHBQYmJCQ09EazhMS0Z6OUxjd1RlUmRCR1o5NjhuV0RJRTFLTzFDbFhSa0s5emFscnJuUjJQWlQ0OFpDN1llbThfRUQ4bjBydGlLUHN3N0dqZ3Y?oc=5",
+      "published": "2026-12-21T22:58:37",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "CityNews",
+      "title": "Another Trump tariff deadline is quickly approaching - CityNews Kitchener",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVnVqYW85VXN0dko5WVVXMjlUMHRTcTFKTGduOXFqcWxSbnJOM2E5OVRmR29PZ3VpSlVOcFJibkZjbjJBcktVVDBjWngyak1BSkJTSUVpMWZpNFV5N0F0RGVBSTA4QnBZNXBoUDJPNUFiSGo0X1VDVWVzbjJQSUJBMHVDZkxqMU5ZMVNDazJrWnRoMVNuZXVKZWpHdHQ4YTZlb1E?oc=5",
+      "published": "2026-12-21T22:58:00",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "Global News",
+      "title": "Toronto’s Fire Chief urges federal government action on lithium ion batteries - Global News",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLWp1a0NRYWo1VHRyUnFxY2FhUk5JZ3ZmQWVRdC1TS20tU1A3MHlERVpnZkxUYUo2QWJGcjZsbm9ybXk0YzN5ZHB2SGZkWkM4VURwTTkwN25yc21xdUtmMVU0Z0xqVDFoUmxuSkQyV1g4WVVNOWdUaGUxdlRhbFF0Yk9jeF8tRUR2UmhyU3dqN2pfNWlpMVhNZDE0MzJqMDF5OFZLMTNpRENMS0FXVTRVZ2prNkQ?oc=5",
+      "published": "2026-12-21T22:56:43",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "Global News",
+      "title": "Christmas hampers help families in Halifax this holiday season - Global News",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOTU5MG9DdGs2U3pwdFdUN3RYclFoVW5nN1pfT1RsY2RZRkxROHRSaEtQdXNabVJpbXNyWXhBSmFWWmloR281V1Npd0RNektxN1pmdkdJUkYyNzE3Z2RTNDdtcUs4Um1pQmlGTnR2ZDlSUEYxbTJaMHMtZXF3YW80a0FzU3p1dEdIVXFGX0FqNzRhdkN1UGxmc0pXNGJMbnp3UEE?oc=5",
+      "published": "2026-12-21T22:50:37",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "Global News",
+      "title": "Global Player - Global News",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcFBXS0ZENzVUcHIxSEZlaG1CbTlZNWhVQXFDR1k4QmFPRWN4S1VRRmRxVnFwR180enBrNjFQVnRudVN6OVFaWHJmQTZsMURraHg4Ukk0UzBCdktKQnRsX0kyTmREdGVYYVp6MW1EWmF1c0VIRUdmXy1ZbjBKYUFzVmtBX3RUUzh0WG5WZUdZYzNLYmxVUWJvX0hyZy1HVk1wWlY5bGJzY2NsMUllNm9kVnZYZm55cXN5NkVEalpSTFdlZw?oc=5",
+      "published": "2026-12-21T22:49:53",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "Global News",
+      "title": "N.B. fishermen taking on more debt due to inflation - Global News",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTmlqTFJLZ0dXUWZfdWVzVzFlenBCQ3YyQ2N5RVR1VWdCWHc1dEItOFc0VkNac280RjctVkphWi1CLWRRa3ZuV3BQY3cwbC1wUF9EWWJvQS1CdDZiR3gtMXZHb1Jta0gyNmF0ajRZM09ORTVWYnE3VjdjaFVXNWtmbktNV2lGSUpYTHE5RV9WSXhMUQ?oc=5",
+      "published": "2026-12-21T22:46:21",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "The Globe and Mail",
+      "title": "Zacks Investment Ideas feature highlights: Micro and Apple - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTDU3blR5T0F2M1pjRWswTE5RdjZlejFYWHpsa0o3Q3F6LXlTNDBmTmE2QUM4VXA5dEtoQkR6eTBERWpTdTZwelI5U0tTamJjSk1aSERONW1LRWN0VHJSX0IzUzd6UEZHTWNEUnRxWk1LOGNNUXd0QVNtR3NqeG1aZ2JWSWJQT1FqRXRCNzBZajhQUHhGbHBFa2NDX2NXdndVOFdxY0dwRkRfdng3Qm9JN0hGaFJFUzV0aXlMTEFQMXZwNUhZbExfcGp2enJ1UmZ1b1o3WV9Oek1XdmhT?oc=5",
+      "published": "2026-12-21T22:44:33",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "Global News",
+      "title": "A white Christmas after all - Global News",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5wSXI5R1hXVEdxbzRJOGsxUlJDQmRKV1ZoNWtxT3h6YUJfbUtQZUFWN3FxZWNQRUV1QkpZSUlETmpqWHNLZVVIWDVuRzhWb1pwUGtSYWh4TGU0QVNxY2hISkRNN3pBVG51NHVTMC1UdnJxcXM?oc=5",
+      "published": "2026-12-21T22:43:40",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "Global News",
+      "title": "More chronic wasting disease cases detected - Global News",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOEVTOW5Pc3dMaXp3SVB6bi1NbU05em10QjM1bngtUkhvY1Q0ci1YRGQzOXNhR1lxb0ZmcXY2OHEzMzNzbTNDS2ZUQnpvSVRQdTdfZU1mTG5SWm16NDJRV1h4cGtkRW5SWUFBdHdKTXg1bk1fcVdGajk4TjBXajcyLUVzTHhUSnhR?oc=5",
+      "published": "2026-12-21T22:40:56",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "BNN Bloomberg",
+      "title": "Cyber attacks: What is covered by the CDIC and what is covered by individual banks? - BNN Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONEVaTEpCQndIczFGRXhBaXVXU2tjYXczenBCMWV5RlA0Uk1wNTRLZVJfSGdDQ2xlWXNrRGNLcVd2U1RTZk02Z3QyZF9TUzVYajJHWUJpYUpFX3VzdVJvSDVmVDdvaU5sRWE5TklyOXdULVl3SUhTaWJYM0p4cEh5VnJJaWY3clYwN0F1cjdKNU5yNFVPSlZzTGFkTWVjaGdtWDU2MWRMMU82XzB5QTU5OHJKbkdFbGthRDIxNG9yZHNyTDNQdXRwRUNhd283YjhCRkVxbmhVWVZfS01L?oc=5",
+      "published": "2026-12-21T22:40:11",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "Global News",
+      "title": "Artists optimistic about federal tax credit on art-related income - Global News",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZ0VzWjAtZFM1QW5MekktVUpFc0c0Z1RaWEk2UEY4eE1lM2lMVG40d1NHMmI4SDB5UFN6aEk5cThyZTgtSkZKYXlnb1pxMUlNeWp5VHJpd1pGMEh3aXkzdE5qaU9hWEg1cTZiRzJDX25XMlhNQ3BZTC1EcThKT1ZKanFtYkhwbUZmdElrVDZNTDJERjBGOFBkTlNjeHNmSnhpNlZmTnBn?oc=5",
+      "published": "2026-12-21T22:38:46",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "Global News",
+      "title": "British husband sentenced to life for Joanne Young sexual abuse - Global News",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeFhYZjM5WTF3WTdIR2FqU3RZaHY3ZHVvd3ZMUXQ3TWU4QktFUk9zWGVJLVJoUERDN0R6TjZQNndZR2Y2WDdlejlnSVJXSDFVVnZxN2x5TGRpMU1zWU1GTG9hVXpnM3ptSzhiek5idU1na3BIeTBGcXFEd1NWNkNVZWxyUWo5QjN6WjFSblBvS0lIM29Yd1Q1N00xVjhkanhab3hj?oc=5",
+      "published": "2026-12-21T22:33:28",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "Global News",
+      "title": "Staying on track with fitness goals over the holidays - Global News",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLW5zbTRmMldaNUwtcDVTQTFVY2tPZkNILVlINElUc0haNzM3a2d0NmtrWmZuM1BLUVJMeFVXNXYtb1JlaFBNQmZHbVE5UU1ZbnRadXl5RGhIcU4wazNYMEJsQ2RhT1BqUURlcmh3VlFoRHRFUlpac2J4ZnBITEZuMFBuM2FJajQ0dHJlX3dXNU9wLWhXLUE?oc=5",
+      "published": "2026-12-21T22:28:41",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "Global News",
+      "title": "Lethbridge sees 10 cm of snow as new bus station helps keep riders dry - Global News",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLVdsS3RGZTlwV19XaWM3VDZuWEFJWXdaVnBoT2ZHR2QyOUZYTmw0STJZWm04Y0ZaMEpHbFltbHdGMWJ4UUVOdUNNbDN2cTI4MVhsTDJ6X0loc1J6STNMYTc0blZjVVh4a25ib01LUUJ6MFNoSGRQQ1pOUkMtM2dtQ2hzOGFFQTE2c2o5WjZiTklfVWFBSFI1dDZEeTRXMUxmZUdSTkVnSXhGOUFH?oc=5",
+      "published": "2026-12-21T22:25:54",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "CTV News",
+      "title": "Alberta town with break to significant water pipe no longer on alert - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSlJRX0ZwWTJ2MjJNa3VnT0lWNTQ4WUN4VmhLQkJXTWJmenJ1TFlMMHRsZkpGc3p5N1JFRHZTRjhvZERGZmttVHRZTEdCUzAwQnhLMHZXRlU4dUdsOHlCSFlfUVQ3Sm1VXzBWa29BZS16VjJISGdHYzYxYXNWNFpsRTN1T3oxcGpncTZXWmVFMG5nZm9mUnp3cFRTNDhKLW90bUhVc3UzaDVSN05X?oc=5",
+      "published": "2026-12-21T22:21:05",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "CTV News",
+      "title": "Significant snowfall coats Lethbridge region as Christmas nears - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPX0lnbUhYMHdVV1ltREZCWnJGX3dOSXRJZDdsR3JtVVlZb0Jzam93TS1xeng3VjEzQ09DeDlSazEzOTA1QmdLVWkzOEgtSFNJNHN0YnRsR3ZBNVBJTXh3MjJuRU1hMTVQQTI5alNKaUtYcVdZMHI2LUZubi1RSFdDbWJCd1EwWnpGNm00Y1dnVmVLNXJPcnR4UkxIcTAxdGhWdzExc1Rn?oc=5",
+      "published": "2026-12-21T22:19:07",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "BNN Bloomberg",
+      "title": "Krispy Kreme’s 50-store Canada expansion plan - BNN Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX3Q0Qzlva2ttYlItZktxOTVJYzNtUTBIbFZDTk5kVTh2SlVVcFlqSENvem9UenhMX28wekN1eWxHUjFRdHZ1WklrM2RGcUFDMC1sZjQ0a3RsdE5tNEQtMmV5LXRBRF9hbGoxX2ZKbXkxNzNFX1ZZUkZVYXV2T1FlV3FYTFBodzFMMzZLVEhxR3ZXUFNy?oc=5",
+      "published": "2026-12-21T22:13:55",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "Global News",
+      "title": "Ukrainians face uncertainty around Russia’s holiday truces - Global News",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUTVmSEVKSUM4Mlk0QWhLZF9MdXVnOXpjSkdEdm9JNmNpeUVPblN3NmREZklTNmVNMmVkOVZkcndocVNlcXdiR3cxZ2tjT2M0REZwRFZWV2RxM29yQ1g4d0pLcEhyX0l0ZFJBbkhTVTBBeUFZZmJhOEF4dURkLWV4X3p2NzFaXzg3M19NVXI2dlZReWx6MEdydHVSZw?oc=5",
+      "published": "2026-12-21T22:13:12",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "CTV News",
+      "title": "- CTV News",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOSnVzM3F6NGtobHk1bHZWaXlMOFFaV0FtaVQ2VTI3d1huZUIzUDVSbmRRSFcwWlR1NUVOOUQxdTc5V0lyVzBXcXp0VUR5WGtfd2tBVl9DNzBFNi1MTjM2b1h4cVRxdEdkdnpJVmVraVNkQjU4OGNBbkVYZ1JaMXpyVkZCZ3FXdldhMUhNMjdYNEZxTVgwdFlDQVVLVVBoTFVNOV9TcnluOEF1ZFFxX20wSS10RHVrTFVaeFdkelVUUlB4VTJFOVhXcDB1djl2eE1RQ3N2d2FvWFZJTk9zbktNb25MVWFjTi1TSG5YU3lYemhWV1Vkdi1TZm1RdUE4YlhpbU5n?oc=5",
+      "published": "2026-12-21T22:01:26",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "Global News",
+      "title": "Digital love: OpenAI says a misconfigured experimental AI created songs, arranged wedding - Global News",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUDMxeTZMd044ZHItSUdHdU9IWG9qWllteEpHWXh3UlNJbVNUTXV0UUp2ajZZZTBkeGhBUDFxM2FNVUM1b0M5VldJaDBfTjd4dk5OdWZTWkprbTJWMnU3enV4ZEJNS0x4VHhobllMYmtGM0UwbS1LcEVaSTl2TmRsNnRGYmltYjQ0bmFzUzhGWno5YTJuRXdwaUpWYWM1UFRDRGNvVkstVHNEUDlhX3hoaUZCaUxrUVFHNVFwZlhzemNDV28?oc=5",
+      "published": "2026-12-21T22:01:23",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "CBC",
+      "title": "'Canadians deserve to feel reassured' about bank account safety, says Poilievre - CBC",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95WEc5NXFRRTFWeE1uWFZDRUk1Q0YxYTdYbDZKbEtiLUZ1SC0zS2JJN2d3amh0VTRYRUpvZUVBZ1dRcGZqU2hZR1hKOHd0R3czQjluNDlKblo1Zw?oc=5",
+      "published": "2026-12-21T21:53:42",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "The Globe and Mail",
+      "title": "The Best Canadian Dividend Stocks to Buy and Hold Forever in a TFSA - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQNDAxUGJFdTJVdTVlRk9WYlNCTDJVR2xmdDN1NmFJVFhNbFZJOXU0V1hiZEZVMGlZRWhlOXVsUXpqRXNrOFZpREVHTjdjQjJHcjJhbTlGX2t6TTZiQ0lOT2lzUEt6aXc2WG1JbVZwbjZKWUM0QTFGRHRjY1lKT0F4eTdUNnVCMXRhTmFpLXVOYXR2empuZ1RxM0pKVGVYNTY4Q2NEM0lHQ0tmOWYzcElFTUR0R0kyVVN6YUVsa1pHTU9VblVaTXhoeUtReGNVM3hWVVFlT0p2WUhOcXloaWlqNjJ3S3lpZHJW?oc=5",
+      "published": "2026-12-21T21:50:28",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "Global News",
+      "title": "Second teen arrested in deadly midtown Toronto home invasion - Global News",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRmZxMDZ3S3R4MjFYQWZSeEVpbzZIcjQxc0ZfQjBPMlN3cFBja1VEaTFVRUxiRmRWVG9jamQ5c0hLSTlvS3U0MFlTQVIxRHNyREJ3eFBRUElxN1ozVkNnRk84RjZ0elZyQ3hLaHE1MEozVU1MQy1JMlJ5QzdZUERMelhkMEwyZHhGV0xtMDkteVd2ZGwyZGJxa3ZXdVVZVHM?oc=5",
+      "published": "2026-12-21T21:44:17",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "Global News",
+      "title": "Trump describes Taiwan manufactured advanced chips as ‘made in China’ - Global News",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQXV3YmE0bk1NRHZraXA5TlExM25aSWpCcmZ2ZkpWQXc0Z1dzRGlJdFdla0JuS2UteU9ZLUwtSWM0Z1hiVDRTeldOdEFVU3U1ZVdVV2ZiMzVuSFJVM01OemFmcURfdEdhNlh5ZFlNNUF5Rl9wUHJQTzNSWTZqY3VpbVRQaFVJaGpvRUQyT2xUbjVsUGxyeTl6NWEyM1BTQU9iRnMwTjhiclI?oc=5",
+      "published": "2026-12-21T21:43:47",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "Global News",
+      "title": "Pope Leo XIV calls for change after decades of sexual abuse within Catholic Church - Global News",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZjRzTnVkM1VkZXc3aENQRUxOaVc4aXNfUVZCbGprSnJUU29sb0hJRlo3UmdGYmRVTndPeno3cXJINkdkTmJiWmxnMS1LR0U2bGkyc0prWHp1V1NjOElLR3ljeTl3LTFlMXFKWE8wcmRTSnhGa2hLX0h1X3hWSDduUVMzb0NRR2NiMWZ6el9iLXRRdGdRMHRKOEJwWkdIRmhHMGxZSUJTV0lmZll6OWpsQkZVa0ZVNHYtMmN0NA?oc=5",
+      "published": "2026-12-21T21:42:45",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "The Globe and Mail",
+      "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQaW5ZU0lsVkdhYTZ3amhLZDJLR0FRVWxXRUZtWDJ4ZXBIb2FOVmRQaVBPcjBYcHo2Q3czd2lBelRlMGNZYmFtSGNMNl9sM0RUeFpjYWFYamtvMTEtd1M4dEZkenhHQ2VzOURTRUlFMEN6djMteldFMjRFaXEzLV90Q1BpWFA3QkkxejdzLWtId0VBZ19rNGtReXQwNjgwNG1hUFJvMkpuM2dwWXR3eUlsaXFlbTFwWGg4YXNNWWw5ZHJMQjN5NllocENXcmhESWdQc2o1N2N1RklmQUpqNzhKQVJkRURWX3NwakFZYUZYbnA5OTdQMklKMw?oc=5",
+      "published": "2026-12-21T21:42:29",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "Global News",
+      "title": "Global Okanagan Adopt-a-Pet: Meet Dakota! - Global News",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMmV1LUlxZFFqem8yN3k2Ynkxa3ktckU0YTRPZGpsTWVkSjEzcmdMLS1kQ1B6Zi1jcHRweXZuVXd2VkllblRheEZfOUhOTlpjQm41VFRDc3FEa3ZZbTA3akVzeE5lNnR0T050ODhKcWpsR3p3c3dJTGNnbTd3ODlaU2NPWQ?oc=5",
+      "published": "2026-12-21T21:38:29",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "The Globe and Mail",
+      "title": "Prediction: Nvidia Stock Will Be Here 1 Year From Now - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNa1B3NGxyTXRpOVdoeHZ0TC1MYnRIY09iaWd2ZDAwdlZlRnRteUZHTzVsYWhRQXJ0ZnEzU0prZF9xNUlfcThlUXA0SVI1aFZLYVFjUUhNVmQ1Sjk5SFQ1bjRsaHZZMk5LUFRTTDZuOVRhUEY3VGFnS0xhRTVqQlRJbDQtSl96ZVpJTXBad0NlSXhBMkhfdFdqOVNJeVBSRnVnb0hLUUthaTEzakFwdFVCT1A1VmdQT0p5UnVnZUVBUlBxQWowY0NUTzB5VHpWZ2l0RGZZ?oc=5",
+      "published": "2026-12-21T21:38:27",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "CTV News",
+      "title": "SpaceX Starship blasts off on a test flight redo, booster returns to pad this time - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcHJDODVmR2w2SzZDVHJvcHRndFlJUlRDbWxuMEJobXRud3JWQXpDT0Y0ZEZoNTlPd2hWMHlSTDltdU9ZdllTRUQtSW5KZ1pYXy1QaFdrVXBuUExYS3JIMkdsMzIySGdkR3pGQ21ub1Exa281cmRJaHNqM2x4T1pHRzctYlYyY0FvSkRpMjNGaTZ1VVhrb0tQR1htSmhZQllyRTlaN0RRcGpyMXoxMF80LVVvQkNtVkNqeUNmOUtsbw?oc=5",
+      "published": "2026-12-21T21:33:16",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "CBC",
+      "title": "The best Quebec films of 2026 didn’t play by the rules - CBC",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcC1mckQtenJmaTZRYTlZc3lrWm5uSjc4UzlFeWJWZUd0YUEwN18yamhlNjN3RTJNUGFGbzQ2SUdxOGRuVzRHX0lRazREcVZKZjBZc0lIa0hfdE5JcFV6RDVGRERFWnpEV3d5RzNTY25XQUhoSC1PTWxoQUV1VDZQd0J4RFlCVGtTb1RjbEhRN3Q?oc=5",
+      "published": "2026-12-21T21:28:51",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "The Globe and Mail",
+      "title": "Anthropic vs. Palantir: Which Valuation Is Harder to Justify? - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPNHFOS0MyMVQwUm9DQWpfaUFfSjlTUUxqNDJtVW0xU0dMbkcxUWVZNkZVcHh5anh6VC1UT3NBRjZMQk5xNXYySGxfRDdNSC1XMEp4akZuSUVQRWtheDFVQmNTSWhZX0ZUS01udVNaU040XzgyT3pJYU9DTldnUG9hNUs4ZVFJckZPTFJJZTRaLVF3UWE1LWpENEVrM3NUMFo5MUdRdW81RHFNSHlMM2dUV1JYX3cyODl1MG1Bb0l1RE91aExkbE1Cek5MS2VrQTJ0YUw3aWZaRm1FV19o?oc=5",
+      "published": "2026-12-21T21:28:50",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "BNN Bloomberg",
+      "title": "U.S. stocks roll to another gain and Wall Street’s longest winning streak since October - BNN Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObmlUTmI2V1l4QVRtOEpJUk56SXo2Zll0bFZ2VUVxaWRTN2xEeS1zZG1nOXNuRHVRcDdyNXp6VHpwaVVlNzlTelFvRGoxajhLRjFiM1VKSU00TVRDTndwV2JGUmNZamRCMi1YczdrOGF5N29CVkZlZjNkQ1d4YWVoLTFQVjYyNGwyT3hIMHdGTDlQTWhJN21aUldQcnFQWmNLb3BJeGVUM3NNTWszVnJVWDFydTF3d1lkYnJnb1c3ZnZjdTBoMTN0Y2JxS04?oc=5",
+      "published": "2026-12-21T21:24:11",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "CTV News",
+      "title": "A first for Quebec: brainstem implant gives deaf boy a chance to hear - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMk1XSGhTZEZHWHZEd0pZdjRWTG4xNDFmMU5KQ0k0aGhyNndudmtjck5wSmhSUmpHQ1N5b0NueEJ1dGNsVFdadjNyczVHeEpVRVFWVVRMRmFUemY2WGwxUXZjcVVHcUk5LTdGeXdnZzF0RDdid3lSem1CTGZKSHJVZV9mbnJhYzAyZWxUcnc4SE1VWmZ3ZjhrOEprSUYyNm9TaENicFZncjd2WXZ4Snc?oc=5",
+      "published": "2026-12-21T21:21:29",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "CTV News",
+      "title": "Andrew, Tristan Tate moved from special Miami jail unit, but remain behind bars - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM2lMckhNd1JFMDZoWjJxQ0s5Wmt6bzh5Zy0tbXpNa19xaDhDMkRianV2NHZpY3QwaXNwZzhLd1VQTDRMem1iOXpGZDVVVG0yRjFTZ3RVSmIxbWViVEs3YkQ5ejV6WmFhMzNUcHNPREN0S1V5LUU5c0xQUExiUHYzNnU4dzlmeXVGNGRPdzU2Ykhwd3VFLTRONHItUjdYRXA0VlQwSl91MHRSeWpGVVQzRjFja2p1dw?oc=5",
+      "published": "2026-12-21T21:10:46",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "The Globe and Mail",
+      "title": "Why Applied Materials Stock Dropped Today - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTUFjNXBIakFjaDc3RGpIQ1VvTGp0dGNTQ2Nmc09sYVE0M0xKNGdFR01na1BQaEhyWXN6czdaZ3dJd0x6dFJJWFV5UG5XY1ZDVE9KdmtzVFpxTTNSd3hwQ29qWFZPNjNrVFNPQ2V4SEtxZTFJRm5BNFF5R096NEFoN0I1ekt3WWFBRTVVNEZqdFdmdkVMU1ZPeDFsRTZqMjZGV2doc3pUYWlVWWlOTDY5Q2lrN0Z4NmRfc3FhbUlhaXA1cHJy?oc=5",
+      "published": "2026-12-21T21:07:22",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "CTV News",
+      "title": "This local man is camping out for charity. Here is where you can find him - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRDhyMC1RcWpCMlBpdGFyZWRfc1FWX0tFWTJQN0VEbEtGazhQTnBFamFSM3dTNktKbEotNDU0eVRsMDFEckl2OGNOZ0NmZU16ZW5jOEdSemNUSHRqbjZyRE9mVFozQWV6S3MwcUJWZDY5OW5lWEdjc2hjcUJ5RkIydzA2d3BpWkluajNHS1I2RXBEQkMxS2FPcFl1RTUwNF8xeWh5dm5RajVYcjZILTB3N1V0VQ?oc=5",
+      "published": "2026-12-21T21:04:08",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "CTV News",
+      "title": "Kitchener teenager last seen on Dec. 17 - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQlVYekZvRi1OMmpQdDVDbDlYalQtcnlUeG5HeXBGRXpyamNSWE9mUmg3Q0hab2pwNnM0RWRQZjhWa3lqbUFLUGtxNTM0c25mSVExdDh3em1TLWFlUGd2SnpSLURKNlZVNUt1aDlBWUNVVlV6VTNJWDZUY0JxUnQxWUNwcU5hV2M?oc=5",
+      "published": "2026-12-21T20:56:40",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "The Globe and Mail",
+      "title": "Another Pipeline Delay Just Hit the AI Project Bloom Energy Is Counting On. Is BE Stock at Risk? - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPYW9EV1V2VnNON0MxSVdKWlB6Vl9IQ284SmVYVTRSS3FwVzNUUFlEQWFFS0sxLW80SXJiTGV2YURRU1NOMGdkUlM1ZUhfOENhVUI1WXFqT3V3RS0ySE13WjNnU1ZocXNoSWtQWFp6eDZMcTZ5cm9MTy13c1JqMlJEMTFpZU56ckJkSHJuUms3NDZMd2N4d3NqZF9oYWo1dkNaU0g5Yy1fdWN3aFp1MkthaENiWVlpVFVnakRoUlE4WFZLZWxOOVIxRUlZUUJVY2w2eDVpamVrUXpNRlZfbk8yektrcUk5SE9IM0F0TGFka2hLb2NncGw1bkFXb25idUVsRzc3VVZCbC0?oc=5",
+      "published": "2026-12-21T20:55:14",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "Global News",
+      "title": "Global Player - Global News",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeXN3d3JCQm1rSUZhaDBCQjluLXhFb0hjSnY0dUhsZXczTkFIckViYVhXT3FFdFpsTVkwbkpfRHZUWFJ0QWcybU5xYlFSYkNVbFBFLWlyQ0JrLVZFMHF1V2NNOFlLQWI4ZHF2SWU5Um9nN21QcmkwOFdSdnoyTEhKMEY2WndrUF84eDN4RWRPZUZiVlJOR2NXU250U0dZRzRnYVo2MjhoZms1eE5leUNyVGNoc1lKLXN1c181ZXpuM0dBQQ?oc=5",
+      "published": "2026-12-21T20:50:37",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "Global News",
+      "title": "Global Player - Global News",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNVNaeTZSZ0FLQ29qVHVXNjFxX3JnemhvLUFjelpmRDdYOVdLZkJWMXBXZUN2UzlycVMwYzloMG95a2ZPNEpVdmpHUm9OcHNTdDdtMXZuM1ZnZnQ3X3pXeWNXT1RHYTRMeERXUFVLQmN3TmdUcjNtS1Y2bTg3REx2M1hOQllwM2w0eGhpaXZMbjFEQ3pIQVcxbUhqajg0QWdMeU9UNEo0RGw3YWNxOWlMMldaN2wxX21uMG43b05ob1oxUQ?oc=5",
+      "published": "2026-12-21T20:50:37",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "The Globe and Mail",
+      "title": "Pembina or TC Energy: Which Pipeline Would I Hold for a Decade? - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUHpOMlNaSjF4b0k5WDhYWlVSNFZUT2ZXUGpCdkNqZE4tR0NJbldOOENMR25SNWdPY0lKTV95a2c2emhidHpGY2pmSXlZcFVsSGtNN2R6eVJRbU9BMG56SnhKX3ZZUDR6ekpKQUgxcEJob3Q4SjlBUWw3YnBONmJ5ejl2eGZFbms1eVJ1ejAwdXNBNlo3TWsyQUE5TFVUVjd3SDlVQldlZWdVcVFyQ2RkMFRBTl9kVzhkbEVFNmZYaWg2cF92enBLdEFsdTRiTkRpUHVuSzUxY1RJUGJEdEliWg?oc=5",
+      "published": "2026-12-21T20:49:15",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "CTV News",
+      "title": "Crash closes highway near Edson, RCMP announce tow ban due to bad weather - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ2FRNi1vSWxwTlFWdkxsNVVEWWxjelZOeG0tR21QS09SVlFsR0FKT3htMmtDOXdlZG9rSURlX1JERVA4M25PdkRlbEhVbkdlczBnNXU1VUFGcTJWcFc0cjdlaG02bThLbzJsVlI4RDdmT1pFdllzeG04Sm91alh6YzRhOHp4S3ZacmhtMW1nV1FmUWt3THFSaWxfZWpGdm92N3MtZ1hSQXl6YkphUDBXRzJKWQ?oc=5",
+      "published": "2026-12-21T20:49:07",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "National Post",
+      "title": "The end of Canada’s auto industry as we know it: Full Comment podcast - National Post",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMW9UOUJkTlNxWlJtR0ZUM2pJejlmbEZHTk96V3RmQm10aFhramI0S2dQc0VxVW9TYlExMXpDUHZJcVByblpoVHRDN2REb0VBUVRtcDRCdGxfLXdBbXhSdXlweERmTGRuU1BVYnJwVFdtOXNxLWFfZWtDVkRIdmdfX3dhOXFGM3c?oc=5",
+      "published": "2026-12-21T20:48:12",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "CTV News",
+      "title": "2 teens dead after single-vehicle crash in northern Alberta - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQa0gwT3ZxZUVmZ0NBWVV5QzN0Y2Z1Sjh0NkRRU0twNzdoYUIzbl92TmZHamVMUURZdUt6TV9WcHRVRTAxdW1SajlKeEpxM2YyRWQ5UnF2YlE1blB0X01WX0JWZVJHc1Z0YlJBUlVpUlFMVi1iTU1vNzhYM0xGN01kY1lrZGhOamRnM1c2VjgteEVQNlEwZlJCTEptbEFMOEl0d0xMWg?oc=5",
+      "published": "2026-12-21T20:47:03",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "Global News",
+      "title": "WHO director-general pleads for peace in DRC as Ebola cases rise - Global News",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPV2hyUFBsR2xCeF9MSkRPTlVNbFcyRDFTVUZ5d29Gd21kb1lLRHkyNUNhREtDRExwNU9iV21yM2xuS3E3Yy1HMU0zUXVtNU41OTgybnNWVW9UZGgyVXJNN1ZUbUppTlYtaEtKZnhOM1lhTFQzbHZDa19hU1EtYllHblhJSVk0dFh2Y05KT3hWQVlHek9Hc2Z5dFpydw?oc=5",
+      "published": "2026-12-21T20:41:11",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "CityNews",
+      "title": "Workers at Toronto Pearson hold rally against airport privatization - CityNews Vancouver",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZHJxM2tmT1JjRnYzeWJ0N29rY3BnWkhoQWhWd1hncE1XdVU5S3hZNzNKN3E4SzBGUkp4eGZYNnltX2E5RGlUNlNvVzczaW5NLWNEUlVhb3RIVFdveDNzbGxrcFkxN19yRVpGS09tY0ZUVExZcVJjcWc1WWNPUVZ6bUJYLS0wWnVSSEZkMVoxd181QjFxYnlRN0hEUHdSTHhkLURYa25kTS1BWE9pSzlvNHhSUndWQQ?oc=5",
+      "published": "2026-12-21T20:40:00",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "CTV News",
+      "title": "4 teenagers hit by car in Côte-des-Neiges–Notre-Dame-de-Grâce - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPT25PRTdLVVhmcWZxaFRoT09rX2hmRWxGc1hZNFdKN0RRcFd3SFN1aVkxZlFTdGZmakh0ZVdUT0RzTEZzcVFHeFRDZ0Z1NTBxT0p3MmhKaXItWGFtXzFNODhJWlp4Q2Q5cnF5U1NKYUVaanVUWUltcnAyNjVlZGgtSzBLREM4SFZ5NUpRQnc1Vm9YTmNrQnl3WmNiNVJKTGtHMHRtSHRRdDdjQQ?oc=5",
+      "published": "2026-12-21T20:34:58",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "BNN Bloomberg",
+      "title": "‘Good neighbours, they don’t always agree’: U.S. ambassador sends message to Canada after turbulent year - BNN Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMDJXYXVsYTZKS3RTWVpGQ0hBSlhrZTR3WWhnRXJwbVVVa1FIQW5DN1M1bHU0dG1HZV9UU0dCYmlNamNCM2c3d19mbGplN0RUeUs2VTJhXzRUM251WDhsOS1xWUdCSzl2U1E2c1d4VUZJMFp2bUlNYnFkbFRNM05NOFlXZ2k0RVJzVVpZcmN0VkpJTzBKa1pMMEtpMFQxMWZQazJIRXM5dWJCR1htNXpFNUJzdklnaUdEakY2dUtHYWFfdGkyVHU1aV8zZ2IxNWtuU1JDbmtVdEdWYW1UZ2JQRjh3bHFTUmtw?oc=5",
+      "published": "2026-12-21T20:34:25",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "The Globe and Mail",
+      "title": "2 Low-Risk Stocks With Strong Dividends - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSjhvVWZ6TElpM1BtR0RKMlRJNm90VkI0TEJMN3BuTUxRWDV1d1JOc1N6N3pUbF9Qa0NNN3BGeDJjbG1SYWozMkFDckFwcmNPSElzUjM1SE5XWk5WdTBUOUE4NklsYmF3eHdQbGJlaF9FX2xsV05qdGJVelhvYW9PNHJNWC15b0VTWFNCb1hFV1dseWI1UGRYcUlGX3ZXM3U4SnpISzA5dHpKZEp3MzItMFBfWm5BUWhiaHpUY0k0eWhiNVE?oc=5",
+      "published": "2026-12-21T20:30:59",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "Global News",
+      "title": "Green Onion Cake Man’s eatery closes to focus on retail in Edmonton - Global News",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1mN3Y5UTlxaVlmeVRqSjRWSS1sT1hjQVVqUE1MZGRVbWI0b01Ua05KWERMTHVRV0VUZ3NabUVUQncxNl9NamlWb0JFMV9PalRST2JlVHZaQTdfbVJiWXlQZ2drdTc3T2tBOWdEdk5IZWR5UldE?oc=5",
+      "published": "2026-12-21T20:30:22",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "CTV News",
+      "title": "North Bay police probe driving complaint involving own patrol car - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdk4ybUVfMnctZS1EazB1elk0dkdXRHhXUERRZjZQaVVUeWpoU0tGb2FiRlhReTBzWTZuR0xHSXkxN2YwUFdQZVVpNWJXbFBtSldHcjFNb1I0WWpBSG5VQ0ZReXYzWGEwQnZVVmhHcjY3TzFqeHYxVUpSNHZCOWhCV3JzbkFxWnZHR09VTmxfT1VMRS1pWW1RWUJ1bXo1aENvRXViWUk4M0NHeld1ZjNIcGZ0WWQ?oc=5",
+      "published": "2026-12-21T20:28:05",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "CTV News",
+      "title": "Arrest made for multiple altercations at Mount Forest business - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVGw4WjlYRi1JSWZTcEozUDVvSm9JYW9IVGtYdUhtaVZYR2JsSl80UXMyTDJiUF9QX2RIdjVLMHE0YTlsSllmUVNMbnczUUlJbzR1WURYTk9KeE1QZ1ZvWFBqQkk0bjF3UmpfT0w2ajZGbXhaSUdrNFNyYlZ2VzhOSkQ5Njl0Z0ZVTTdWcWV3bmozbUdiVlExdFpQYUtEZ3BkNU93REs0dw?oc=5",
+      "published": "2026-12-21T20:25:57",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "The Globe and Mail",
+      "title": "IonQ Has Soared 55% in a Month, Yet It’s Still Down 19% This Year. What Will It Take to Get IONQ Stock Back to $45? - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOVEkybGVHTm1fbWdJeDVzS2d0NmYzZmx0RjQ1THhoRnh1bmpkQjJXWk9jbmNRZGpJYnR6VFlKMGFzMEgwZk05MGZZTWhiODVWM0YydU9RcGU0RUoyejRTTXVGNHZyZzVhTGZNajBGTmVUb1FkM3lBclJGUklZaG44VjY4bUdNZDNaU1VVQUV4ZWR0WjBEcl9IWUh6VVdUZ2ZVVUNpZWZMM3QtNG1BaVRJc2tEY0dNcFQ2U212SWFJbTlQSEl5WmNLeXJULUY4T1NBOWsxTzFPYkRjc2ZCakx5aHd5VzRLMTRfSGJyT3ZhVGRyc0NtU3JIVHZVUUEyYl9uWDFhUlBaSlM4QlRfSHlIM291QjVVc0xMQ0h5cA?oc=5",
+      "published": "2026-12-21T20:25:17",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "Global News",
+      "title": "Canada’s TSB calls for stronger safety guidelines after software flaw cause airbus A220 engines shutdown - Global News",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTVJiME9oUFAzM1hMbTRkQldxb1RMbjlUaUJTN3c1bDhEUzJnMFJxcm53NnJjamc0X0F3REdWX1ZKVHV5SnJCNFRyMDBySXBRanFBVzV3VzEycWRTRnhqSmtac1UzXzMxWTc3SmZJV1cxdENUZ256ckpJM1ZHQWJVVm5RY3pzY21xNUVHb2p3NExVNnRIS0pURmx2TzBYZXNlbHRsZk41WG9pRERVdXJZWTNSMjQ3RXBHTmJJbWhwNUxsTElIbmdBRDdIZDQ3NV8xTU9Gc3IySlc?oc=5",
+      "published": "2026-12-21T20:24:53",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "CTV News",
+      "title": "Public hearing dates set for Edmonton infill bylaw amendment - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRno3QWdWbUcwbkE5eVBvNm9hNGZaTVVJaklqQ3JoN29XR2ZPN2pKSWJ0bUZDN05KQnhyNE44WDBzaFgzMWRVdjYwRG5xN2pESnBFZ3laenZ6ZnhoVjBIVkZla2FybkFqSk5tMS1tSlFJdkg5UWZaQmVidTR4NmcwN2U4Q0xPSlJTRDZQbWdzX2hxdDdfa2E3RWNLbVZxTkxhcXFB?oc=5",
+      "published": "2026-12-21T20:21:48",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "CTV News",
+      "title": "13 facing charges in Quinte West drug bust: OPP - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRDdqbW1EcVkyVVFCVFplSWF5N1lZTjJfV0V4algtb3hJOVRNRnljaTBvSjl5ZW1zcDFnTUlsWjVYMmxPOE83T2ZpTmZaMnBNcXltNldpUGZ4REFLS1hzVXdwM2dMQVZKeXFhbjEyNlVfRU1QUHMycnJkSU5tZDNjWE1OQXM4d0daeXZIdlFR?oc=5",
+      "published": "2026-12-21T20:21:15",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "Global News",
+      "title": "Feds announce $704K in funding toward hate-crime training for Atlantic region police - Global News",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWVktWUlBRjJCdnYwVW1HajdJWkd2dmctbFFmNGkyNi13NllGSnBIMFB0cnJTUnBCWklQTnppQW9vOWE0VU5IME1QUGZOd3JreUIwaUU3RG9EcGRHYWNqVGJtTHR1U2NWZnpQWGZLWkpYU1c0YmZTUTlUSE1BclRuRzNGS3dNSHR5aWFxZ2R2eWNtVU5ka2dDUnRhdHpwVGdlUURVSE5IVGNzYk0wR1cwN0s5WHcwNV9mS0dLV0ZB?oc=5",
+      "published": "2026-12-21T20:20:47",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "CTV News",
+      "title": "Maritimers stock-up on cash as cybersecurity concerns grow - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQ0U1czFBeGxjWDV1OExDLTRLQWMyaDNoZmIwRzhsOG1VTEhlTEstYWJwMl9hVE0xSjRBMTRmY0N4aWtycE5ka3FYelNCOWhvQXFjVXZmeV8wUmVZaHpuTGhhR3ozY1FYSEtEZGI5SElDRnBUSjJiV00wOVlYWGpadDYxZlFBRE9hT0c4XzhMX3l5LWg5Rkt0RFFEMV9PZFpy?oc=5",
+      "published": "2026-12-21T20:18:16",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "Global News",
+      "title": "As AI bank fears surge, is your retirement fund protected from cyberattack? - Global News",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9MaDFLUlAyVDROSC1rUzBmSEowQjRnd2lvaFVRaUc0RDlVOTNQMXJoRm81TkJ5czAxX1NvMUdaclhRZjJsUEZraDBRbDhuZWFqN3lGb0pOUHJxQXowX0JhajJ4X0JPVjFRRGpYaXBUX0VDcTQ?oc=5",
+      "published": "2026-12-21T20:05:42",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "CBC",
+      "title": "Police shoot 2 polar bears in Iceland, killing what was likely a mother and cub - CBC",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE43RXk5UkVzYmlqNF8wbkFoNjVkNDdPVzlzZlJDRHBsdFFVTHVPLWE1ZXF0T3BENThkNndGUmJpeDFkX2FvVng4LWtsRGVDVE1NQ1VDTkM0eGJxVXEyLVJTZk5DV3FFaUJCc18xNmdQRFduekN6?oc=5",
+      "published": "2026-12-21T19:59:31",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "CTV News",
+      "title": "Ottawa advises Canadians to keep cash reserve to cover 72 hours' worth of essentials - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbHdNSThCWHFGdGlYMGVINjdsVE01SEFZU0pVNWlPdHViZ3lpa3NwN20wRnlWM2tIdjF2QkZiZXUyZlBwWXlMU3JDY01tSGZmR1pLaDF4enVOWm9ZSVBhajcyZlZ2Vl9BS01UNWs3OFlsdVhac2lWUFlCTEhwVFlYQlV1cEVnTDdGZm16SUNWVmd6a1FMYl9velR3RV9IWXdNc2g5QjNON0g1Z2taRG9LbWpiYTRNLTBxY3pKU2xnSm02QQ?oc=5",
+      "published": "2026-12-21T19:58:46",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "CityNews",
+      "title": "CityNews Connect: A conversation with Alberta Premier Danielle Smith - CityNews Calgary",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWkV0V3A5WHR5UTFHT0xKcVdRMUhzLURGWDFYZGNpdTRsQ3RITW1adVJHVVBxa2dUeWFhSHhlMnZnTWZsV1U5OUlDMzNObzYtMnJxS2JVWHd0bU9VaFdjZ0tWcUpUQ3JiVHo0M2NUcFA2ZU9BYUdoSy15djV4VzFxR2dSSXQ2ZHJXc01reUl1YUh1TXV0LV81TUM3V3ByRHd4N0pUbkFsd29LNnoxNFpSNkxpNA?oc=5",
+      "published": "2026-12-21T19:57:00",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "Global News",
+      "title": "Green Onion Cake Man’s Edmonton store closes to focus on retail - Global News",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMUVPTVZDV05YOGk5eExiTm5YT2ZqQTI0YzFwQm4wNW9yT2p1OGszZ0hXRkdmZlU1bUdKM00zLUg3eDBWWExVSndEYXFoeDRaXzI3TUFNTU9mUHVoZnk5SjVqR0pwa1VBTWlDYVA4MHJPdGZrcExHTXZYdW9tZDg5SG1RTmFabjUxV1BsU0Z1VEZMdXZlb2NsMzBmMzJxNjlSOEE?oc=5",
+      "published": "2026-12-21T19:56:04",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "CityNews",
+      "title": "Social media influencer 'clavicular' pleads not guilty to rape charges - CityNews Winnipeg",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZGlnZ0xfZDcxLUlJTWVzekY2cHVzdl91eHpuUzFVOTgtRWY4THdLZ1loR1o0ZXhYYmpCSmR1M0s3TXRvd2UxX0gtaU84d25qMGtNWFRKVkNCYTFkOW5LSlVzdUZMNVNKc1ZLY0VXMnE4cWtua2k5WmpjdDBtR2hsTFUtVEhBaUEyMFRLczZ6Ti1jSG9nZ2tqQ2dqem5oRFBWaTdVWWV3T21YYzhPWEpkeGNhVXYwdw?oc=5",
+      "published": "2026-12-21T19:53:18",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "The Globe and Mail",
+      "title": "Coinbase Just Launched Stock Perpetual Futures for US Customers. Here's What Investors Need to Know. - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNNlVGOVlHSXRLSjJBZzNIbER3TE14cmZUYkJ2bmk4LTlTc1Jwb01FUmp6VW9sNGlpa1prT01BV2V0YV9acTJkQkI0MVF0TW1pNzhRRDlxWjd4cDhsV3Z0N3lDMV9xSWxTMTYyQm8tSWhyTFQyQk9TbTFiQXp2dldUVV9LdGktMGdGWnZBTEc4bHhBRFZEYndST1RtTXU2TkltRF8zMUZUNTkxYk5ST1E3Q2V0aUZoYVNMRkhwTGdtQ1ctUXg2bnlTQVlMYWhrQ043bkhrOWFBbXd1NlBkS3dzVllvanVNYnhwb3FhbGp4VjNBbHZKSmlTVjVzS01pWjBFUU05bEZPdUYyYnlUMC1F?oc=5",
+      "published": "2026-12-21T19:52:34",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "Global News",
+      "title": "20-year-old man charged with 2nd-degree murder after mother’s death in Hamilton home - Global News",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOc2gtY09udFhXdldZLWo0aVNJRTBWMFdCdnQ4dEU0c01mUXBWa294TkpDX0J5RlRvWXVtMl9HOGJyZ05MR3RWOXlSTFhpQi1TWXl3Z2ZKYi1xN25jVlB6RFpYSGlhMXIxTzQ4MmQ0STdWRTh0M3BRdzVpM2pySjdJc19zaWZGNndFNlBDX0VGaEFEZ0xzSE9Wc3F2U2loZWN6R1VEM0YtUUZiVk9uSlhwODFiQUVXbXZmYkZHVGtn?oc=5",
+      "published": "2026-12-21T19:48:14",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "CTV News",
+      "title": "U.S. revokes visas of 9 Latin Americans accused of helping China undermine American interests - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTlFPUDhQOUF2czRpT3NhN0pXODRvMlZkc2tQaVh6Mnc5RFdHdGhTUUVmeE5Gem51c0dVdDVDbzRzSjZaM250bUZhMXBJMzBfWU1TNnBKOWFRSW1NaVMxUmdkYjlQZF9fUVZfNW1iWVJWSGpOa3dSaldMcVdvQi1hZDNEaWw3Nm8wSXBhTTVZS3dFYWZOT0swOUJxemlweUxrWTNNNUVVaU5sZ1R1dlJsRlRIekJ3ZFRRTHh4V2ozcnYtUDdDMHlNZQ?oc=5",
+      "published": "2026-12-21T19:47:59",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "The Globe and Mail",
+      "title": "Palantir vs. Snowflake: The Rare Phenomenon That Revenue Trends Reveal to Investors About These AI Data Companies - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNSHVfRFpGRHZ1U1JkOFdBOVBnV1hKb215QS1LVmgzLWM0OXVBc2UyRERDUU1SZWdzU0hGU0pqMXJJYWVoSVpjbkhTVkZGVlVYeU53bXgwZVYzb0ZocnljOFJSamlyMG04bHFMODAyMHROcEQyYVd6VG5IWG9McHY5bDhEQk5JYkYtNjQ3emlveWFPYl9qT3FNQzhHTFZBRFMwM0tqNmNKR0VMZi1WN3M1LVZCMU51bGQtdWoyTV82dXFTTjhDajhUNkg5Z3hnRnRhWkRYQm5mV0RscjRaYUFSZzFrZEJiS05MWVpIa3dYcFQwZ0NnbE9ielhDVDhwZ0RLSWNnT2NUQ1EyY3RISnhFS0ItRTB6bFVWV3kyYmlkMzVDeWg4?oc=5",
+      "published": "2026-12-21T19:47:58",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "CTV News",
+      "title": "Whitecaps sign goalkeeper Zendejas to extension, decline options on several players - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSlBaM29HckM2VnZvb1hpWFZvcTN0dmM4RGNNWUJvYVRULVl6Mjh4NmxMV3NwbzFYOERRdWdMaHZteVJTb1N1ZFlWekFqTVVfaEVGSldDeXV6S3d4bm9EUUwxcTAzOERDZVJVNWRKNlB2cnlGTGxiM180TzNoV1lyclQ3ekJfdEh5VnhaMEVDeVlKWjRJTGEzU21mRE14MUVMekM4aFM3ZkJ4OC1NbjJKcHphWE4xZVFyMld1LXl4dnpqQQ?oc=5",
+      "published": "2026-12-21T19:43:11",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "CTV News",
+      "title": "Several suspects wanted following armed Oshawa home invasion, luxury car stolen - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVTdtaE1CQ2pBVnNjRzNVQ1ppdTlOTWlwbzhVNkpFOEJNSGNjakRYSGUzYXhibWNzWUR1Y3lldDFKUjVvVTFRcDZJT3dhdlhiWk1rOHd3TEdQNEtid21aVW1KZ1RwSjlwS0NtOWg3TG0wVC0yQ2ZORVlQalkxcEpOaTJ6OUlWYTVEa2l5NG9MVWtlWXJPcVo3a1FZYzlPZl9jMThMUkdMYlFocWFLekJoclNVZHZ3Tk9WeGc?oc=5",
+      "published": "2026-12-21T19:41:29",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "BNN Bloomberg",
+      "title": "‘We had tough and important conversations’: Hoekstra reflects on 2026 and Canada-U.S. relations - BNN Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPN084NXNzcG95SkRzYXhPQlB5aEdud2Z1a24xRFhpM0FFdk9maU5PRko1Y0lfWWw3QkctYjR6cmJCei12ZEhIcC1UUzhnSDVGdU9iQTRpRm8yX0ZLWmVDRmlOLTdFb1hZMk1WakF1WFNURUxsWFZNdFFXUGJHa3k3OERZWmNwYnRHckl3VmFxeTZOTHFSd2xDaTR2ZEVfSE9NUUlZMFFIa1BuNEFFaFE4QkFBSXpXYkpROGRCek5VNHZQaDk2WXg3Umc5aWV6QzF1SHdEVWIyZkEyd002V0Q0?oc=5",
+      "published": "2026-12-21T19:39:26",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "The Globe and Mail",
+      "title": "TSX Today: Silver Stocks Defy Metals Sell-off as Canadian Stocks Fight Back - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSnI5Z2k5UXA5bWZnSGwtelNBSTI3TFU5WS10VTJlZUxjSmRFeGRZOEJvWTBaTHVUbGltRlNBLU1wTkREeTFaN3lnWFhWa3JKR25IV3EzM2p5UFBBcVB6cERwZmNheFJVbWlhWVdIcEtTVmY5bC1yU1NhMkRmNEN5UkZMbDJVVXZtbDZVVVI4Mk0wT2VKTUpmZnJaVG9QX3E4ZzJBcnhMNnNLTmRqVy1uYnE5ZFQ5UGJNellneWZCTGVGNTdNTG9qWTVSYkFsQl9ZR1pyTGhSbzhxVExpTzZBMVdQdHBjeTFCRmhJd3dfUF8?oc=5",
+      "published": "2026-12-21T19:38:08",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "CTV News",
+      "title": "Convicted Chatham-Kent murderer found dead near Kingston prison - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYzJqMnY5MkpQUUZaWjJiUUR2eHhkY1ptSU9LRFZVQzVsWkR5YzNXV2RZb3VmN2FBWVU0ZVNSMGZ4RVBuSUN6b1R1Q0s3dTlOR3hKQ082U2JIRk40N042QXJ5aG9vaVQyQlNVV1I4MTJENjQ2VlBQNXA2aHBlM1kxTUJVYVdfWmZvajRqV0xlNDAybktBa2V6bnd0TG4wek95RXdMQlB3?oc=5",
+      "published": "2026-12-21T19:35:45",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "CTV News",
+      "title": "Justice minister orders new trial for man in 1988 manslaughter conviction in Ontario - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOV0NDZW9oUzk3cG9HTnNqeWt0M29GVU5VTXNaZFM4cXJpUUg5Q1l3S3NzQ3RFZXhVelV0aVRTQm5iYnhLbndIeDVyYUVkTjdZWUlpdzFsaVI5M2N5anYzTHd1azhHMGFHTnBOcjVzOW1ETXRaT3k2NHFZNWc4aFI2WWFEZy1yYVhhd0V5ajdnQWlTM2VwRDdPZGlrMVlOWERIX09QZjR5VW9WUmN0aE1jTkotWTFlSXJwamdOOUJYNXdiUQ?oc=5",
+      "published": "2026-12-21T19:24:51",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "CTV News",
+      "title": "Driver taken to hospital with non-life threatening injuries after rollover - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNVViVU05b2VsbncwbDAyUjZkM1ZlZDBiOWp1czVjcG9VR3hEVnFLa1ZMNHZOTW9nOEE2djR4Q1psUlo5NnJkY09lZ0NtTHQ1azgtNkdiTmpROVFXNXByZUxzNnRjRzVpdjNZdlU1U1JpTzdaVGdmY3J0c2FJTWl4UjU0ZjRiLXBiUFlqeGMzaHhGRU9TaDVOaHN5ZS0zX2luekV3ZXhuZU9sZkdrcHlzbjhxWUxtNnc?oc=5",
+      "published": "2026-12-21T19:15:47",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "CTV News",
+      "title": "Montreal set to convert 25 homes into social housing with new investment - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQU1o5ZGM1SF9raWJuN1FaRENDOWYyNWVSaGV2ZVJFci1CVThVS0RsMEtCRVRfV3dubUtkVmdRV3hqQmdrYV9RajEyTVY3a2NFbWxiWXNsMFlqVXZXQWtJbmVjY1FZamlYTUdKNFJIYWM2b2g5MnM5SWJqeFI1ZDMwZEgzWUZIOFFFT3NpRVdIMEtnYkZfeUNReTVHaV9jT0hMTVJqZVR4b2dFeENOVGlxVjY3VQ?oc=5",
+      "published": "2026-12-21T19:15:24",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "The Globe and Mail",
+      "title": "Have $10,000 to Invest? Here's How to Build Your Own Mini Berkshire Hathaway Portfolio Before 2027. - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOekJEWVNOSmpaOWt1UXQ4LUFCWWxTaGliOUR0a3RReUZ5aXk4LTZlN1h0QzZRU3lVNTdkTmRyb0sxdjI5SlU5Q0VsQVJHYWxBeU41eEtYNFNYQ0pobmxfSzRkVGk5bGVmbHVZZ2tMOVZUTmFsd3BWd0M3ZWNVX0JDa1BhMy10YWFCX1NCcEtwcVhVNnFJaURVb2hlaFhsMGxuS09NdVd6MmtoUVhET192cGxsbHMtZy1oSGhBbHdIQjVCNndQRGg3MUJ3MWZiZFBHdnk5TTBnZmpNLV8wa1VHUHB0UWNWZy03WmpUUThsRHJJaXBCWlBpYUhRUzN5STNNeGVtRXAxcVNiazNvcXFF?oc=5",
+      "published": "2026-12-21T19:11:58",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "BNN Bloomberg",
+      "title": "Market Call: Kim Bolton's outlook on Technology Stocks (Dec. 21, 2026) - BNN Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaHk0SEIzV05fdDBqX2FtX1FFZEJWZ2hNTURycFBLanF5Y2JObm1WWUNvbjVyUl9SLTUwQjhrX0tCdEs5N0lUOGM4eTJKYl90TlE4VjNDb1NGYkRhT3VKX0pMSDdIQ1AxSU9FLVpwbXpGSG00dWpqR3VncWdkWXBrcHFIMmVGMlRHeFBuRkNxVkFIODFjUGJWU2xzYnhkMTNrdDNzZG1lMXdvV0FXNjd5RDZWTHlwTE12dE1waA?oc=5",
+      "published": "2026-12-21T19:00:45",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "CTV News",
+      "title": "Convicted murderer who fled Kingston, Ont. prison found dead - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRE9VaTVWNGo5RC1HUEJxcVZwcWZ3czZ3NGhjY0ZBdk9rRFp1VlBoUU9BMnhuQXVRYXExVVJBN3JhaFVmaUtOVG96QVk1T1BOcEhjODJGUkE2OTBpdTZoRklORUd2VFdEeHBKYUptRFF0MWhfQmlfWnJoSk1pUUg0cFRNaUJVT0Ntd0U5YVMzRFdNQQ?oc=5",
+      "published": "2026-12-21T18:47:13",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "BNN Bloomberg",
+      "title": "AI cyberattacks and Canada’s banks: Are your deposits safe? - BNN Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeUswWWdjcnhCQmtfSmxiM1A5eml4NmxSZVU4WFBSSDVJdElwMktPbV9lNmE5Rk5ieEdoRS0xME1USG9VRVJHSC1JZVlveElSVUwtdW1tMmprN085aTJuRml5enA0Rkk1VzlKYzRhSmxvQzBQNFNIRXI1aUI5ck1iNVJOVGEyNG5hUk5xT2JtZGxud01QZHJPZzZhWkhqMTBicDkzZA?oc=5",
+      "published": "2026-12-21T18:36:59",
       "date": "2026-12-21"
     },
     {
       "source": "The Globe and Mail",
       "title": "Anthropic Is Plummeting Today. Is the Artificial Intelligence (AI) Stock a Buy for 2027? - The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOYWt3bWRHS2ZfV3dLbFp2Y3I1TEdVNjFKNHZnSUFSU3BZSlFNOUJGUmp0eXNXTXJ2QU4zclRmOW5BbjdjcFN1V3VPemFGeThwTGtENW4tVkhNWnFLeGM5NzJjb2pjYk1kOUVFczVKWHoxZzRXRFRFRTYxOFVHVTBPT3A1SFl4Y2I3YWp3MnI2ampldVZrZ2R1cFh1aGowS2NZcFNkcmlZaWREcmtGU3RnYVNxSUJDbk1DOGxlRVdieVF0RUtpbkUyRUJDMFlRd1ZsVlJnUDdOVVczMzU1LUwzZENsMWpvNjljSDF0Z1JrNW1FSXJLNUpVXy1RTHI?oc=5",
-      "published": "2026-12-21T18:30:50",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPdDEyLU54aHFKaVNZYjFzc0NwT2R2S0d4Y1hodDRyOWVTT0tTdl9XNWg5THlGY0pScXZFVDJNcWZhVDAwUlBMMHI5Rmo1akYydHdqTmJmRklvcVE5bzJZYVFnUTV0aG9oNWxkSklVRUV5QTVrQU9zSnVvelM2V2xVOXh2d0k1ckpBdGM4elNwR2lKdW8tV0pnbU5IVWFOZkJoQ0Zuc05jYlNuNWJTYWpBSkIxNDFsYl9sQmJVbFpHUjlQMnhvWFE5WHdFd0lNMEtSeFlGeDNFcTRSbE5rTjFrdVJtQlE4X0RRN2t6TXl5bnJqRG4yMmNXTXF3ZHUzdw?oc=5",
+      "published": "2026-12-21T18:35:29",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "Financial Post",
+      "title": "Nuclear - Page 7 - Financial Post",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1aaGZpSGdwWGh3SENaa0tFSjVvSjZUbnpnekpjc1pBa1ZPMF9Lb29NM3FOYnNWNnhCOFROcnNlWlA4NTlDZDMyTjlBaGdpNWZSMmhOVThGcEtMdG52UGRFMFFBcmRlVDQ4?oc=5",
+      "published": "2026-12-21T18:30:54",
       "date": "2026-12-21"
     },
     {
@@ -26,6 +901,20 @@
       "date": "2026-12-21"
     },
     {
+      "source": "CBC",
+      "title": "U.S. picked to host Billie Jean King Cup final 8 in multi-year agreement - CBC",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNkZJaXZ1RlRrbWUteTBjenNrVm5BaWgzV3l5a1FSMVJiTV81ajJZalZ2eE9XVEdJSXI4bWw4TzNsSXRfZ1FTczAtRDFlLVhkVTNXODJKV1BoTE1Vb2VZYlhVSk1hSTl6bkd1REtoX0F2UHlGMk1fVmNHbjBKcVdXUGU0ZngzZTZUWUhQdnkyeGtVNG8tMk16aThqbW1fUFExT1hlZw?oc=5",
+      "published": "2026-12-21T18:20:11",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "CTV News",
+      "title": "Sidewalk plow operator allegedly assaulted in Waterloo - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOGhKaXdoeHk0cW5ycmxHeFpBUEY2WXdzSTRvNkV6aEJZcWJ6OVJISlRheHlpR2xqMm83WThzUmlMZVlpZW1oandwT3FuSEtkTlhmRFI5ZVlJQ1I1WkZ1bmU0SGEwSGlFUU5hZUsxYTI2ZmV2bTJLclVTZ3BoQ3Jwd01aWk0yTDU4Z214V1dZU3JRY0RkSjVXTVRTVm0?oc=5",
+      "published": "2026-12-21T18:19:35",
+      "date": "2026-12-21"
+    },
+    {
       "source": "The Globe and Mail",
       "title": "NKE and GIS Dividend Risk Potential from Options Market - The Globe and Mail",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVGE1Z2FHeVJpMjU3aC03dEpkLWw3QkxkSy1yVFVHaXFwR1NCeVpINDloMU1kdU5oa0FmLWNHRXVKT1JjU2V4S2NpbFVoYjRnUmdsWldrM0xOa2hiZFF6WTNMUVRnTU1udGptYkhYQy1JQk9pWHoxTlJlMk1IaUNXc1hOLW40dlRobDZXb0diOUpRSUZTSlBicGdVbVh3YVNQU1gweU9CYXR4VzBLSmRYTGRFVVp0dHc3d2RHSW1jWkppR1VtWi1mUUU3dGJqZHFSdDJjUVlR?oc=5",
@@ -33,24 +922,24 @@
       "date": "2026-12-21"
     },
     {
-      "source": "CBC",
-      "title": "U.S. picked to host Billie Jean King Cup final 8 in multi-year agreement - CBC",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNkZJaXZ1RlRrbWUteTBjenNrVm5BaWgzV3l5a1FSMVJiTV81ajJZalZ2eE9XVEdJSXI4bWw4TzNsSXRfZ1FTczAtRDFlLVhkVTNXODJKV1BoTE1Vb2VZYlhVSk1hSTl6bkd1REtoX0F2UHlGMk1fVmNHbjBKcVdXUGU0ZngzZTZUWUhQdnkyeGtVNG8tMk16aThqbW1fUFExT1hlZw?oc=5",
-      "published": "2026-12-21T18:11:31",
+      "source": "The Globe and Mail",
+      "title": "How Much You Need Invested to Collect $1,000 a Month From These Dividend Stocks - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNdkFYdFVhSEpIQU40YTdRLXllQVNaQmppRGkxZy1ET1NNV2FLVXF2S0puVXBFZHZraTJvMGdGY21hUWtkVDQwTGYzVGNKRm03d0dBVkJ2M1p6SFdmTjJEMk5md20wajZKbWJqNGJyenB0OU1mOGpZYWFJcjlFWktnMlJSZkloSkRsV0FDbVhGRGw0YnNKZGRUMTJoZHlJbVdIUng3bjV0STJwZ0tYZHdLdVJuM3NBdG1EaHYzNnNZWWZsVWY5amlBWC1iS2lyUEpMU3pWS2hGTkdhUm1KZWlsX1hQcVFaVTJnUVRjazQxOGExdw?oc=5",
+      "published": "2026-12-21T18:09:17",
       "date": "2026-12-21"
     },
     {
       "source": "The Globe and Mail",
       "title": "Anthropic Slides 7% on Its First Day in the Nasdaq 100, Snapping a Six-Day Winning Streak as Index-Driven Support Is Put to the Test - The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOWGttdXJVbmZHaWZoOXFaNkRHcERMMnotZVNQdmtRUDBYOEpTaEN4eE9QU2Q1eTBDTllsZndwVGUxZW5IaTk0NkljZElwT3lxNS04WnZMTURRd2Q2NnlwZ0NESnJHQXI5cERpMi1kUmVCcjdabUEtR1RKNENhNE1FQkdmdFhnVlkyWFhMN1VvSDBsbmpFaGZTZGU2R0I1UXozVzdHb0ZYdkdZb1gta2F3X1ZhbGhVM3pYanBaUEdLVmtmVjhCdFljRnRIN09wNlpZdjY1RlA1QmQ2Mmk5anpRN3NTdTFnOHlGTWs2ZG9hM3NJdkFJMzFFcnNpc1p2QW5RTEtEaW52M21ZSlNZYkpQUkFPRDBnc2E0QV9lWDB1N0tCNWdscU12MlE5RS12VUpVb19JMUFvR3NsNTg?oc=5",
-      "published": "2026-12-21T18:09:20",
+      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPdlhmaEVZMXFEcGU4VTAwU2dUT2YyOGI1VlJtNlNIYkZHcmVEckpNVFdiUS15UUxuZm52Ujg3djRCWEZYa0hkbVZkV0ZRTHppdllKOEtRdDliYlRUV254THg0TGVlSW4ydU1kWEhxcWE1SnpUNEtCcEowNlp1ZXNOQllncDlISzZPbFRxS19IRVRSVGQydGhGeC16LTlUSFBGMmNwM2MtRmpMcm9raEg2WWxZRVRWWE91ZTZFTkdSLTBMSlZ4UmZLa0lQeXpYa1FhN0J3UkR4SnpIcjdXSm1Zb21nMjBNVmtWeXlqalFKbURwQWN5ME1WY1ptU3hiZkR5U1ZNajdQNC1QS1JfN3o5QVpvaUdHNV9ZU3hKTGpkVjRDbWtCdVFIQ01ySHpqRjRESzRuZFhJNXZQZw?oc=5",
+      "published": "2026-12-21T18:09:02",
       "date": "2026-12-21"
     },
     {
-      "source": "The Globe and Mail",
-      "title": "Rivian Is Up 8% Today, Extending a Month-Long Rebound, but Still Down 31% This Year. What Will It Take to Get RIVN Stock Back to $17? - The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNaTc0N1kyNmFIWm9JRk9ZaHlGbUFtTlAzT0xpbDlLa05Td3ZzTkdQTl80dDJsYzBvSGN2Y2pZUEU2ckhrVTU1Y0EtQ2tka2JjTkszRWFQV1p1UlN6dExrN190VjYtMWNEWV94MnZ1UncxUzRnM0dlcm04UFJPeTJ2X0hzNl9TbzRtUkFuaFQ4Y1JjbDJGdXlhX3lFUmIwM2xKaG9Fa28wNTJacl9jR1FkaGhzb1NCc3NJOWNPQ0s5ejhGNnV5ejQ4MEpFT3BFb3VYRTYxcmxsVzZNUFR2X2VkWGx6X1VSck1NekpiQkxDRzBkVTdfNDBVaFBXT2ZhMm5kNTBRb1BQZjdWSFFwLXhlZ2swNXpkLWpSTVRRbW5mVlVYXy1hZWotZ1Z0WWNYUDhDSnloNmlR?oc=5",
-      "published": "2026-12-21T18:09:17",
+      "source": "CTV News",
+      "title": "$1M donated to help build cabin community for unhoused people in Clarington - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQU0NZdERIMk5DbUFnMzgtVktFdEVobHUycDVzcXJVcmFnM2lMX2tXeHZzZlRyS1JkbmpKRWRFbUJUbVAtaTdzMHJldlNrMHZ3VHo3QkVOYmVPeWd4TnQwR2RiMF91Nk5ZUkV2Yk1OZXNST3lFaGRUeVh3ZkdDSDRVTUJCNXFPaEdEeFNrZldiM3VEdGdvSzFlUXNCQVBaUTE3bDBLcE5iR3dNTktPc1NwcS0tVVBmZ1lUUWNETTIwNXZySTQ1b1E?oc=5",
+      "published": "2026-12-21T18:07:04",
       "date": "2026-12-21"
     },
     {
@@ -61,6 +950,13 @@
       "date": "2026-12-21"
     },
     {
+      "source": "CTV News",
+      "title": "Vehicle stolen while warming up in Erin - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYWgtX1FwTXZDVFQtMThuekh4Q1d3a3EtMjJVbktEbzNHeUl4dHlFLW93MmlXZkdRNmZhVmtqZkJxX3VWTnNNUUNsQVZ0OGhaZmZiY2tCc1MzZkFTR3ZOMkI5blM1LUR2RmhFb2MwZ3h6c0JnQ1hzREhvTXlYS3dLR3lYQUtEUUxn?oc=5",
+      "published": "2026-12-21T17:56:06",
+      "date": "2026-12-21"
+    },
+    {
       "source": "The Globe and Mail",
       "title": "Why Anthropic Stock Is Down Today - The Globe and Mail",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdXJULWdYYlM3bDZqWi1RR3BFQ1FGellFRzVoRDhEa09wU3hDR2t5VnBGQk1SSm1laTRGZDdNdjhlUlRZZlZiSjh0dHhSQXdfSFNSMDV4emVUZEpUMmtiaElmTU5LaHdYalRpeHNYZ0dUdXF5ZTNQYk8tTTducm50bGE3alJTb0RUM21CUEdVTTQxYm5kM0Y3WGlJd082LThuWVNjaFpRY0ZwMV9QQVI3RzYyTXRBREJC?oc=5",
@@ -68,17 +964,38 @@
       "date": "2026-12-21"
     },
     {
-      "source": "BNN Bloomberg",
-      "title": "U.S. stocks tick higher as Wall Street heads for a 4th straight gain - BNN Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVFc4b2lBZGZFVUcySHAzQmFzU0kxU0VUZlptMFo0ZFBFMjhkR20tWWhCX2d3WVZwcXYyNmE5UmRGNkVMcS1Fb1lrMUtIUldseUxwMUVrRk5adVRQTVRyRzI4YUZJZTBYLU1VNUxxcVFoM1JfdXJ0bmFlaFVaUmZxNlFSTFVsVjJCOUpVeEpySUZHZTRmaHFV?oc=5",
-      "published": "2026-12-21T17:48:11",
+      "source": "CityNews",
+      "title": "Singer Frankie Valli, frontman of 'The Four Seasons,' dead at 92 - CityNews Vancouver",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcHpTUTduZzlZNmxLTXR0RUZhcVZHZHZZeVJlSG85S0xSUmpGN3d0b0ljQS1qdERFS2hSdk1OWmFpQW1ucFZmVkdQVGpCbjhoTU9kN250bWxSVHZIS3FELUdZZW1SaWdkeUgxVVgxNEd5Tm5BbzFxaEZVdTU1ZjlfU0hSREppd243SnlFNF9jZllaeE5FRnRFTWhFc2VUaFNQR1Jtd1pLRlZPVUZH?oc=5",
+      "published": "2026-12-21T17:52:00",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "CityNews",
+      "title": "Singer Frankie Valli, frontman of 'The Four Seasons,' dead at 92 - CityNews Calgary",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY3lIUFVjdXFEXzZVVVhYVGJRajUzYmdCTWw0R1Z0NTRoSmJ5NmlkaElQcHlXNmhOZFhadU1LTkx3T3dqOXlPZ0xxdFBFdWw0N2pMeWJNWUlZWDFHdXpJY21MU1RkRDlQTHJRQzVkZ3Q4MUZ0MXdveDJnTFpncUN4Xzd2Wm03VWhxdVhLQUNaaEVhWllvLWR0UndYNVhvUDJvaDhvMkJaamQxZw?oc=5",
+      "published": "2026-12-21T17:52:00",
       "date": "2026-12-21"
     },
     {
       "source": "CTV News",
-      "title": "State funeral for former PM Paul Martin to be held on Jan. 30 in Ottawa - CTV News",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUUZ4MUg4NXZKSGhDRW5MT0RjVlo1VjBfSi1YMThJaXFzOVloMVExdjYxdXRfdFhMM0l1N1dHcEZjbEtCbVFxekNGUlpjekNLcFRmYWIyVUdGMzJnT1RjWFlWX01TeWVqbXU5RDJiRHdZTGNTenN4c1I1eUlKRUlWT1Znc0FPU1hCMkEwV00yTGdtbkxYVHB6Q0dkNk5aNUxERDhVNWRia0F6ZnE1WjJQNG8ybHFxcEZ3RUcyQnpR?oc=5",
-      "published": "2026-12-21T17:47:33",
+      "title": "Windsor police conduct 485 RIDE checks, make no arrests - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUVNfQklhaXpMRXl6YUJMWWY5dWFpRFY1UGJZR3ZhSGlQSm51WWVFZVhvY0lTUDhsaVFnMzJ5U3lQQTc0RWY3LXFnVlVjM2NvSHk1d0lnRzRIYXF2MjRoS0RGU3Ftd2RLdWxlenZ4anVpOTZ6bHZaU0RtMTJsZkxELUpUQVpoRHdEckxucm1iRWZRMWRQSEpOUzBR?oc=5",
+      "published": "2026-12-21T17:51:27",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "CityNews",
+      "title": "Antti Niemi, Stanley Cup-winning goaltender, dies at 43 - CityNews Calgary",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOb2tNQm1Ec2tMb2l3Wk8yejlLbFhWUzI2X0p3RDYxcUFDX1FtNFJITDRPZkdqMUN1bXJIZTRtT2ZhQ1lhd0I3czc4eEhmdDFPTXBMd0dnZGxqaFlBNkdBTzFFNDU3c0pPcnJ3WHFsTkNWM1BJWW56dkFtV3lVZmo4Um9FODdod19PRXJXNGh2dnRWWXdrVHE1YWRvbHltU2k0?oc=5",
+      "published": "2026-12-21T17:47:00",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "CityNews",
+      "title": "Antti Niemi, Stanley Cup-winning goaltender, dies at 43 - CityNews Edmonton",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeERUQkZNa01TdzhDSWxOZWpnbnluN2ZEY3J2LTFQY2xBSHVhMmlNM3JjTGE5ajQwMFYzYjRJYWFOVXhyLWVCeHd0QmJmalJRTjNDZWhjdnFQajdkTXZpcWZGMmlETm8xYVlBc0ZndWJEVkRVaGV4UTBZVWdYOXptcm0xSktRcmxIbndoVDAyTS0tN1NzWFBwN2ZxY3lKZE4xR0E?oc=5",
+      "published": "2026-12-21T17:47:00",
       "date": "2026-12-21"
     },
     {
@@ -117,24 +1034,52 @@
       "date": "2026-12-21"
     },
     {
-      "source": "The Globe and Mail",
-      "title": "Global-e Online's 2027 Outlook: Profit Rises, Moat Widens, and Shopify Partnership Deepens - The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPWk1JTm5STjFjdmhvRXBZU0hnbFJXLUJ2LXZoY1pIVHh0YWdXN3p5OFRWbGw0NFBUVFFIaE0zRmlJbkZJdi0xb1puNV83RkFxdktOMEJ2Z0ZxOGswcldyYmlBdXpqUW5iNXB3cnBPanJfa1FtSWRrZFhDRmhlY2hGWUlmSm1EckRLLTVZTHByTVVIRXpoOS1mYkowV1p6QktiWGVfNzVoZmFOeGZLblB3UUlla3BJbDJJVE5wN3ByQ0dYSEVlSkpJYlFlSXc1NHk4SFptMnpteGxEZ19hNG9mWmVaS1lIV3NHd3YtZmpBYWJkS0pITVZMYUJBeWJRM2gzcHpUSw?oc=5",
-      "published": "2026-12-21T17:36:53",
-      "date": "2026-12-21"
-    },
-    {
       "source": "CityNews",
-      "title": "These were the top baby names in Ontario for 2025 - CityNews Ottawa",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVG1pSDNZeElGR1FZcXAwTFktejItUEFvSnFkOFVOc3RZbF8wUkU1eXBoa00xMUR5eGltb1FtUkJpT1ZFNl9ObVhfanlBQzlZeV8yTWRvOC16aWFpT3RBVmFtd0JHWk1ELUFfekY2MG1OSU51RURuR2U5eHBKSzkyQVNFbW94VlJkWEk4QnVNWXBLa05tc0RwUmNB?oc=5",
+      "title": "These were the top baby names in Ontario for 2025 - CityNews Kitchener",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTXlSVjBrSE5IN1JKa1FGZzg0aHE2N0MtejQtMFltcFRqRG9SelVrZlRid2NMbXM4Qlh6VElfbnZoUXVNeHhHdUVBMmwybGY5VmJLcVFkQmx2d1A2MjBjeHMxOXV6QmtFSVo1UTVRMnBzQmhCYnpJeXJ5eE1ZNG5OSTZhb09fVk1EdWZBQ1hhMVA3RWRGVlpnTWRRenFrUQ?oc=5",
       "published": "2026-12-21T17:36:00",
       "date": "2026-12-21"
     },
     {
-      "source": "CBC",
-      "title": "Aklavik, N.W.T., relies on power at warming shelter in Day 5 of blackouts - CBC",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaWRYUmUwb3Z2TUU1Mmd6SzVIQS1TMkswRFVTQWE4UDNlZDBGN3h1THEyVXdjMmtIc2k1WFl3RFdZeTdGLUNMeTEwc21Gb1BMX2Z1eDgxYjlQSW1tTlBfQS1vRm5TenhnclpyRWtVVXVNbVprTm9oREVzbzZHZnJzbnpaeDlmemhSYmhaa013?oc=5",
-      "published": "2026-12-21T17:32:23",
+      "source": "CityNews",
+      "title": "U.S. lawsuit calls Trump's re-naming of Lake Ontario 'petty' - CityNews Calgary",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPS1IycllPMG1XTVBDUFVrZVdYaW9pdmRrQ2VrSFdiLThhN0prNWlFRlJTZ3lTek15VkFseGdvUFE1TkRRVnpMaXYtR1h2Z3FxZjE3YUVzTzVhNjJEZVlmdmNwLWpXYmdmVWtncGhmbzZHNkNIaFN2TktRSXprT0xyYS16ZVNTb0NVTjM2VGNhQWdyc05yZ2RabnpwTS1XSFRPOWlnOQ?oc=5",
+      "published": "2026-12-21T17:34:00",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "CityNews",
+      "title": "U.S. lawsuit calls Trump's re-naming of Lake Ontario 'petty' - CityNews Edmonton",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMzNicVhEV2F6bHZrVlY5Q0dURFRZQ3pNdGFZZE1aYVVKZWRFbmRZQTFEUmVXam5mN3o0YVd0X0xyaVpjZHoyckxCVjVWWU1yeUZ3S3IwOHh1SGVIT3FadW92VXBpZG9naTBRd0oxZ2JyWFZITjhxVGJZUmtHdzFtNkdOVENSTnZRbG5ZT01iU3BoQVVTZ3EtX3hiNkxIUzFXYWM5Mlp3?oc=5",
+      "published": "2026-12-21T17:34:00",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "The Globe and Mail",
+      "title": "Alphabet is Overvalued at 18.84X P/E: Buy, Sell or Hold the Stock? - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPX2VmRnYwTFRxdWdLN0JCY2lXT0hveThndWk5QkNIUkJFcERrUEx6TVl4cVlQNGdDV3ZnRTdPMG9rLXlEQmp4Q2pDdkdJbjdCalZNdUNNYk0wVWN0Vktkbm50dFU5OGtlLUwxbnBPYnlmdjg3c0NKR29va2tndVVuR2dTMUo1YThIVGp2S1V0RWZtaG8zRHc1WXFIb21uZDRhc0dBb09ENjRnT3RlWjBpQmpybDFjaFhheTh4Sm9BVUotSHRFc3RHRDNNYTlxMmpEQ09mcjNnUXBLUXpOOHNZ?oc=5",
+      "published": "2026-12-21T17:32:57",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "CTV News",
+      "title": "Ottawa Redblacks sign receiver Ayden Eberhardt to a two-year contract extension - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZTlkVEhVbkxkMVA1NVlnSmU2LUpadzc2eFBrQldSSWxzUW54MmsxSlZBVzRYcUdYUjlwUWgwZnlUSktLUTNYNldwRmdaVkl0NkFJNHJaT2JjYV9xcW1ZYW1Ed0NPSEQ4b2p1WDJGdnF4YmhBdmNiTWRQajFZTm9lcVBzbk9rUUpuZXJERF9zS3BLWnlxNU5UbU15T1pQamlNUU00dHV5VHpaQlFadmhWbzRZb3QwWXJ5anc?oc=5",
+      "published": "2026-12-21T17:30:35",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "CityNews",
+      "title": "Actor Lance Henriksen, known for 'Alien' and 'The Terminator,' dies at 86 - CityNews Edmonton",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYnIyOXhpc2w2cjJ6bHZoZE0wZDNBQ0Fvcmk3OEw3X2VFUUlMcTlxRl9uNm1GT3FrMG1FWHB3bXhxSzVZaHVnU3dNNUlrM2RjX2ZSNHk5a3duQ0o2eGZLYVhnQkRCN3hJVTV4VFJ0MndoNDlWclNDT25heFRkMnZBN0NCX1BLajRPVHBycVlZZkJKVGxrUzJuT2xpQXRSQ1JMYnpRVHgtckdVenNEVEVSZ25ZSFk?oc=5",
+      "published": "2026-12-21T17:30:00",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "CityNews",
+      "title": "Actor Lance Henriksen, known for 'Alien' and 'The Terminator,' dies at 86 - CityNews Calgary",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcDV5X3pyS0ZJc0V5QkY1RkdWR09pTWd5UjNqUVFTby0xTEFxQlpLZXVKMHp4RzlaS0Q5UTY3eGVhcF9OUno1R2I5Z1NlRVIxS1NPajJJX3Y2bGh0a01RdERNVHl6a05mcng2SS1JdWZBSzBwQUlxR3FkSmxMNkR5dHFkQmRFaHMzaUhEVVdwNVRJQXdpbW90NU1rYWlKcFd4a1NoTVRWRWF6UlNkRkNvUjNzcw?oc=5",
+      "published": "2026-12-21T17:30:00",
       "date": "2026-12-21"
     },
     {
@@ -152,13 +1097,6 @@
       "date": "2026-12-21"
     },
     {
-      "source": "CTV News",
-      "title": "Anthropic slumps on first day in Nasdaq 100 as index-driven support put to test - CTV News",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYUZtN3pfNmFtNW1FdWtRaWxXRkswQm54VWRCeFFSNWt4alIxd1pXNGZtaWJiVExhQnF3d1VPU0dXMmhSbVlZMVUwRHBnNXRuM3NtV183aHZkTElOYnk1MzR2cmNSZjRpUWI1TUF2M1ZkOHZEU0RTVnZndEtpb0tLUWh1emZTMFBMM1E0VEl2SEVRY0paYktTNDJCQkw5b1k4Q0pVRnZFQktkSUtVRWdSeDRMLVdadmZaOFlWdQ?oc=5",
-      "published": "2026-12-21T17:28:21",
-      "date": "2026-12-21"
-    },
-    {
       "source": "BNN Bloomberg",
       "title": "Anthropic slumps on first day in Nasdaq 100 as index-driven support put to test - BNN Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOSk43aW5WaWxjcDVwUGJTZzVZOE1maWNNNHBveWdmVVNkeE5KNVdHMmF2S2pjbVVJX0QtY1pETHRPQXJ2S1hZSklaTUpva2EyQTdveVdUNExJVUhockpWUFJDcDY0cm9vOEh5LWN4bEhSMEVjRG10eWVqSmc5cGxRMnVqVmMzd0RpNzVLc0tUZ3htWjVpWjZFN0VSSXU3c0pyc2MxYU5tZnBuVnZ1N2gzZ3BrNm9YUzNjMkRtbGpYcTZjR2RDci1VRXo1Q0MyUG9tTmZyRUZLSDhnQ1doNTFtVHdRQmJyaGM?oc=5",
@@ -166,10 +1104,10 @@
       "date": "2026-12-21"
     },
     {
-      "source": "The Globe and Mail",
-      "title": "Alphabet is Overvalued at 18.84X P/E: Buy, Sell or Hold the Stock? - The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPX2VmRnYwTFRxdWdLN0JCY2lXT0hveThndWk5QkNIUkJFcERrUEx6TVl4cVlQNGdDV3ZnRTdPMG9rLXlEQmp4Q2pDdkdJbjdCalZNdUNNYk0wVWN0Vktkbm50dFU5OGtlLUwxbnBPYnlmdjg3c0NKR29va2tndVVuR2dTMUo1YThIVGp2S1V0RWZtaG8zRHc1WXFIb21uZDRhc0dBb09ENjRnT3RlWjBpQmpybDFjaFhheTh4Sm9BVUotSHRFc3RHRDNNYTlxMmpEQ09mcjNnUXBLUXpOOHNZ?oc=5",
-      "published": "2026-12-21T17:25:52",
+      "source": "CityNews",
+      "title": "CDIC apologizes for ill-timed warning on cyberattacks - CityNews Calgary",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWXFRV0x2R3l2MzV4bjE1dXRnY09YNUJ2RFAwN3R0Wk1nWV9qN2FrZXpIZ0pWQzc4UjBmM0pETnljazNlX2tUclJHV2FTTXR6N2V0SWU1aFl3d180RUJWMEUtOGFzNFlBTFZ3cmx1UWVwVjV3TlRKM3JWbWFnMG9jVUFFZnhsRzk4UzdOdnFYSmRIMTF1aGNoTFlMRU5Ca185?oc=5",
+      "published": "2026-12-21T17:28:00",
       "date": "2026-12-21"
     },
     {
@@ -180,10 +1118,10 @@
       "date": "2026-12-21"
     },
     {
-      "source": "CTV News",
-      "title": "Cuban Canadians urge Ottawa to do more to tackle suffering in Caribbean nation - CTV News",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd0tuckdUNFdUREFYc1Q4bXZUYkNlSmREMnBPb2M1YmlvaFlpMjZuTGZPTXRLMFZSd2wtYW1ESURZQ05CN2hwT2tLR2xBV0RPeGZTcDFFd0ZsbkpGYzBEZEQxcElFQko3ekdzMk9zVm5RcTRtcVdoMEFJNjhVR3I4RWxadTVWZWFoUjlIQl85SnMzTGRRcU5TcUttZ3o4ZDg2cFNfZFZhWWhBSVhueEtJUGt4VjV2Q1k?oc=5",
-      "published": "2026-12-21T17:13:40",
+      "source": "CityNews",
+      "title": "Reversing Trump's Jan. 1 tariffs on Canada among agenda for first 100 days: Schumer - CityNews Edmonton",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNV3lEeEdpZldJVFg2N3FwdlpqVmN3aG5FNU9vRm9VTWdnNUNIYTFYWlBRV2xfdk0wVFFTeTN3eGtzbEkyUzVzOG40LWhQMGIxb3hWRGdzSlVPU1lTc1F2YTljVHVPZFlKSm5YVTg1R3F4bGZIcW5MUWtpSDFNclJDT0NYcHdoalJfaVY1OFJBUFdrbFBlU3Z3a2dJaFZOVjNBOG5QNlVuQXBfN3hxMXZRZTkzVk9WMzBudWEzelVVZ1FFUHNGb3c?oc=5",
+      "published": "2026-12-21T17:19:00",
       "date": "2026-12-21"
     },
     {
@@ -194,45 +1132,10 @@
       "date": "2026-12-21"
     },
     {
-      "source": "CityNews",
-      "title": "Antti Niemi, Stanley Cup-winning goaltender, dies at 43 - CityNews Calgary",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOb2tNQm1Ec2tMb2l3Wk8yejlLbFhWUzI2X0p3RDYxcUFDX1FtNFJITDRPZkdqMUN1bXJIZTRtT2ZhQ1lhd0I3czc4eEhmdDFPTXBMd0dnZGxqaFlBNkdBTzFFNDU3c0pPcnJ3WHFsTkNWM1BJWW56dkFtV3lVZmo4Um9FODdod19PRXJXNGh2dnRWWXdrVHE1YWRvbHltU2k0?oc=5",
-      "published": "2026-12-21T17:08:22",
-      "date": "2026-12-21"
-    },
-    {
-      "source": "CityNews",
-      "title": "CDIC apologizes for ill-timed warning on cyberattacks - CityNews Calgary",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWXFRV0x2R3l2MzV4bjE1dXRnY09YNUJ2RFAwN3R0Wk1nWV9qN2FrZXpIZ0pWQzc4UjBmM0pETnljazNlX2tUclJHV2FTTXR6N2V0SWU1aFl3d180RUJWMEUtOGFzNFlBTFZ3cmx1UWVwVjV3TlRKM3JWbWFnMG9jVUFFZnhsRzk4UzdOdnFYSmRIMTF1aGNoTFlMRU5Ca185?oc=5",
-      "published": "2026-12-21T17:08:22",
-      "date": "2026-12-21"
-    },
-    {
-      "source": "CityNews",
-      "title": "U.S. lawsuit calls Trump's re-naming of Lake Ontario 'petty' - CityNews Calgary",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPS1IycllPMG1XTVBDUFVrZVdYaW9pdmRrQ2VrSFdiLThhN0prNWlFRlJTZ3lTek15VkFseGdvUFE1TkRRVnpMaXYtR1h2Z3FxZjE3YUVzTzVhNjJEZVlmdmNwLWpXYmdmVWtncGhmbzZHNkNIaFN2TktRSXprT0xyYS16ZVNTb0NVTjM2VGNhQWdyc05yZ2RabnpwTS1XSFRPOWlnOQ?oc=5",
-      "published": "2026-12-21T17:08:22",
-      "date": "2026-12-21"
-    },
-    {
-      "source": "CityNews",
-      "title": "Actor Lance Henriksen, known for 'Alien' and 'The Terminator,' dies at 86 - CityNews Calgary",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcDV5X3pyS0ZJc0V5QkY1RkdWR09pTWd5UjNqUVFTby0xTEFxQlpLZXVKMHp4RzlaS0Q5UTY3eGVhcF9OUno1R2I5Z1NlRVIxS1NPajJJX3Y2bGh0a01RdERNVHl6a05mcng2SS1JdWZBSzBwQUlxR3FkSmxMNkR5dHFkQmRFaHMzaUhEVVdwNVRJQXdpbW90NU1rYWlKcFd4a1NoTVRWRWF6UlNkRkNvUjNzcw?oc=5",
-      "published": "2026-12-21T17:08:22",
-      "date": "2026-12-21"
-    },
-    {
-      "source": "CityNews",
-      "title": "Singer Frankie Valli, frontman of 'The Four Seasons,' dead at 92 - CityNews Winnipeg",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNX2hFY3JNN1FhLTFOOERxZ0dRT3JHNTVzXzgtaTNlZjFDcERpd1ZjVl80SVoxMmVjZjVFQVBRM3doaUZmQXFaQmNBdXlqYzJLYm14ZTlVZEVJX041WjRsd1FGdm9BQ0JwWVlOanJOdjVhRktfSGZuS1NoLU1zeWZUamFOcTlEZUFZbExYdTRfZFQ2SkNOM28zTkhWUG84M2ZpR0FFTFZrYzlWX1k?oc=5",
-      "published": "2026-12-21T17:08:00",
-      "date": "2026-12-21"
-    },
-    {
-      "source": "CityNews",
-      "title": "Singer Frankie Valli, frontman of 'The Four Seasons,' dead at 92 - CityNews Vancouver",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcHpTUTduZzlZNmxLTXR0RUZhcVZHZHZZeVJlSG85S0xSUmpGN3d0b0ljQS1qdERFS2hSdk1OWmFpQW1ucFZmVkdQVGpCbjhoTU9kN250bWxSVHZIS3FELUdZZW1SaWdkeUgxVVgxNEd5Tm5BbzFxaEZVdTU1ZjlfU0hSREppd243SnlFNF9jZllaeE5FRnRFTWhFc2VUaFNQR1Jtd1pLRlZPVUZH?oc=5",
-      "published": "2026-12-21T17:06:47",
+      "source": "The Globe and Mail",
+      "title": "Lululemon Stock Just Had Its Lowest Weekly Close Since 2018. Time to Buy the Dip? - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOQmtYeko3NEwzQ2lKVWJBcE9JLVk1MmxRYVBMZHQ3Ui1Zc0c5Z0FJUmQyWHllV2VESGRwaWxyMzhGdHNTQ1h0emgtX3I5MDFwMERUVC13UG9YNktTQ3FWTktUTFhMWkZRcHpNaEcwVWtPdmdmYzNIMzlyZktDQkpKTDJUSnU3QUZaLVhTczlEUXFBQnpZeHAxc05VajlpM2pzanpTVE13YldnNHNBSnRNQ3FmRVF6ZWRrNWpxNlE5bHZjRG5qalYzOTN3MW9DYm9ObTRodFlza2V4cjgwU3JITEFvWW1yOXVoLU1HV1I2QV9wNElVcEE?oc=5",
+      "published": "2026-12-21T17:05:29",
       "date": "2026-12-21"
     },
     {
@@ -250,13 +1153,6 @@
       "date": "2026-12-21"
     },
     {
-      "source": "CityNews",
-      "title": "Singer Frankie Valli, frontman of 'The Four Seasons,' dead at 92 - CityNews Calgary",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY3lIUFVjdXFEXzZVVVhYVGJRajUzYmdCTWw0R1Z0NTRoSmJ5NmlkaElQcHlXNmhOZFhadU1LTkx3T3dqOXlPZ0xxdFBFdWw0N2pMeWJNWUlZWDFHdXpJY21MU1RkRDlQTHJRQzVkZ3Q4MUZ0MXdveDJnTFpncUN4Xzd2Wm03VWhxdVhLQUNaaEVhWllvLWR0UndYNVhvUDJvaDhvMkJaamQxZw?oc=5",
-      "published": "2026-12-21T17:02:10",
-      "date": "2026-12-21"
-    },
-    {
       "source": "BNN Bloomberg",
       "title": "TikTok shop is coming to Canada: Who wins? - BNN Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaHJjUGI0R2d2VE1RNHlqLVdLOUxpQWRnV2xiRTFTTTVTOXRsOTFUTEo2MW9lR1Z1eVhCWHNxWG52UzBTekJwWDZQRUtjRGROT1AwUGtNYlJFYlFzWnRpb2VHWDFtXzZIU21EZTdDWDFCXzBQNE9Ycm9LN0FkbFZ3RW51RExzR1ctVjQ5eDdPaw?oc=5",
@@ -264,17 +1160,17 @@
       "date": "2026-12-21"
     },
     {
-      "source": "CityNews",
-      "title": "Antti Niemi, Stanley Cup-winning goaltender, dies at 43 - CityNews Edmonton",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeERUQkZNa01TdzhDSWxOZWpnbnluN2ZEY3J2LTFQY2xBSHVhMmlNM3JjTGE5ajQwMFYzYjRJYWFOVXhyLWVCeHd0QmJmalJRTjNDZWhjdnFQajdkTXZpcWZGMmlETm8xYVlBc0ZndWJEVkRVaGV4UTBZVWdYOXptcm0xSktRcmxIbndoVDAyTS0tN1NzWFBwN2ZxY3lKZE4xR0E?oc=5",
-      "published": "2026-12-21T16:54:29",
+      "source": "Global News",
+      "title": "Neurologist & sleep medicine specialist weighs in on Alberta’s move to stay on permanent DST - Global News",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMXVnYXBldHEwdkhTREYwT01icjNtUm5tYkpTWm9KdVRmeVVOSjBVSWV1a295QkJna0Z3NzFoVElyLS13Z3hnWlJ0azlPMm5Hd3J2OEhUY0d5Vi04aXk0ZnNramp5OG1mZXc2Vk5FdUxfSmk3cGM4QTFYMmxYZVU1cEF2QUN5T182MzhpSFRBRXdrY2NlVWxPek5ZZUpyTlhRTm43Y3RsU09VVWd0QUJPdktNcl9Ram9WVWo3bl9UTUlWbW1GSmc?oc=5",
+      "published": "2026-12-21T16:57:09",
       "date": "2026-12-21"
     },
     {
       "source": "CityNews",
-      "title": "Singer Frankie Valli, frontman of 'The Four Seasons,' dead at 92 - CityNews Edmonton",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQ1ByWklFRFh1MUhTSS1BOXQ4VXhLbDJfM0ZYUU1ZSmQyMDdHNlZTOWtGZThibEtaRzFQSFNpdnFlT25RS0J6UWVUcWpjaC1LTU5BSWsybERQVHpKeXV4RDRFRlFsenRDNnlEUFJiX2JrVzQzOWhKbUF4eTVFOHRDT1k0SjhrUTJxeVZJQnFpOFlOZEJLZDRmdkZKM2EycjlsTVlMLTdlS1AzUUE?oc=5",
-      "published": "2026-12-21T16:54:28",
+      "title": "Antti Niemi, Stanley Cup-winning goaltender, dies at 43 - CityNews Winnipeg",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWTVpeS1IdXdmQTBzMUprV2dCbnNPcFdSN21NZm5pMG8yb2dvcm5VeXFQUXUtT19YUXpzYnFSb3dzeWxEMU9WaVkxdW9MS0I5RjM2UURYcGQ5ZExnVU5CVERfZWJtaW9SSnBzS0hBWkVPd3pyemlyVXZvY2JPY3Via2x4U0h5ZXJYNVo2UnQ1cXloNXNjV25MNnVDR25OSDlzTlE?oc=5",
+      "published": "2026-12-21T16:52:57",
       "date": "2026-12-21"
     },
     {
@@ -292,31 +1188,10 @@
       "date": "2026-12-21"
     },
     {
-      "source": "The Globe and Mail",
-      "title": "A guide to understanding AI jargon, from 'alignment' to 'hallucinations' - The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPTnpQakZETGk2OVFWUno4UGFOMFQ2Q0VsQTBxVXVTZjhScXVnMHhJeGZKbm91ejVNMWFZNTAwVTNmOE5nT0tjNWt5VUF5ekFDaUpWYkU2Z2hvODgwcW00NW1Oa0cxenBEcTR4cG8xYW1MUVNFWG1UNEVWbmZLUzlrd2JCdXF6OGFfRE9qakpHSVJpd0F5SkdTdEJRMmxUei0tX09hLTZfcmtPR0hZMmdtZXBHSm42cnVBVURrNVd2SkFEWXlpal91RHFIbW5UTmFBMXZBR3BkNjJZSkFROGVaOUpIMTdzaDUx?oc=5",
-      "published": "2026-12-21T16:50:49",
-      "date": "2026-12-21"
-    },
-    {
-      "source": "CityNews",
-      "title": "Reversing Trump's Jan. 1 tariffs on Canada among agenda for first 100 days: Schumer - CityNews Edmonton",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNV3lEeEdpZldJVFg2N3FwdlpqVmN3aG5FNU9vRm9VTWdnNUNIYTFYWlBRV2xfdk0wVFFTeTN3eGtzbEkyUzVzOG40LWhQMGIxb3hWRGdzSlVPU1lTc1F2YTljVHVPZFlKSm5YVTg1R3F4bGZIcW5MUWtpSDFNclJDT0NYcHdoalJfaVY1OFJBUFdrbFBlU3Z3a2dJaFZOVjNBOG5QNlVuQXBfN3hxMXZRZTkzVk9WMzBudWEzelVVZ1FFUHNGb3c?oc=5",
-      "published": "2026-12-21T16:49:48",
-      "date": "2026-12-21"
-    },
-    {
       "source": "Global News",
       "title": "Kids ready to lace up their skates for Ben’s Cup - Global News",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS20xYmpSMnhhTnVpODhubTRaQ1p5YktKNmE1UGJySDJYeThTLVdzandybHREZXc1bExaa0g5a1lGRjIwZWJXVlNTVUZSX3M4ZnI1UUNrTlVoRHRXem1hX1BNUEYwZmZVdnZVcVFjamQ0WW5sUWpLRUNOekdVemgtc3RyRXFQV1RNUTQ3NzZB?oc=5",
       "published": "2026-12-21T16:49:15",
-      "date": "2026-12-21"
-    },
-    {
-      "source": "CBC",
-      "title": "Black Hawk helicopter deal cleared by U.S. Congress after trade war delay - CBC",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORDAzbzZ6M2FSeXpjelNqamczaldwdU9LeC1YS2NvbGNlbVpydXNMQXk3dF9YUEZRSUFLcjR3Sk1XaFRsZ3U3SW5LRkl4djdrRzdnNXYwVTZ3NzZlY0I3MzFTMWJCamxadXdpYnR3UDdEZDh2Rk9hdzZ6WDktN0VYY2lZUkVULTZVRmJFMjQyVlk1M05Qb3lvWFppblIwZw?oc=5",
-      "published": "2026-12-21T16:48:32",
       "date": "2026-12-21"
     },
     {
@@ -328,16 +1203,9 @@
     },
     {
       "source": "CTV News",
-      "title": "S&P/TSX composite up Monday morning, U.S. stock markets also rise - CTV News",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMUFPelM0ZWp5RDhHend4dTIxUk1kWW9UWl9jOE9KUHd4aEEzeVJsdTJadE5QQnRsX0Z4eUtRY0V4SkNzZjNLeVdGai1FU0dVVTJFN1RGbjZUUGdybE94UEx3TDA0VUwtNWd4b3FfTVUzczk1QnZadmxWWUVDZ3cydC1WOGI4OE9yWjZXdnU0Qk5icVVReGhrZEpuYUdIenY1T3pN?oc=5",
-      "published": "2026-12-21T16:44:38",
-      "date": "2026-12-21"
-    },
-    {
-      "source": "BNN Bloomberg",
-      "title": "S&P/TSX composite up Monday morning, U.S. stock markets also rise - BNN Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQemNFMkQtTnMtRDNaa0R4LVJ4YXliLXVlTkZlczAxRFM4ZVA5ZkdON3U0VmIxZF9EdWRqZ3lnQ3VaeG9KcTBVSG5wZjBaQlNCLXVWVy16U2hsQjRCeW9BZ2xGYVBMdVhzU2psVEVyWUt1Q0hGcEh3N291T3F1bXZWYUZUbnJIcWZJTHJMZkJrWVVUY21TRU53NFNzZ0NnN0NpZVNaQ0Z6UVlpMWE5?oc=5",
-      "published": "2026-12-21T16:44:38",
+      "title": "U.S. Senate, House approve chips export-control legislation, send bill to Trump - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSjlwbGhmSy1RN1d1NHdtT2lGMF9XQUxxcXBXUVlkUHdjU19VSHdVNmptZ0J5cGxxZ0FtQ21kbFFvcHVLM1lsa3ZjU3BQRHVlYXNFczJXWjFuenpGMkZrdjRFXzQ1SS1OX3lJVlB5d2lyc0QwSFVkWXpjd1Q0eHNoSXczMTVrTkVsQ1FVZ1BjaE5tUWNnS1JPRXprSm1rRU9iZjNKNEtJdEhBa0tQNW4tRXJBZS04LTg?oc=5",
+      "published": "2026-12-21T16:45:39",
       "date": "2026-12-21"
     },
     {
@@ -356,16 +1224,16 @@
     },
     {
       "source": "CityNews",
-      "title": "U.S. lawsuit calls Trump's re-naming of Lake Ontario 'petty' - CityNews Edmonton",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMzNicVhEV2F6bHZrVlY5Q0dURFRZQ3pNdGFZZE1aYVVKZWRFbmRZQTFEUmVXam5mN3o0YVd0X0xyaVpjZHoyckxCVjVWWU1yeUZ3S3IwOHh1SGVIT3FadW92VXBpZG9naTBRd0oxZ2JyWFZITjhxVGJZUmtHdzFtNkdOVENSTnZRbG5ZT01iU3BoQVVTZ3EtX3hiNkxIUzFXYWM5Mlp3?oc=5",
-      "published": "2026-12-21T16:39:35",
+      "title": "U.S. lawsuit calls Trump's re-naming of Lake Ontario 'petty' - CityNews Winnipeg",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRmx3OGg3aHNNbjNZTGdvcEVFSlRhYWdNV0tzVm84Si1Cb1JIMGFoYVlfRHZQajVlTFBudTdlV2J4U05LRktuRXlPU3hwSzI1aVpJcGtqWV9CTzVIY1FrMjRWc3J5YmdHN2NoVldWOTRXUzM3bjNrTjdMdGVYZzFEWjhJRkpaVlJmN1FVeUlkR0gwajlLenRWVjd3Ti02Mk5HZXdMSlJB?oc=5",
+      "published": "2026-12-21T16:37:55",
       "date": "2026-12-21"
     },
     {
-      "source": "The Globe and Mail",
-      "title": "HPE vs. CSCO: Which AI Networking Stock Has an Edge Right Now? - The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNDBQVjdMekdHeERPYlk4c29ObjBNVTRxMVMtMHNoNXNfbnl6b0FudmxBSngtUnZ4S0tHNG81M19HTzRyd3YzSUYyeWZvY1g2SzdqdVc0Q0tMai1lNTdPYlZtVkRFMFNDWjNPOU5VX1JqZmlLRlhhTU9CNC1IYTgyUFJUVFgwTFNHNDFNQy1kWUY4NUVaV21rQzdpZGNJWEt2R0x0YjU2OFUtclRFQWVoSzRjZy1uR0FuOFJxN1I4Skhqa2RMWFV3SVRRaDV0NjFEai1qMW91QWZKckNX?oc=5",
-      "published": "2026-12-21T16:38:26",
+      "source": "CityNews",
+      "title": "Actor Lance Henriksen, known for 'Alien' and 'The Terminator,' dies at 86 - CityNews Winnipeg",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQV0dZTnd1UHY3eld6Sm1xSVBFRzMwTG9HdzRjTHBpelF5NlNLN05ZQnN3blhwU19vckJCNWJPenhSMnpzVGF1NGJnUTVva2FZbkN3S3FESlhvVEJra1llWm5PZW0zQkpoVmN5UEZQbXhWNWNlVGhKMnNqSW5kaDd5T1lBM25nM0E2bVdNbkctTHNLcGVHOFRRVlRZeHZjdmNjS3FMWk5tYTNPTVdCY3k2T3pJYlo?oc=5",
+      "published": "2026-12-21T16:37:55",
       "date": "2026-12-21"
     },
     {
@@ -373,13 +1241,6 @@
       "title": "CDIC apologizes for ill-timed warning on cyberattacks - CityNews Winnipeg",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVlFUaC1hSUppWGdzOUtqMWg2cXlqTkVrOThPU2JHSjJKM0FGb2ZCeXhSZks3eEtWUmlpVGVwSUtlTS1wUjNCY1VFTnhKWFhmZFRNblRqb1N1TllKWVEzN20wbjFrQ1hNVGJmV0VKU09zMGowbVdLM2ZyWHJLMHhmQVpkTEI3ZFlWdE44ekdmU0R2N3hteW1jeGNmQ2VUWk1pZ0E?oc=5",
       "published": "2026-12-21T16:37:55",
-      "date": "2026-12-21"
-    },
-    {
-      "source": "BNN Bloomberg",
-      "title": "Head of federal deposit insurer moves to reassure Canadians over cyber threats - BNN Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORXZ0RmRvMHZXd29BendIR0dwSkhDS2JMbWwzWnhNNDFoQmZ5ZVJfM0x4SUpTazRvWXhtcGJKaXVfYm54ZDBBenF2Vm1VWm9kTVplUWNTbGE1VFYyRld2QzFvbUNkODE2UzBYZXc5dGc4cDZNQjFkVWpDdzNlWWlyX2h1SXFqVktMbWNwVTYtbGlwaHNXek5MSV96VlU3SVJqdldJY0w0eml6SzFEQll3Q1BwUG5EamFSeEo4U1BsTUVFblpCaGdXT1YtelJaRkxTbG1GNFc0b3B5UkZnY2c?oc=5",
-      "published": "2026-12-21T16:36:40",
       "date": "2026-12-21"
     },
     {
@@ -404,17 +1265,10 @@
       "date": "2026-12-21"
     },
     {
-      "source": "CBC",
-      "title": "Provincial changes strip city of voting representative on London Hydro board - CBC",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5VSE8xNVZ2cnA1N0VoZmJEYzZMb2RKOWpNbEtYd1hSQkhwTTRPdXVSYWFScWZrOW1taFBGOFV5UGJGWlMwRXo5TmRnckVzNjZTUzVQUGJtZFJzY1UxOFZLbG9fbzJkOWN2ZXdFSnZCTFZDSkFfdEZpd0k5dw?oc=5",
-      "published": "2026-12-21T16:25:57",
-      "date": "2026-12-21"
-    },
-    {
       "source": "CityNews",
-      "title": "Reversing Trump's Jan. 1 tariffs on Canada among agenda for first 100 days: Schumer - CityNews Winnipeg",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdk11N25LaFU0RVMtMkRxanhqTjF0M2hMV1Zpc1RVanEzX3o0Z1hYMnNxNTZHVnRxN1JHTVVEeTd5VGhOR2Rac2lJNmNjZ082ZUZDNDJCTjVoWTVGV0xPNUNfdThXLWJFNHZfbF9COUFqc09wSGN4YVFsWk8zb3U5R2RtVm1NVml3aUsydk5CN0phMC1aNDZJc3NmcUFMYlFQRTNfempQazFINlJXekloaXlkZnpLakdJbnoxY1FscVFUUS1PS1E?oc=5",
-      "published": "2026-12-21T16:22:54",
+      "title": "CDIC apologizes for ill-timed warning on cyberattacks - CityNews Kitchener",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORXB3bmk1MlBQVnRFOHlkZjJSb3Zta1JXMmc3U0pOQjNwMmI4c3VzS25EYTd1UUw4NWxiX0RERUp6WXZMa2c0TU1xZnlrZjdWTEgwek1rODcwZURneWNSNVNRRTNlSlpOQ051VDlhZTNsX0NHNU4yREpUc3l4SHV3NUJiM2NkbEJla3g2NVllazhsLVRrVHdfS056Q0ZYZVpDUnpN?oc=5",
+      "published": "2026-12-21T16:28:00",
       "date": "2026-12-21"
     },
     {
@@ -460,20 +1314,6 @@
       "date": "2026-12-21"
     },
     {
-      "source": "Maclean's",
-      "title": "The Year Ahead 2027: Housing - Macleans.ca",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8wWFJxSjlRbzdFT3I3Z3dvd2J1Q0VUX3JMdlhOclRoVEJkY3ZENlBSUzVmYnl5R3hta3phVjRPb3BNZUVCNWFobmxCWTJCRDJZTjk1S2V5eURWY3FjdUF2S3ZWblNjRjBDQ1l1UW5fYW4?oc=5",
-      "published": "2026-12-21T16:11:20",
-      "date": "2026-12-21"
-    },
-    {
-      "source": "Maclean's",
-      "title": "The Year Ahead 2027: AI - Macleans.ca",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8tMlF3blQyRmJGTUJHczROTXI4OE1xSjljS1V0eHV1Q21xTGxLS0JBM1dNMWFwcS15dkFRdmxBZ2ptOWRNbExsS3NGcWltS3dDQ0Y0YzJhTEpDWDlwajJOcE4yNEZIdTMyVXc?oc=5",
-      "published": "2026-12-21T16:11:20",
-      "date": "2026-12-21"
-    },
-    {
       "source": "Global News",
       "title": "Four Seasons singer Frankie Valli dead at 92 - Global News",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTGhPVllTSE83Ykg2aFZ5T1ZSeXV2QVpHREZ1MHZXenVVYnRXZDM1SVBmN0o3VldNbWV1Z0gxQ2tTY3lib0lYckxZR3dDSTRpcGxSeGx1NW44VUZnTFJOMUlueTFqZWVVdDBhTFE0Z0MzY1R6WGZCMkNXMkV5c3k2T052M1FaZW81bGc?oc=5",
@@ -481,24 +1321,10 @@
       "date": "2026-12-21"
     },
     {
-      "source": "The Globe and Mail",
-      "title": "Will Okta's AI Agent Strategy Unlock a New Growth Opportunity? - The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSEVjOGRIaHl0eTR4azcxd3ppZFBoUlZNMG5EeTBHV3U4R3RPQjhrQWtVZElORjE5bTUzN2xOSVZYemU5QkEydUZEWlBuenR3VTNjZUlTem9mRW5MMllqVHhUcGtXaWRBcXR4T1c1LWx1Z3JkVmZ2ZHUyY1E1TEE3RHg3eldRZ3pMajNZajEzUDZ3YUFSR3B2Qi1IWUVZUEZRUjh3YXd3ZkVjVDYtLTMxVE9MVzhjbHBlWV9tSXFZZmtxdVliQ3I5MTR1Qk9obm5hVENvVE10OHFJTExQa2c?oc=5",
-      "published": "2026-12-21T16:06:12",
-      "date": "2026-12-21"
-    },
-    {
-      "source": "The Globe and Mail",
-      "title": "These 3 Stocks Could Be Bigger Winners Than Investors Expect - The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQaTBZMGdNVzRVS0ZmV09MUUtzQ3Nqa24zamN0dEREQWZlNkVVQ09neDA4UjdBNzBBcG5GR3p3SUV5S0xFeWFFbmVGYXpPZjRlNHZkUG9zYnVMdnZwUU5sWTdzeUY4SDRHbzJQdHBoaXV0ZkRSUlBBYUxDbjFwUnd3VVBKaVd3Z3llV3Zpb3BXMjU0c182NTY4UGNBZ3E1MmtYSVBwSDA2cndzX3o0YXl6WHlLX2dJNWZFcVJvRUNfcGtoZU5Nd1lROEhFOXFtSlkyQ095azh5dlIzaGJUUWc?oc=5",
-      "published": "2026-12-21T16:03:33",
-      "date": "2026-12-21"
-    },
-    {
       "source": "CTV News",
-      "title": "Ontario has a new top girl’s name after Olivia topped list for 16 consecutive years - CTV News",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdm5MRjR5OEJhYWNSRnBJcy0zNlNiSFAwdXdjR055dlpiMUg0cW9ZY2JzSXBYa25qWmhXN25kc2lNSllvSlI5YmF3UGdlenZlYjJ5LUZtOE1jQU1vMVh5NXg3SEcwNnQtS1IwUVZxWUFFRFFMV3JTNDJFRWYtY2xWYXZlQnpXcTBVY1FSODJnTHlKRkZoakpCQjVza3JyZw?oc=5",
-      "published": "2026-12-21T15:58:52",
+      "title": "Driver charged in fatal Bruce County crash - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPU3pUWU5PRzgzMVhKRHYySmNmYlZoemk1SnB3M3lMU1phQzZmTUlwa294WnZReHpLZzc3akxXbzVlOWoySFU2ZFVtOGV1c2RRUE01Qkp0S2JWck1RZTFVUVNBeUR0Y0VSelJwVVRJLWFlLWZHTkQtQUo0TmQ3cnNBYVFyVnNZaENT?oc=5",
+      "published": "2026-12-21T16:04:05",
       "date": "2026-12-21"
     },
     {
@@ -509,24 +1335,24 @@
       "date": "2026-12-21"
     },
     {
-      "source": "Global News",
-      "title": "BCAA shares winter driving tips - Global News",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5lYVl3SG8xUDU1YXFObTc1c3ZtN2tIbmx2OHpCcmFEU21XOXFTNzNhV05KOTgwR2Z1Z2VjczRWRE9taHpwTEdNV3Rqd19PcWJrWjRTVzlOVmRMZURjXzVtbjRPN2x0a014X3ZxZlFsZ3RaRDhGdF9zTQ?oc=5",
-      "published": "2026-12-21T15:40:29",
-      "date": "2026-12-21"
-    },
-    {
-      "source": "CTV News",
-      "title": "Major winter storm closes schools, disrupts power across Newfoundland and Labrador - CTV News",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVEZEcHc1cUVVejRGYzNUWmN6TTlTbDdUdHRxckl4UWNOVWZOZWpBajBzejYxUTZ5V2gzZXRkR1JuU2UyaFJHbWNScGQyRWRRQmY5MGpjaWRNQ3ptdW5CZllieEVmeHFGLTRUaDlCYjNkYkgxck9Vc1FrTlJrcUVibWRfb2dQQTg5b3FBc0pkU01IRkZkbDdlbWJnb3NvQWhPTm9BdFJFY2RYMjh1OUYwajBPRHNwWUFhc2JBUDhieGc4cFViX0w0cl9RT3d4UURaeHVjcl9mRWVrLVBLZGhB?oc=5",
-      "published": "2026-12-21T15:39:59",
+      "source": "The Globe and Mail",
+      "title": "These 3 Stocks Could Be Bigger Winners Than Investors Expect - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQaTBZMGdNVzRVS0ZmV09MUUtzQ3Nqa24zamN0dEREQWZlNkVVQ09neDA4UjdBNzBBcG5GR3p3SUV5S0xFeWFFbmVGYXpPZjRlNHZkUG9zYnVMdnZwUU5sWTdzeUY4SDRHbzJQdHBoaXV0ZkRSUlBBYUxDbjFwUnd3VVBKaVd3Z3llV3Zpb3BXMjU0c182NTY4UGNBZ3E1MmtYSVBwSDA2cndzX3o0YXl6WHlLX2dJNWZFcVJvRUNfcGtoZU5Nd1lROEhFOXFtSlkyQ095azh5dlIzaGJUUWc?oc=5",
+      "published": "2026-12-21T15:49:34",
       "date": "2026-12-21"
     },
     {
       "source": "The Globe and Mail",
-      "title": "Nvidia Stock Fell 50% in 10 Weeks. Here’s How Long It Could Take to Recover, According to History. - The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxONHFDZkM4OXZDU2phZHdQSGlDR0Z5bE9OcGtaS0dCQW5oRVhETDVPNEJlOW5zV0hJd0xXZGxVWDBGWDlrUkIzM1k5cDRuZU5GSHJsc1Z3amhWREZQWS10MFFBQ3Q1bDlMczBFTHp5UXRGc21rX19oMjhWVG14SDd2Z093M0lpWlhOQUE4Smc5WGczS1JvMDJZMmZWVkl1NTJtRWxNekV5U3U2bWZWZW9LckxudjkzMmtqUmNWMjhUUDJjU0tzVUswVUJLbjNvWlE4cmN4dUxSdm13bkRFN3pKUVBFZlp6aGJfMXExRXN0OHRQa19KTDNnd3MxSEV3Vkt3eDE2M3VtM3ZuQQ?oc=5",
-      "published": "2026-12-21T15:35:54",
+      "title": "Arista Networks Stock Just Had Its Best Week Since 2023. Time to Take Profits? - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQcV9jVTNlU0Q2YVRfNUMxVXk2VEFEaThraVl4dXRUUmdGSDVDcnQ0VmxyZlpmWXpDLUlKeXVmWUdyMXFxVFZLa0dwUkp1LTRDMjlxY1ZycVFLcFZVekFvaUJnQjU4MzBJUHVZTFpRQzdkcDZNZVB1b3pnMEl2bHJ2cEZTWWRWVmNhWHRzeGxKU1hpRjdLbDBqc3BUYlRzTnpNYnF0YXNfQzd2WXlJaUw0eWs0clBzMlY2V3QxM1RqT0JDbGFoRm03TVlmdE5WLXV3Unk5cEpycHJ0TmpHRlFrOWRPamlwSGlzYW43dGZTRF9fdG8?oc=5",
+      "published": "2026-12-21T15:45:13",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "Global News",
+      "title": "BCAA shares winter driving tips - Global News",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5lYVl3SG8xUDU1YXFObTc1c3ZtN2tIbmx2OHpCcmFEU21XOXFTNzNhV05KOTgwR2Z1Z2VjczRWRE9taHpwTEdNV3Rqd19PcWJrWjRTVzlOVmRMZURjXzVtbjRPN2x0a014X3ZxZlFsZ3RaRDhGdF9zTQ?oc=5",
+      "published": "2026-12-21T15:40:29",
       "date": "2026-12-21"
     },
     {
@@ -551,17 +1377,17 @@
       "date": "2026-12-21"
     },
     {
-      "source": "BNN Bloomberg",
-      "title": "Investment firm to acquire Krispy Kreme's Canadian operations, triple store locations - BNN Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcGdXZEV3VGN2TlJxclM3aEt3SThBNVNJLTFZbGg4UjkwdEZIYndtSkZ2MUp5UGI5NGt0Z01sUlNoaHF4c0VmakVMYWV3WVhseHFTbzViNmNNWldTRmFHUEJnM19aZUEwRnZOc0pnczRwQUxQSEJUby1wd1VmendmZGFLOEtUUkt0QjU4Nm05RVd5RjJwTGFqRHBZbmVDbWVRT2dvX3F5Sy1HZ2RhYzN3S29DY2RrbW1MRWhOSDB5WTFVb1VEc2JqT2RQYjlmckV5WTJLZHZMTW1FMVo1blE?oc=5",
-      "published": "2026-12-21T15:27:42",
+      "source": "The Globe and Mail",
+      "title": "TSX Unchanged to Begin Christmas Week - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWHpSUnVaTnE0NVkzTzdBM0NKdy1hVFl6Tkx0eVIzYXVUdldPTFZlTkZwNzBFTFVkMjV0Y2EzSFFpUUV6UVZUcU5OQ3JoQTlSMUFqNjJyNVYtZHRsYWZsS25nbDNEc3I5X0ZVNXV4YkhQNk56S3o2czZBNG9TYVRVZm5oS3JnQ3h5SnZZaXhVeWc4RFBBUm5QQ1otaDduUXcxbW5RNk5QalVJMnRLczVvUWw4cGRwZFFmOW5pVHJySQ?oc=5",
+      "published": "2026-12-21T15:25:35",
       "date": "2026-12-21"
     },
     {
-      "source": "CTV News",
-      "title": "CF Montreal signs defender Craig, goalkeeper Gazdov to contract extensions - CTV News",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdlhXajJLUDRCdElfZnY4N2F5SG9Oc3g4TkpVQXU4cG1LaE9KakNiNWh5U3VveVNsMUc5N2VFZmxzWkRtb0U4TU1zdmNUdE5Lb1VISUFQTmRCNjQ1M01CdHJWRUQ4ZWwtWW83ajlZay1palY4TTllQmZweW5xeVF2T2NESHh5RjZnZ0V5dmhlOS1kLXY0X3I1TGcya3ZpOXAyelhFclFUS3pTVkljVXk5RXV4dmxCUXNPR19GZzln?oc=5",
-      "published": "2026-12-21T15:25:49",
+      "source": "Global News",
+      "title": "Winter solstice: Unusually dark mornings on longest, darkest day that it’s ever been - Global News",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSU9JeGxtZHI2a0I5NVRzU3lMSXdwNkpNMGlQZFRxb0RVSS1iZXl2TXJCNmRScTZ1blpmVFZ0OENtMTc4T0ZOVkJLV0VUcXVZUV9keXVELV9OcDJidlJnS1VUb0gxY0Nnc2w2Nlhla0F5NlFybU1JQ0FRSHRqbFB4NDlDVjEwWExIeGUwbEhEYWNQQlVHRlRHaXowYUsyOGVvNTd1YXZTajAycUdQUFFDejZROEE5azhLc1JJ?oc=5",
+      "published": "2026-12-21T15:19:13",
       "date": "2026-12-21"
     },
     {
@@ -569,6 +1395,13 @@
       "title": "Global Player - Global News",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUmFhWkNiRm5fa3Q2TUt3ZDJCQ25vNGRDdGlhd0lWSDJ5dzM4WVhVT1ZMeHRRQjJlUS1mSGpwUXo0MFdjX0N2cU82R0VoSktuOFlvcjkwcTNyUVdNaUZJUDB5ekxVTzBYd2FWMnVUTlh4X1hZamlhdEthQ2M5R0NyajlRYTFOdDZmdjA3UlhCa0YxWmJRN1RNcUxOYjNvWmhSTFV5bHQ4ZmxrNkNCNmMxMDQ2ejE5Tzl4el9BYWtqcXZ0VjhmOXdQb01nVmJtdEY1bno3a0RidnJwZw?oc=5",
       "published": "2026-12-21T15:17:12",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "CTV News",
+      "title": "Man hospitalized, suspects at large in separate shootings in Surrey, B.C. - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNTc0UnNOQzNUanpNdnptazZ3emJsMlFyRXRJV0pXV0E2ZHBfT3lJa1l6ZzlNcHpaQ2RVRU9YOENqVTV1TmxXWktaQlV0dnJma0ZlZVA0UWJGVzJUVWE1WGs3RnI2TzhubFJuWlF1d2haVlZlU092YXNvbVdxM2pkUmZob2l1TlBMUzM2VGJIYmNBYTdtaUlfODl4ZnhEWGZOdlFFa0cwOA?oc=5",
+      "published": "2026-12-21T15:08:58",
       "date": "2026-12-21"
     },
     {
@@ -601,8 +1434,8 @@
     },
     {
       "source": "BNN Bloomberg",
-      "title": "Workers at 4 major airlines to hold day of action Monday - BNN Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTlU5MlJDNWpNWmlHYkM5VUpISktDV0FBMXdvbVZvV3h3YktOb1lkcmQxTmVtWkhFdENJd1FQUWxkU0JLRmVLckhOMHFQVDlmay0zSXJaQ0RMZE93TE9CTGZFU0VIdWdvMnJLSE5PTDFHTFJTTmRoLVpsUVU0YnBQNllBbk1sNTNaVEdzelA1X19PX2Y3SFZsODF5VklmSUlKWUJhNm5NY2w?oc=5",
+      "title": "Workers at 4 major airports hold day of action. Here’s what to expect. - BNN Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQXhoOE00LUw4ZmJ6cXhHR3otd2tKR0RweGtwMU9PY0VTQ0E2TFQtdHczdFBEN2tDR3dSaTgyZ042bk16blBLMFRTOVhRbnlValFlZ3Nac1YtMk5heXg2TGtyNW9fcnFCV0VzQkNmTGdMb29XTTYzU1VlR1h0MDJfWEhYZ1I3aVJLVVd3M19LVVJfM3hoMjZRbWFXWFJWaW9zQ3g1bXdkc3M?oc=5",
       "published": "2026-12-21T14:56:37",
       "date": "2026-12-21"
     },
@@ -611,13 +1444,6 @@
       "title": "Greenland’s PM feared capture by U.S. amid Trump’s annexation threat - Global News",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNb05RU1VoYVVzX2tSR1VOSWpqT1NDZkFEOVBuTjI0U1h2UVVGRUU4VFRqcmhWVkJld1JJUjNnVGdsb1RDUW1SR28zUm9WSHhFSm9NalZHSTVTa2JGaTMtSkNQV0FpLTJaVEVzVlFlN1kxXzJWUGlSbWloSERrd1dEaGNOenl5RUR6Vm9Dd0F3RXBxWjJIZGkwcnpmLWFVaUVlbnc?oc=5",
       "published": "2026-12-21T14:56:33",
-      "date": "2026-12-21"
-    },
-    {
-      "source": "CTV News",
-      "title": "Workers at 4 major airports hold day of action. Here’s what to expect. - CTV News",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMlQzTFZkamJhZTlMLW9nSTNtMVFRM0pUb0FuaTRzM241OWloUWJUblhlRDktQ0RXaW5WSUo5NFRUTHh1OWliLW1xbUdXT2RYT0V1ckI3cHBGQkY5aUFtdWtZdDg5WVI4SnZfeEdYbjdXMFFxRFRPbXFEekNfbXFNcWlSNjZfdzRQcXpaQW9pZUhPeG0xSGs4UzktMGdDV1B4YnZrSnlsenVKQQ?oc=5",
-      "published": "2026-12-21T14:54:21",
       "date": "2026-12-21"
     },
     {
@@ -635,13 +1461,6 @@
       "date": "2026-12-21"
     },
     {
-      "source": "Global News",
-      "title": "BC Ferries issue holiday travel advice - Global News",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcjA4S3FHVDVuSVZPVndWMHh5dGM4YktiQWVSWFdIdHcyOTBoRGpMOC1iaEhwb3NOU1lNbF93OWdkVjlYc25WTEF2VzFZLTBubi1nZFpjempUWDhtQ2xuWWtQNUNtdVgtYkNXUlR5SHFjMkF1VVJLU2JVdDF5NnZ5R1pn?oc=5",
-      "published": "2026-12-21T14:50:12",
-      "date": "2026-12-21"
-    },
-    {
       "source": "CTV News",
       "title": "Pope Leo XIV, lover of all things automotive, meets with F1 champion Kimi Antonelli at the Vatican - CTV News",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSXVuUllsYUVVaEkzTlZremN5QXpmVlNrdVNreXpIeTFnY1RYallOMzBtM1ZtZTdCYmVrdjVWWjIwQ2FaQVZIOE1WQmkyS21Dc0RMMTdXeXhCelBZZE80ckZ6ajRtQmRSSUloRk1RV0xmakxvRnN1QVpjX09WTkdxdmZzSHVsZnYybTQyY1ZCb0ZJQ2FCOEZUM21yczRfWXIzalpMdUR2N2NoZWFDUTlRaHpLd0h6eENvZUd5b2FEdW84UHdqcHp5VUcwTl9ZTTQ?oc=5",
@@ -651,8 +1470,15 @@
     {
       "source": "The Globe and Mail",
       "title": "Wall Street rises toward a 4th straight gain - The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQX2Exa0JVRjBjZVh5S1RFM3U2eUZKa25YSlFPcVdKam9ibWc0dVBoUmhtNE1acVZIYTdYMVJtc24xR29HRTJTYTZTYUZhY2ZVSG9Tb2lKbENRdGNURndMdVUtWF9GQkhERzVUWGVYdUtzc2pWVUJpVnVSZ1dYTVNxNk9VckRPTW9wa0s3dGVGZnB6SzZFSnE5QzFBbVJ6Z0lIOTNpNndCdWtOV2w2WnJLVDlfWkgyUTZsM0pvVXI0WUJ3RUlZWkVra0Jn?oc=5",
-      "published": "2026-12-21T14:43:23",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUkVrclZmdFZBeVdVeHRLVTNRcWsteHduSTg3dmc0aGdRbVl6cVMyNmxkSzlTSE5kRDFDbjNqclVqS3l1S2Rvakc4Y0piUU8yTU14ZmRyZHhmUV85cVVjcExOOGo5Q2VXdWlJVzFsN2hVRW4xY1BucTNTWThRVUp5RGRmWEs2QzRQQldZaTFKSGlrbkJOMmliU0hCT2dndjNZS1lZR3MzUzJ3WFRsUWpnMHU5UmVFWnJyTlpZMzI1SkhDTkpTUmcw?oc=5",
+      "published": "2026-12-21T14:41:33",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "CTV News",
+      "title": "Northwestern Ont. police say 15-year-old got drunk, stole vehicle - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeFRmelppRHV5c2ZwN24za3V5Qzd5WWJ3SWxRUm5JMEMwMnpNMFFyMVFDbWpyV0lVMDJmVnViaVppNG1hR0VKUGhoakY3c3FReXB1UUMyRHpyZmR5UUZidVp0V2JpT25NSVRDSWl0c19HUUFSVmxOdmJzQVc5a3k1YmNxdTI0cVlNY0ViaEZYSGhwNzBxUk5VN0lseklWZjJ1NlVCem5FUjRBTmVtOTNja3pR?oc=5",
+      "published": "2026-12-21T14:40:53",
       "date": "2026-12-21"
     },
     {
@@ -660,6 +1486,13 @@
       "title": "China’s Still Building Wind and Solar Despite Risk of Waste - Financial Post",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTjJLcWpyeW1Qd1QwaG14bTc5OXdQb1dTSTAzNlpqd0ZqRDZfRmY5Y2w3VkxvOGZsSzgyZlRlRGJ1OUdtdExKaGJMMC1pV29xWlNER0dTV2VmT0p4TFVBQ3pCeHplMUlBUjJnaG83bkhTVlZVM0U2aTFFeUFrbHh2dkVEYTd0TmtRZ09BRWRxSG5MMUx1cTc1Rk5zQTVVQkRwbGg2bnpNMA?oc=5",
       "published": "2026-12-21T14:37:39",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "CityNews",
+      "title": "'1-in 31 trillion odds': Calgary man wins lottery twice in 2026 - CityNews Calgary",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPM0ViOTlaNnVFM1B5TWtrWUpjdG0tMWtRcGtWaXFFMjFZQUplTEFVbE9KZGlpTldCRjFROWlCdEtlVEdMWENCbUFlcURYZlY3VW96dVFobVBqSWdYdDlrQzhnZExMOUdfdHZ3bTBPVDFGQWx3Y1RoWmc5MFNWUzRubm1ZaUlaZkY0andaOUtqVGlwODRzdEl0WnkxaVBDUno1aEFpQVpCYXNtZw?oc=5",
+      "published": "2026-12-21T14:37:00",
       "date": "2026-12-21"
     },
     {
@@ -674,13 +1507,6 @@
       "title": "Stock Market Today: Trump Demands Rate Cuts, but Fed Isn’t In the Mood - The Globe and Mail",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNZlBURmVzbVJ0aDkzV1o4djdxeF9abE0wWkotSUJyOGRwWW9hZllJMFM2WHhDbHRtV0hiVHlIWkU5aDVIQ0VHdlAyR2RkM2Q5Y1JrLTg3bWl5TWl0al83NjRDd1RzaEJGY2RLN3Y3bFlnZzZDSUpVV1Q2TEsyT05BcW02Tmc1dU1lVGN4QTJSdDg1TVhfVnF4VUtxelNsQXVCaFcxYnNOTm1aMXQ2bV8yelF5ZFJKWUd2TXhRSnNkZy10UXJpdXp1NF93TEtRNmExclhGQTlfLXAtbXVEcUJ0d2tSZnpEZw?oc=5",
       "published": "2026-12-21T14:25:26",
-      "date": "2026-12-21"
-    },
-    {
-      "source": "CTV News",
-      "title": "Manitoba's Kinew says work expected to start in 2027 on legislature bison statue - CTV News",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWXZ1Nl9lTlRjeWlvTGs5RWlzbXVhanE1MExzMzZpSG9pVmV0Wm1xT3lfNU1mcUZJV05MeWI1RXc1VjhodlhXS0p0MVN4WXA1UTF4Snl3UXQ3ekJiNF9vRmlFeG93dTkyOXAxQ0RjQ1E2RFFWX0lfSDZqY1dfRXpUX0Z2Z1JNdmJpTlNXUnJSUWZza05JLWtyMXl3SjdKOUlibUcwN2pyTWUxYzVuci1WY1NTWTFlVDBzZWZUUw?oc=5",
-      "published": "2026-12-21T14:18:05",
       "date": "2026-12-21"
     },
     {
@@ -702,13 +1528,6 @@
       "title": "Santa Claus makes visit at Global News - Global News",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQVBieHJxZ2lCQjB5VXBrZVpmMjhERnFHaVRzMHk0R0ZyZjZWMVphelh4Y1V4ZFJYTjU1aE96YTRfRVlGSWNEN2FtTUZyOE1FcXRCUDNNVGtJSTF2VkwwTU9IT0hvTTlzelRYRHNYRGE1eG1jRjljTFVjZDJubUcyTUt3?oc=5",
       "published": "2026-12-21T14:16:22",
-      "date": "2026-12-21"
-    },
-    {
-      "source": "National Post",
-      "title": "The end of Canada’s auto industry as we know it: Full Comment podcast - National Post",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMW9UOUJkTlNxWlJtR0ZUM2pJejlmbEZHTk96V3RmQm10aFhramI0S2dQc0VxVW9TYlExMXpDUHZJcVByblpoVHRDN2REb0VBUVRtcDRCdGxfLXdBbXhSdXlweERmTGRuU1BVYnJwVFdtOXNxLWFfZWtDVkRIdmdfX3dhOXFGM3c?oc=5",
-      "published": "2026-12-21T14:16:20",
       "date": "2026-12-21"
     },
     {
@@ -740,24 +1559,10 @@
       "date": "2026-12-21"
     },
     {
-      "source": "CityNews",
-      "title": "'1-in 31 trillion odds': Calgary man wins lottery twice in 2026 - CityNews Calgary",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPM0ViOTlaNnVFM1B5TWtrWUpjdG0tMWtRcGtWaXFFMjFZQUplTEFVbE9KZGlpTldCRjFROWlCdEtlVEdMWENCbUFlcURYZlY3VW96dVFobVBqSWdYdDlrQzhnZExMOUdfdHZ3bTBPVDFGQWx3Y1RoWmc5MFNWUzRubm1ZaUlaZkY0andaOUtqVGlwODRzdEl0WnkxaVBDUno1aEFpQVpCYXNtZw?oc=5",
-      "published": "2026-12-21T13:40:59",
-      "date": "2026-12-21"
-    },
-    {
       "source": "The Globe and Mail",
       "title": "Eco Wave Power Reports 17.3% Increase in Electricity Generation at Jaffa Port Following Technology Upgrades, Supporting Commercial-Scale Expansion - The Globe and Mail",
       "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxNdDlrV2R4ak9XM2QxWFRvSU04Z0ZTejN2amNTUUJpV2ppUGt5VEhYb1dwM0pyT011bDdHSTlJOEplQmpqS0Uwbl9HM0s5MUpMVFA5TktRS3MzRS1ycGRhVGlWSElRcFktaTVkZVZCVGRlbXJrX2tOd2tvN1hLb2RpbTRQem1zeHNpanhHWmk2Z0RPWWpYRWFoWG1jUHVGVTlHblY0UXVJdEF1SFVVb0tfUG9QVkVkTWpTVlJPaVFuaXlmVlRqeXJtUmNmYXFDYTFLdEg5UDZON2hYNFNlS3E0ekZLQ1QteXhSU0RMN2RKYzh4S0RSaGc2a3dibTR4aUw4WmZKUnRDdDJlajNjRHVEVm42R0djUHE5SWdabFB6YVVZUzRHNDUySU16ZVRXQUlfUVQzdVdQcmF6aHhJU3pTTmpfZDBFYU5r?oc=5",
       "published": "2026-12-21T13:38:33",
-      "date": "2026-12-21"
-    },
-    {
-      "source": "The Globe and Mail",
-      "title": "Amazon’s Retail Business Could Be Hiding a Much More Valuable Stock Story - The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQcmZOWXNxd2FvYWNVWVBid3JyTXZsU3dpSURvX1RMb1FpS3RTWTdwM0I0SDhEM0d6UGlrZW82VExYLWF5dER4cFEzeEZfOTdGYWNqOFF1UnlZeUREODlDajRoS3ZGcmJnTGNwbW43Ump4b3RfRGN5NW9pVFN6eEZGQmhkTGNJMVRZRGg0aHItQmRzUUxHaHA5NEpLZE1zN0YtcWZzTER5Ulk5eXRiZmhpWGNpYzUzQTR4MDZPT1dOamxyVXRyZGstT0pXUml4bFpiUXZ1YkhsVnRxdG9pRWh1T1dTMVBfenhGRWUzbV9B?oc=5",
-      "published": "2026-12-21T13:24:18",
       "date": "2026-12-21"
     },
     {
@@ -769,23 +1574,16 @@
     },
     {
       "source": "CTV News",
-      "title": "European investigators visit Serbia after explosives factory blasts kill 16 people - CTV News",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTGgwN09hUmhWS0pvS1FOQnNidkIzMjF0Q0VzQVRxZS01MU1qN1huUld6UDMwN0lDVHJTaWY0RTNZXzRyT2huX3RXRy1hYU9WSldxM0FKVGZHU3NsSlMxQkt3eXhVRzlOSFhYNTJrQlYyNXg3Nm82RVBGVlBINWNrSzZjUm12XzQ3bnhYeWktamlPOXdUQmZRMF8wWE5FeDk5MGxhaFFzRnNxVGlZYzM2bW16UnVXcVdsVW5iSg?oc=5",
-      "published": "2026-12-21T12:47:21",
+      "title": "Heavy snowfall headed to southwestern Manitoba - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPejFIanJrYkE3dzBtZnFTdk80c2lGYU9WaW1XZ3N4cGpMUHBWQzI4N3pSWS1EdFlSMHM2UzNiUUI0NzVVMXU3cWllNnJ5d1M4VmdsU0w0SERlZEthM09wdk5vd3ZsR1BrTXNLLXl4TDFvZlpNLWNSZTVqTFpiQjJ6M21uTXY4M2NnRGhVZ2hMcEw?oc=5",
+      "published": "2026-12-21T12:48:26",
       "date": "2026-12-21"
     },
     {
       "source": "CTV News",
-      "title": "EU talks on ‘Made in Europe’ rules and car CO2 targets collapse - CTV News",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZmw3cF8tNFcwX1g3T0x4bTlGSFlJNFZMbnV1QnpjOW1vUHMxdEtsVVh6aU5vbExmeVpkaGs5RWJfeFRIZkhEVHlEUWZBUFNJcVpIUjJEMHRmVFI1NEN3UFVoTkF2T1dhZnNhaGwtUFd3N1JjaFJkVm0wYXl1ZkNmWkw4QjE2X1Vrcl9VX29KNWNDbkw2Q2Q2OVEtb2h3SVBYcXlhUQ?oc=5",
-      "published": "2026-12-21T12:37:12",
-      "date": "2026-12-21"
-    },
-    {
-      "source": "BNN Bloomberg",
-      "title": "EU talks on ‘Made in Europe’ rules and car CO2 targets collapse - BNN Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUFVldFk0c2h0N2xScmZFYzJibWV4Z1V5NmlZSXJvVHlnN2JsOGRYbTFXN1Z2dGgxTWxuVnp5LWtuOWFFOEc1SjBMYVF6TVpHMHBEVE1tU09nNm5GYXk5VWVMSFJ0LVVfRVZ2VjNKTGIwNlRsX3VkWk9pSV9meXF4eDBfZVNhRFdOTWpud0U5cWdEYkVKcmpiVWhyeFN6Y1kyX3UyQjRzR1NzYkRlSXllQ2NvU2ZYRDlhV2ZENzhlcWppZw?oc=5",
-      "published": "2026-12-21T12:37:12",
+      "title": "Brantford Police investigate suspected swatting incident after false emergency call - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONUNrcDZibDZGSG0ya2xHU2xPTDVGOFlHQVRxdmJNdHk3a0hmMGtvNnJwSl85SXVrb0lENVRoQTZtNXZueTY4Wmhibkx0bEg4aW1CWXNjd19Fdk02Qk4tT0VKMEdpNENIWkRId053MExzSlBWV3FaWXNERUxsemhqRFlJTm5sNEdTaTkzY3Bwb1ZYVE9GLXptQjN5a0QxcGtyTm9DaXNqeHdvQ2JTdTFfcnhoR2VFSzBRUU9KdkRMaGNzS3M?oc=5",
+      "published": "2026-12-21T12:40:51",
       "date": "2026-12-21"
     },
     {
@@ -803,20 +1601,6 @@
       "date": "2026-12-21"
     },
     {
-      "source": "CTV News",
-      "title": "The Ursid meteor shower and cold moon offer one final celestial show of 2026 - CTV News",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRWJ2WVNydC1aU2I1RWtoTWxFTlJLR1VRSVl4UXJycGlfUDItZXVpdDdUTE1KV1FWd29aRExOVFZpSXlfdkxudzV4dVd1QTdJZEwtcTF2ODBCWlpjbnhFQ0hnaWZueUxVRmtBXzNGbGdfeWVBRGFjQ0xPdlJfbHV5TzBCSzVmaWlKVFJsd0pFMVBFcGljLWZqclYxekkweU9hUUZGcnlJZ2dkMk5tT3ZmeTFLd2lwblpp?oc=5",
-      "published": "2026-12-21T12:13:04",
-      "date": "2026-12-21"
-    },
-    {
-      "source": "CTV News",
-      "title": "Actor Lance Henriksen, star of 'Millennium' and 'Aliens,' dies at 86 - CTV News",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPazdKLUVvQnFybVpPZEJMMnhNR0tCQXNoalNJT2NTdTFtcTdCcHVIRW5ROFNoaE9jZU9Rc2J1d0hFMVlwVk42anJ2ZXhhRFBMMDFkWklPSmx4V291aWtaTDRHeUpHckw2Zk03dmc3VXQzRTFUbDVZLURYQVpKTUR2Q0lSNXFOZWxwQ0tRdnFmYlhiVnNBRnIyNWMxcnNMOXlXdXVUektDeVZZR0tv?oc=5",
-      "published": "2026-12-21T12:04:22",
-      "date": "2026-12-21"
-    },
-    {
       "source": "The Globe and Mail",
       "title": "U.S. Senate passes export-control legislation amid Nvidia concerns - The Globe and Mail",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVFlxMkJYV28zOUZzcTRidi0wM05nal9zYnRwckJPQU1ESWNUc2pac0NQbm9IMExtekowcDMzSnhGVjFvRF9GYTVPd0xCSTdOSVJ3OTI4Nl9Ga0VGamZQbTNtYkdBT3RGaTBOdUxoN2VWUGY1RkZYZTg2UnlXWVdFMm0tR1UwN2FYZVBFLV8tcG1pdW9xS2ZTYUE4czRTTXRBSWk3WEplbTZFY2ZuTDF0RzJpZFZWTk1jaVF2WkMwbmw2Q3ZQbGp4SmtfTHVrQzZtemsxU1JMSDJpM3hvX2c4ZUV3QQ?oc=5",
@@ -824,31 +1608,10 @@
       "date": "2026-12-21"
     },
     {
-      "source": "CTV News",
-      "title": "Renowned Egyptian singer Mohamed Mounir dies at 72 - CTV News",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTnVSemNiSkJUbmt1NFZfcHF5cng2Z1ZHMkJEdUV2cURydmtyNnptY2hDTWFFSlc1d1lzRXlReUtxRjVNV0JRbGIwa3ZqeWNWM3ZBSFZ2blE5ZEY3TUdnTjZhaDgwTjFNV1drYzlDdGdsS2x3NE04eU42SUU3WGhCbG5VZVh2RzNhSDFGay1va01VcmZXTVhTUnJlcjQ?oc=5",
-      "published": "2026-12-21T11:55:09",
-      "date": "2026-12-21"
-    },
-    {
       "source": "The Globe and Mail",
       "title": "China Isotope & Radiation Agrees CNGT Capital Increase Representing 20% of Enlarged Capital - The Globe and Mail",
       "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPTE05b0RkdnJvbU93dDg4OHFSSGxFVll1X3BpYUtRbWFqQUhEZ0ViVGluSnlvbXdfTV83VkNIQVJ0NFZZYjQ1Q25sQVByNnU3Zi1tQWtQY1dPallWbGZSYmprN0wwdk1OeUd0ejdSWW40anRZQjhJMzhCcWJEWGJmRk5QdHVYWjFLR1JPVXJYYl90OXZNa2phYnlTMUZlcFE1M2xjSDJUZ0ItV2ROSzNjZVJhR1dFRjZRUUZ3SGdrbTVmdUx2ZXRfODA1ZFJxZkwyX3gtNFFBTmZwVXZURWdTelptVXFVeFVuR2x6SUM0cEJRRzdxTDVLS1VuZG13Zw?oc=5",
       "published": "2026-12-21T11:51:19",
-      "date": "2026-12-21"
-    },
-    {
-      "source": "CTV News",
-      "title": "OpenAI says agents built a virtual world for a group ‘wedding,’ trained a ‘daughter’ - CTV News",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWEJKTW0yd2J4ZVozREktYzFPQmcwYTcyZEJ4ZUF0d0FVUUQ4SUI3dEU1MmhtUlZhNHA2em1PZ3Q3N3F4b0JfdHBMTzMwUXdvNGpzZ1FKRUZhd1ZwU3Z5S1pwdkV2a1psaXEzd0t5WEUzcXFIZGE4SHczem1QY0ZiZlZRaThiTWlBSEhmV3d0V05SU21NVGtaX2lRYk94b0trLVBvMVpuRU1XUlVrR0ZqY2o5MjRJZkFqYjVwWDU3YVJZeVE?oc=5",
-      "published": "2026-12-21T11:45:53",
-      "date": "2026-12-21"
-    },
-    {
-      "source": "BNN Bloomberg",
-      "title": "OpenAI says agents built a virtual world for a group ‘wedding,’ trained a ‘daughter’ - BNN Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQYW9lV19GRC16eUlhZ0Z3dDhrZW1hRkFfbFlJRjBBWkZKSjhwWGloZVY0ZnFDS3Y2ei1lQmJrajViSnpmbzdSQzNOYTZCekdldHNhYXpxZ1hFTVVweEF3WDhuR0pBaEZhZ2Y1VkhmTGpmNmJyTVZSeUZXWThzYXJ4S25objlTWU9iS0duLWI1Nk9La3AxVldJcEl3STFoLUhVUElWNF9IOTF0Nnc3TVJRcEhKdFlrMGp0UDBXWWRZM19FekMzeG9PVnIzbl9IcFdBTGw4bHVPczc0ZTA2aUdNbXgxRHdLbHhEWnFyRnBn?oc=5",
-      "published": "2026-12-21T11:45:53",
       "date": "2026-12-21"
     },
     {
@@ -860,16 +1623,16 @@
     },
     {
       "source": "CTV News",
-      "title": "Police kill polar bears, likely a mother and her cub, in Iceland - CTV News",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVlF1YVZIQ3piWEh1N0lJME1KQWZxdjk4d0tsRHRlYUNpMEFVTE9uOGtxa3hwZzJnZHNIOUZOUWRWRkNWV1hQUnFTeWlTU1JENUs3WGlLcl80QkhOZEQxQ3NWd05TMjF4S1QzcDMxSkVPUHpqSWc0MmFILUtPZG14UUxxSExwcW4tNk9Bd3E3T2x3LTc4LTZZS1NCQjZLZktVUUE?oc=5",
-      "published": "2026-12-21T11:35:39",
+      "title": "Germ-on-germ warfare is saving a man's leg from amputation - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRmYxWUtwQzVHN2ttaXA4ZF9DRV9yekRRRnpTdHg1Y2t2MmJCMjYzeFVkbjMxZUpQQWdtWmZnRFB3MXhCQVREM3lqRG42WnBzYUhmZXFrR3doX2Nha05OZGVMajBSNWZhcUE1WDBWaVFKNEpvUUhvZVdxZ0RJV1pHN2hfQkxiUmUyZGVacEc1WVRTLWNpeUhQQlVLMno?oc=5",
+      "published": "2026-12-21T11:30:07",
       "date": "2026-12-21"
     },
     {
       "source": "CBC",
-      "title": "Frankie Valli, swaggering Four Seasons frontman and falsetto vocalist, dead at 92 - CBC",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE15aC1FMjA0MjhxOGZvVTh0S1E1SmN5NDZYZ1JPV1p5NlBTQW5QUjVGTUdtRHFIMGpKRGNpSlZsbXpwaFZKUG90NXhENXNnYzhqVVMtNnBENkxZTWVmOFB6al96SmtpOFd0WGs0ekdONjViM0U?oc=5",
-      "published": "2026-12-21T11:34:30",
+      "title": "Police training behind loud bangs heard in parts of Vancouver, fire department says - CBC",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYnlaeUw0RThRYWs5aG5YZndCUHd1cTUyeDJDM0x2LTdJTy1yRm1ldUdlbHhFazYtX0hLemF0WFZKbUJqZFdQLVd1NVU5YVRzRjI3NWtvdnZuNmJyWnRKYS1zOWdHZ2VHelhQUUF6WllrandHTUFUSFk0WVhOb1Z1TFJwLTB3SDZOVjB6eXdXVnVFMEo1dUN3cGVlcHVwVXRqZ2hXSXI1ZHg?oc=5",
+      "published": "2026-12-21T11:23:24",
       "date": "2026-12-21"
     },
     {
@@ -877,27 +1640,6 @@
       "title": "World shares advance after U.S. stocks rallied to their best 3-day stretch since April 2025 - BNN Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNeDNZU3VfWmtHUllLUnFmTGNmUkdDQVRDRGNUVFFkLUcyNXY3X2xTb21FVFdWLVYwMEZ0akxCallpbmRTQXZQZjFrODB2dExQVnZIWjhaZEFsX0JILVpWNWluNC1rVzFzV3lVelpmVi1zb0lHRG9EWjVnOXRTbkY2WXpYRlJBSWZiN0dFRzM5UXJCOWhNWE1ubXBsUVZCTTRYWFpWS3RSYlpqMHpGeXZ5U1d2RV82bmxLNXN3SEY1dVM5UGprTHBINEh4SnpGbVBhUmtJ?oc=5",
       "published": "2026-12-21T11:08:04",
-      "date": "2026-12-21"
-    },
-    {
-      "source": "CTV News",
-      "title": "HSBC to absorb Hang Seng investment arm in first major post-buyout integration - CTV News",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa1kwNUxLZHVsN3lUb1JaUDYwZlJsUjNnRjhxZG9wLWdEMU02T05BRGg0X1NrbVhfQnQ4dEtxTG1fNmdYOEY3dmJSSnhhMFN5U1lDVlJiVWJLeEFSWHFpUkVPQS1YRTdiaGhBRjh3TWpSM05IcEdpUk9vN3RsQ0tURmM5NVhkaHIya3ZCZXpBR2hrc2d5Y1BUdTk2UmE5Wko3b1RoQ1J1MDA2LTJoRmFjSFZTS1UzNW5IRWxF?oc=5",
-      "published": "2026-12-21T11:00:41",
-      "date": "2026-12-21"
-    },
-    {
-      "source": "BNN Bloomberg",
-      "title": "HSBC to absorb Hang Seng investment arm in first major post-buyout integration - BNN Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUld2a0NqRENrTEh3VllzM01LdEZQWHRfYkFMT2I0LVpnakRDc1dxU196cWZDT1ZETzBWNmstTmppSGxXUGpJNW5OWTRfdUd6NDdIdTB1VWpNdzEyTU9YYmZLSEZXd255S2Q4ZzRIWEZhdlV1cXE1UW1GdGZnYktDUUVpdHpheTFHeDluV0tjZkdyT0ltQndLRndRRXZoUUg5UGdCSlo1T29mMnhlUS1wZDFTY3lRN3kzRVdZZVdWbkVkUFQ5XzlBR29fV1J6OUlhaXhMUWdsMA?oc=5",
-      "published": "2026-12-21T11:00:41",
-      "date": "2026-12-21"
-    },
-    {
-      "source": "Global News",
-      "title": "Tired of changing clocks? 3 in 5 Canadians agree in Ipsos poll - Global News",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQREtHcXJFR3ppejJ6dnd0QnBLV2Jsc0JUYlFYMERyS19OQThYc0RSblVybDhHaFlMaEUyRFdsWUtJYkNWMXpFaW5aa3JDUkQtTVh4LV9jYVJuZUtkU19uRjRiUDl3WDI5a291TTE1dlkzWm5kR3NseFJrQXpsNy04emx3?oc=5",
-      "published": "2026-12-21T11:00:23",
       "date": "2026-12-21"
     },
     {
@@ -915,27 +1657,6 @@
       "date": "2026-12-21"
     },
     {
-      "source": "CTV News",
-      "title": "Microsoft’s Nadella warns AI is making cyberattacks easier, urges cheaper defences - CTV News",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQY1dkYlVZc3FVT0dWbG9wOThDYWJvYnM3Z2lLWjhQME8yTU9JNVpJUmRBMURMZFMtLVdSRFRYbk04c3RVd25OamZncHZDM2JhRmZmUVdWcTUtLWhScTV5Tjc4Qm9PaUNLcXdNMnN2QlVNZ2I5aXpVWjBVYU1MX1MwS19GS3pMVTlXdWRoaUdFa0wydDJDclpYbTdTa0Z6alJEVVZBN1BxUUdyakRVLWNrSi1feTA4N2pkZXBzcTVB?oc=5",
-      "published": "2026-12-21T10:45:37",
-      "date": "2026-12-21"
-    },
-    {
-      "source": "BNN Bloomberg",
-      "title": "Microsoft’s Nadella warns AI is making cyberattacks easier, urges cheaper defences - BNN Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQYUxyS1RPSFIyblFFQ0ZwdUhjUWJ6bXFfQm9TdlZNVlM1NnBNWHVYNTFYb3YyV2xQVlZfMnhYbURya3RtWlcxYlRITzF2dnVpVUJMYjhWQ3UzdVFMNHRMbHE4UTZ4WkMydWVMNjVLczNJX2ZxbC1GNzhyaVJMUlg5MHBLWXdsa0ZBendGRmh2dVhELU1WRjhWX1N1UGJvUFhzQk9NVWR1djlGMnJHRjhQdC03QmVwbkx0cjZPa3hZeXRYSnp6aUo4VG9DcHJacUpCTm1lbVQ3TnZ1RmYxVVdxeEVrMDBpOEV1?oc=5",
-      "published": "2026-12-21T10:45:37",
-      "date": "2026-12-21"
-    },
-    {
-      "source": "CBC",
-      "title": "What's open and closed in Niagara for the holidays - CBC",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZmxnOWd1VmM5RGY3WU04UjNKMTdqdENvQUE5X3B1MTBhX1gtZ2p4NGxUNG54RFJBdVdiYmhYTnZUYkktdGdlaTRna2Z6YzBtSGJrcl9tcFNKTy1zUFZwOWN5ZmptbG9sdFoxVUtYa0RUVzR5a3V3bkpENVhPYmczZG1BRlA3NDhnbDNr?oc=5",
-      "published": "2026-12-21T10:31:21",
-      "date": "2026-12-21"
-    },
-    {
       "source": "The Globe and Mail",
       "title": "Prediction: This Will Be Taiwan Semiconductor's Stock Price at the End of 2027 - The Globe and Mail",
       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNenRGMm9XLUtuWC1tNlNtTlpSSFhhcVdYQi1WejlnaVB2ZmNHRXZFQ3BqV2dTSHhLUTRVZGM5OWJOYmFMR1Myck9XNWJObXFjcVl6MUtsTTFLbllNcWI5eTJUQlVQTzdISm4za0kzVXBSQ3BsWlFtMDVaSkV3YW5hbXNxZDFiOEtYdGVNWVNKeFllYy1pcHNyalFpY1U0WnZCeGxRX3J5TXpHLVBudW5wZlRaQ2hLRVhnR09mbXZZaFhkZkVwTTdETzJ3VHZSS18wSG0zSU56NlRiNWFjZnJlc3YwT3pTUjlRZkNrRmRncmhXQQ?oc=5",
@@ -944,16 +1665,9 @@
     },
     {
       "source": "CBC",
-      "title": "E-filing leads changes in the works for Nova Scotia courts - CBC",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRW92dHZMUGZiTy1FV1RXUEY5N09DTFI1dGgzamE5ZEs3bndHTUdRWEVwM245UmhOUFRtSmwwOGxQX3JlS0pZNXEzbDROSmdCNWdzVFVmcTlhRXZWVWltRUc3dGlsMHlYNFFlWUlVaFFzM1RVaXpndGk3d3pUVG5paWNYQ0lCdV8weWJpQVZBV3JlUHBwdGlyc1dkZ0RvTTkxa0dSaDlDNExmX25rYWtsZw?oc=5",
-      "published": "2026-12-21T10:04:11",
-      "date": "2026-12-21"
-    },
-    {
-      "source": "CBC",
       "title": "P.E.I.'s oyster industry gears up for more disease-resistant seed from the U.S. - CBC",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEM2pOM243Mnp1cWJ0djRrLV9kaVFIZDI5N09IQmh3SFNRZktVZ0wtVE9fcnJoeVB0ejNTekR4R3JlTmV5UWp3OS1vSS0yVmVqWDJWNFlVS2E2UQ?oc=5",
-      "published": "2026-12-21T10:00:00",
+      "published": "2026-12-21T10:02:39",
       "date": "2026-12-21"
     },
     {
@@ -971,38 +1685,10 @@
       "date": "2026-12-21"
     },
     {
-      "source": "CBC",
-      "title": "Expecting Canada's GDP rebound - CBC",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1EUkpzRF9TZzBhOGhkWHNaNTF3aW5fcTZ3Mkc3MURhM01OdGExbVdzX1lXenVPOVYtamRGdEgtcGNzb3E3QmV3MFF4S2JiR24xTnJKOWxxOEFjYmNzUlEydkdhNWFGblVNXzRPajI5ckNQbXFYUldtVFVLcw?oc=5",
-      "published": "2026-12-21T09:08:10",
-      "date": "2026-12-21"
-    },
-    {
-      "source": "CBC",
-      "title": "As Haiti's anti-gang push intensifies, residents see hope — but questions remain over long-term strategy - CBC",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ic1VGTnZqb2QyMk56WDN0UnJkWWdWbWFfNjRKVFVwbnE1bFZUcWpqM0NpTEpZR3poQmtqMDdOWXRzdGFPQ29YZGNUeVdtZU0zSGNXUkMxeFltRFV5UkF0dW5GQkxYMXFJbng5ME9mOHlyUk5oc1h6TnN3?oc=5",
-      "published": "2026-12-21T09:03:30",
-      "date": "2026-12-21"
-    },
-    {
       "source": "The Globe and Mail",
       "title": "E.SUN FHC Completes Share Exchange, Making E.SUN Securities Investment Trust Wholly Owned Subsidiary - The Globe and Mail",
       "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNZzVoeUVQSVRabFBFUTFMVkp3VjlNVHdPVHRZX0hUSzVsV2tUNzJQNjh0RWtVZDlYdlRwYi1tczE3a0pQZm8yU3FGbjNINHgzVWFKcS1xWHRzWVYtQWl3Y0ZGSnZyZldpSmxPc1IzanQ1MEhVUmhnNEVQTWg2LTNVbm9uYXpaX3JTSEtNZkpwTWthY1REdklXRGJ6M0E4b0NFd3ZhV1FyRWc0akNhV0JPNU1ZajhLT2trdXNqemV0YkRQRmptWTNVZV9SRXlRZUVxUDJxVnVieTN1elAyYlFkUWZic1FYWFI4ZjBJc3hoajR3SWZmV2RSQW51bXFkM2FYeEFjMFJQWUNYSkQw?oc=5",
       "published": "2026-12-21T07:03:56",
-      "date": "2026-12-21"
-    },
-    {
-      "source": "The Globe and Mail",
-      "title": "Guosheng Securities Sticks to Its Buy Rating for China Resources Power Holdings Co (CRPJF) - The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQRGpBWXVRODFjX1VDbk5jOTR1WFk3WGNZRkw5aTY4RFZvS2YzYjZuUDlXVHExZkxoOG9nWlhkQWlwZHJWQUFBMW9DYmd6X3p2S2dqRzNHbzVZM1A2dHZTQm80SWVqV2FnUUlybi13RjVORExVcGhaQ0YyVWp6QlJka1NVWEVxUGNaUmVNX3Qyd1UzeDBFZ1M4VnJ4SWFWRVhoaHhvVnMzcURyMHQzQ0hnVE1qWWdVemlkNF9EVDJPcjZWQkp3S0Y2M0l6Wl9uOXhZX1dZZ0ZScmNveEMzWXozM1dnekV6QjVSQy0teHhCTjZFUDZpWExFQzVZT09ndw?oc=5",
-      "published": "2026-12-21T05:34:14",
-      "date": "2026-12-21"
-    },
-    {
-      "source": "BNN Bloomberg",
-      "title": "PM Carney insists he has support for Bill C-39, despite ongoing controversy: Kapelos - BNN Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeU5Ld3U2Y3NENFhMT1Z1LVluejNWTmJkaTBJTlQ5TDNDcmpjNFFRYWpXdTctV2tJRmoydHdPUS0zN0JuVEZhR1FLMlExXzR6Q21SWTlWRDdDOThIb0VoR1JOeWZDcDFIRzBNYU5qbXAtSkR5c0pDY0lCTHlGekhfb0M2ZFgza28xNEVNdjlTTE94b0g2TG84YWh1MEN2NDJxRkprZjJ4ZlVwdEc1cVFCY2VGMm1uOVk2bFhfeDZBeFpBYmRqdWdobUotY1JSd3M?oc=5",
-      "published": "2026-12-21T04:46:37",
       "date": "2026-12-21"
     },
     {
@@ -1027,13 +1713,6 @@
       "date": "2026-12-21"
     },
     {
-      "source": "CTV News",
-      "title": "Jets frustrated over flat start, loss to Stars before 'flying' in desperate finish - CTV News",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPT0oxd0gyVjNuVDJ5TG5ZZTdycG5PTW5HRnBKYkRjQnlGQXdoN1dJbm9jWE1RT3ljOWYyYUpIcUxIRXZITkhTbl9qaDgyRnJ1Z2NCTEN6QXV5amxQZkRMaXdpQWhYVlZfaU1tbDNEZnB5Z3dnYktENGQxSVFnOGV0aHZsMWluU3A3X1ZzeTMzb2VNUlBfREdqMElVbDRsYTFNVVhzcHIzVE56QXNxODlNZG1ySTRaUHp1elJFTg?oc=5",
-      "published": "2026-12-21T03:45:00",
-      "date": "2026-12-21"
-    },
-    {
       "source": "CityNews",
       "title": "Premier promises to introduce legal barriers for bad actors on real estate market - CityNews Calgary",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONkxoZU5rRHQtRncxY2ZORFVwcXE3N1NUU0UtQURubHlkZl8wbVVMWjJfajdDQTNSVGZJVTNsSXZVY0tEWEVlX0EwTlFXOEg4NTBzYXBhMnlfeG1NZEtsaWh1WlhFaElZY196dWV3OUVHMDNZWGlPbC1jczRpQlRjOXYtOFdvQUtGQmN1OWdHODVzSi1ZY2ZPLWF4RHFMUVRnN2FBQnpXSElNcFY5cmxuNEdqNEg1UDZIcmJxREg3SWJqMzZGRXc?oc=5",
@@ -1048,17 +1727,10 @@
       "date": "2026-12-21"
     },
     {
-      "source": "Global News",
-      "title": "Challenges of obtaining PET scan imaging in B.C. - Global News",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObkNUUWNFSXZOenZBSzgxcXZlTU44Q1RWdjBsamNRUXpMaDMyWmtiYzloZnlMNnE2clhfZkM2clVxX1hqTmp4SkVheFBYVm1Xdm4talRUbDhHb00zbm5yaDRSdWg1YXZaRlZCZTh0dkVNeVJQaU1lTUszTHJCQnFPaHNXNU4xaXlEVjVBZQ?oc=5",
-      "published": "2026-12-21T02:09:48",
-      "date": "2026-12-21"
-    },
-    {
-      "source": "Global News",
-      "title": "Growing concerns about orcas in North Coast basin - Global News",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOa0dHT1lGR0NfZGV3MURaUFM4UXdKMk9nb2F5TDh3WVpweW1rUUZwZ0FPbDNmNVk5NkoxcmdVRlZxN1BkZzVpMjFGMDEwcHJRMUhPdjVqVXd5ZEF0dGRjSDVjWVp6ckVGSGNPY1U5Y1F2VnZob2p5SEI5bm83TTF2OVZpcmhNc1RwSklVamlJNkE?oc=5",
-      "published": "2026-12-21T01:54:29",
+      "source": "CTV News",
+      "title": "A ‘tough Christmas’ for workers at an Ontario ski resort. All 12 lifts sit idle. - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZDJWd04xWVp1S2pjRVlIanVLNzRfTjAtdXUtOV9CSmJUdm9WcUJGXzVJbDN1Ym5iNk9qbExYdUJIUHVSdnQtaFBJZjlGWjRXdnBFTVV0Q3lzbkJ1bWp1Yk9kV2VOeU5hUURRZ0Z1bXJldXpzNXhBSEFvVEF3a0FGaFpMQmt4eFJxNlFnazV3SEpXUXh0U3hpOHg3WERrSVhKZU40dHdwdl9jTHRNQ0J5WnNjdDZ5YUgyVkFDYUE1WTdnQ2pHVl9aeGhFT2w?oc=5",
+      "published": "2026-12-21T02:22:00",
       "date": "2026-12-21"
     },
     {
@@ -1066,20 +1738,6 @@
       "title": "Blue Glove Bandit warning - Global News",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1KTXVhTU5LMkpyZGdlLW9zWm4teUZrUWRtR1EyRGd4N3BJdTRHbFpQVHd1cXUzaWtFUEwxYUo4MlJQRVJ2YWk4Vk04Tkl5cnJpOWFoZUppS293QzhUZTlCSTJGR1JHbDlKS1pUbXhMSGs?oc=5",
       "published": "2026-12-21T01:49:42",
-      "date": "2026-12-21"
-    },
-    {
-      "source": "CBC",
-      "title": "Police training behind loud bangs heard in parts of Vancouver, fire department says - CBC",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYnlaeUw0RThRYWs5aG5YZndCUHd1cTUyeDJDM0x2LTdJTy1yRm1ldUdlbHhFazYtX0hLemF0WFZKbUJqZFdQLVd1NVU5YVRzRjI3NWtvdnZuNmJyWnRKYS1zOWdHZ2VHelhQUUF6WllrandHTUFUSFk0WVhOb1Z1TFJwLTB3SDZOVjB6eXdXVnVFMEo1dUN3cGVlcHVwVXRqZ2hXSXI1ZHg?oc=5",
-      "published": "2026-12-21T01:49:09",
-      "date": "2026-12-21"
-    },
-    {
-      "source": "Global News",
-      "title": "Canadian Doctors Orchestra’s inaugural concert - Global News",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU3pOLTcwNVA5MnV3VGdLbkRJRmhJMmVZTHZWdTFjZUVvMzdjNERPTk5TWWZVUklnc1E5bDgxSHJhbzVkaGV6OFR6RWx5ZnRENno2blNTMXloU0hEVXNXZDNWbE11SDRHV09ET21VTHo0UWlRTFNJcE1uQVZoUDBCNmtHZHNHTEpZbkRj?oc=5",
-      "published": "2026-12-21T01:40:04",
       "date": "2026-12-21"
     },
     {
@@ -1102,300 +1760,6 @@
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSTJ0YnMyRDhKWUtleno3X1MtVUdrYl9OMUhCNVhwRTdnby0wNURmZ3hQOUd5QU8xQjlaVTE1ZlFRelNsd3hwcDltTFhUMDFhR2lxbHRkOFA5YmV1d2hnTHFPTXBNTUN6bVhicENFc0Z1TUt1SHJkN2ZlS1pxbjBVVWM4b2RUUkVKb0lySEFrZw?oc=5",
       "published": "2026-12-21T01:24:00",
       "date": "2026-12-21"
-    },
-    {
-      "source": "Global News",
-      "title": "U.S. Senate’s landmark legislation brings sweeping changes to brand deals for college athletes - Global News",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOX3RTdDN5WkJ5Sno3U25fZHZFN3JicnlieFZ3ZV9ITWI2c3FkM2ctRV83ZXd6MmlOcnRDdUlZeUR4S19kcWxJTEJmOFlzR01lUmUxUXRLRS1RZFJvTTA4eEN6MnVLU2RMRUV4MkRsOUhEZGpXYTRsb01ncnZBRXRzXzBIMHRJMUdEX0JUQ0NXYnh1RklJUHI3UnhDTXNCenpmVUd6WksxdV9JeUEyX2M4RTdIa05Bc0J1b3RxblB2bHBIMHpLaGlVSTZB?oc=5",
-      "published": "2026-12-21T01:18:25",
-      "date": "2026-12-21"
-    },
-    {
-      "source": "CBC",
-      "title": "Jamie Benn scores twice as Stars blast past Jets 5-3 to split weekend set - CBC",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeDFldm81NFFkcXpQWnZ0VTFMblVHYV9JOEdVVUJOYlZILWFJdTIzZ2FTYUlaTFBrTTd0ZmtDb0VlN3ZRMDlBQVZjSXdTdkhrOGFHUW00RkpabFBLY1BqYWZYcWRQSHViSUYxRHZDNTlaQ3ZxNFdvQjRpMGxxeUExanZ5cVE3VXM?oc=5",
-      "published": "2026-12-21T01:14:55",
-      "date": "2026-12-21"
-    },
-    {
-      "source": "CBC",
-      "title": "Beloved 24/7 Chinese restaurant in Richmond, B.C., closing down after almost 30 years - CBC",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Ub1NaUmxtNUgyeUQwbDBvYjRLV01SQjNLNDBqaUNLX25rMjdCQjVqS0tmc25zbTNSaTZEUUhiZ1M3eW5tcVNneFJPbkQyUkZMM3lDdEVOTjQzUQ?oc=5",
-      "published": "2026-12-21T01:07:49",
-      "date": "2026-12-21"
-    },
-    {
-      "source": "Global News",
-      "title": "Summerland wildfire residents’ insurance claims - Global News",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVjJpUzlES3BKNVVrTW1uSlFSNnUtV21MTnhFZUpSS05zazRJN3VfdDFsUnRseXlLZkpFX1lsdGlXdWNEeVVVcnI4Mm1vbHJGYWNsbm11cDZNUDZfcjFvdXpGbjZDc3Z2Wm9zNFoxRGN5ZUl5V2NiZW9CVEJIbS10c3JxaGozcDdFZlBfXw?oc=5",
-      "published": "2026-12-21T01:02:52",
-      "date": "2026-12-21"
-    },
-    {
-      "source": "BNN Bloomberg",
-      "title": "Some Canadians stocking up on cash, others shrug at cyberattack warnings - BNN Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZjBFM0pxNGtkSl9WZU5ITXRRWXd3bXVvZ1ZMQnh2cUJMb1k0RXkxaGhtb3dBZHJ5YWlNclRZMnY5M1BZYlBiSlJYVW95NHNnZzY5VU1Tc1BTb1NmNTdEc2NEeGlnU3Q0czVHZEtZejBJUDViNDFhS0JFQWFSZ21jLTdMU3dOMVdUSkhtX041N2EzMlF3eU9QM0xWTUlRZXhWdUtkN0RSQ1NscUt6eUZLcUtEaUx6b2J6dURBeDlEN1RQYzBWc2c?oc=5",
-      "published": "2026-12-21T01:02:00",
-      "date": "2026-12-21"
-    },
-    {
-      "source": "Global News",
-      "title": "Food insecurity still felt by charities in crunch for holiday dinners - Global News",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNc2xLelE3X2xza2lGRUJ2QS12S1hGaU1lajNLM3lZR3VKbUtzZkQ4X0lucUNsTE1GT1JtYjFIYklnYnRnNWkzeU5LZkFnVERqWWFhTWdpNGxUaUo3MnVYUHFWci1xekJwWGtKOUVTT2gtd2MxSC03TWpPMDZHSVdWSkw2eFlhZUc2ZWNDdk4weG00TGx5TVhXTVU1OTlmc29wNFczblVWME83d1E?oc=5",
-      "published": "2026-12-21T00:28:45",
-      "date": "2026-12-21"
-    },
-    {
-      "source": "Global News",
-      "title": "16-year-old boy arrested in homicide investigation of Toronto musician - Global News",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNC1iMEtFYm5KNzFESElrR3dzWFZhRHJ0eXl4THZHSUt4cVhyU3gtSWw5czhfR0R0Wk80eXFlbHY5WG9mTDM0OTE5NFk5QWRnZ184UW83bjM3cE1wS3pEOWo5dkJDemlndlB0QmF6cTZFT2V5S01zZy1uVHlJNHlqSmVJQ0pVZVczbExVRjBYZGx6Z2IyNXlKVzJYbDlZRnE0X0VOdHJueXZpbkt2?oc=5",
-      "published": "2026-12-21T00:18:15",
-      "date": "2026-12-21"
-    },
-    {
-      "source": "Global News",
-      "title": "Trump administration taken to court over decision to rename Lake Ontario - Global News",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSlFzeEctZXd4b0hwV2NDb01BTnNFdHk5XzR1Z01xUEo2TUVUaFhsR29iN0txMTk5UWdjUlYwa1BlX0k3ZVFFaE1hS0xvSE9zakNxRFBDeGpsY01ZUGk1dVk4TVh3azBxWGpJVTlzUENmU1EzOWI4TS1aNUdLaV9tcF9WR0hFS2piTEpzVTVQR1AxNE5jcmdvUnNvYkhaMmJjUUtqa3N1YmxIbDZoTThF?oc=5",
-      "published": "2026-12-21T00:16:32",
-      "date": "2026-12-21"
-    },
-    {
-      "source": "Global News",
-      "title": "More questions are being raised about the Alberta cyber attack and why real data was in a testing system. - Global News",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMWdPRF9yWFlGaG9GblJLSTU3OGJMSElRay11LTFjbTRDM3dScG5OZGNsQzVzUllMWUV1c1VhdlBFZWF2Y3JtWlFwNXNOeVhfaFVyVjd2OFUxRnNlbXJHaHFQYWNqWEFXUm1mQ015ZFNzNld1cVdXNF9pNEVCNGJBQ3M4Q1luek15c002UUtKeHBWd3EtdHdSaG1YTm5JNjctSXpNbUppZ0oxNWxpaHFfQzRJY0VwWEU5MmM5eVpmX3pUbURRdkg0cUxjSFoyNG1kS3ppNEVsMGk5QQ?oc=5",
-      "published": "2026-12-21T00:15:50",
-      "date": "2026-12-21"
-    },
-    {
-      "source": "Global News",
-      "title": "Edmonton’s Hilltop Pub reopens after three years following indoor fire - Global News",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUFJWbFdHTVBhdk15SFdQRzU0SWRVOG9NbjlfSlVaSndESUotak5rQWNncnZQVE5NbGhyamJZOUhnSXVSRDh2dWt1TUVNZjBkb1hTWkRlUncyUDZmOXhBVkxRQ1NyYVhjWUxvZGRYSzl4RFpDal9ueW9Va3Rxa1ZaczhwckdZZ2ZsQy1JcW5HWlp0LVgzTlN6SktzRmJiMk1wcXE3NFI3RXZQWTg?oc=5",
-      "published": "2026-12-21T00:07:08",
-      "date": "2026-12-21"
-    },
-    {
-      "source": "Global News",
-      "title": "Experts warn of potential dangers with e-bike batteries ahead of the holidays - Global News",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMGVVZndVcmRCTENWYllYckNvUlFxR2cwV2x6Y2RfY3ptZkFPbXZialpvSm16N2o4NktVWjN5bW1sNGlaUkVpaV9XTHA2U0RRdW85bDZMeExkUnNidHJSQ2c1TGxUS0pBZmZYLXhnbmo3OGRZOTNJZlRjYThQcmNJNnVpTzFNOXZ6aDkxWGJEQlF2Y2FndGl6RUJiem9kNFd2RUJPaEFzYWFiSkJVZGxVa1ZSNlJDUQ?oc=5",
-      "published": "2026-12-21T00:05:04",
-      "date": "2026-12-21"
-    },
-    {
-      "source": "Global News",
-      "title": "Devastating fire in Saint-Henri leaves dozens homeless ahead of holidays - Global News",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTEFQNDNDVHp4YkVZVHZUWloxeHIzN0NWUlhKUVc1UnY5VThWdzNRSl80YjNTM1RHQnkzTmd4UWl4ZFBBblI2bkVGWFh1aV8yTjI2dWtVanBWc3pyV0tqZkNFUjIxaUF2NWRtMm4yWU44Q0V5cjRmWHBoOE5Yc3l5M3ZIbUpIejBvRmswM1B4TG1rUU9OdFVjUm1XaGhDTHA2ZGVmczhqRGFVai0ydlRZ?oc=5",
-      "published": "2026-12-21T00:01:50",
-      "date": "2026-12-21"
-    },
-    {
-      "source": "Global News",
-      "title": "Feds assure Canadians their money is safe after cyberattack warnings - Global News",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSEg1MHpzQU1CVDRxVWdMMVhvX3I4bC1JUWpRa1VLSmRjUGtlYTB6dWZwRmNHVWNVZmhCWmFURnVYMjZpRGRUcWh0MXdhUlRRdWlQUWJPUjFjamJtNS1CbmZMZTFLUVFtUXU0YVBxZjlLbS1MVVdRMzR3VzVfbXI5UzlxU2ZXNFc1SE1lZEFWSjBOcF9BVjRHeUQ4VG81U1Q2VnhhLV93cjRoUQ?oc=5",
-      "published": "2026-12-20T23:57:38",
-      "date": "2026-12-20"
-    },
-    {
-      "source": "CTV News",
-      "title": "WHO chief visits Ebola epicentre in eastern Congo as fighting disrupts efforts to contain Ebola - CTV News",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdC1aTlRBWjJFOTU0djlwR0w5dHVpRF9ESVAzM3pMQkNQY0kxb05xOUhEd1ROWjlubjN5Zmh6bWlSRVcxY0hVeTZrZnFYY2JEOTliUFhqRF9BWkhSUlhHTkRvSFpxTkVOMkV6X0N5andfVjZRcDVTNkI3NzRkMEI5U2JMMTlaeU9RR1MxOGYwandlenFRQVRfa2lzdFAtSWxtTUdaTXhTQlQwUDg3YXcwWlpWQ3V0c3dIdl9XaWttcVhrc1JwbF8tdWdmSklmYkU?oc=5",
-      "published": "2026-12-20T23:51:15",
-      "date": "2026-12-20"
-    },
-    {
-      "source": "National Post",
-      "title": "Matt Hartley - National Post",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5rUVVTLTRoY0xrTjRVTUNWMlVMdGhyM2JLTXlHcEViRzhNQ0toZEtnVk94M245Q1ItYlNzYjN1QkxSZFZySUJJNURiV3NtVFhkTl94Qmh2ejhjQnhtOUZLcXl3?oc=5",
-      "published": "2026-12-20T23:45:20",
-      "date": "2026-12-20"
-    },
-    {
-      "source": "CTV News",
-      "title": "2 seniors in hospital following North York crash - CTV News",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQzd1cTByVzlJc1lSUTVKSnktbWZVRVNxR0dGYzFLTEpHdV9RQVNKVnRRZF9xa1k2V2xFWFNBVjZ4YlhEZ0ZkM1hkeEd0Rm9kRUxqNGVKSC1Rcmo5SkJSZmZILXY3TTlRbG9ZRzFPMzBYQnVQX00tSlpwYkkybHkyM0Q3WlViWVJhUVVfbC1zV05MQQ?oc=5",
-      "published": "2026-12-20T23:24:46",
-      "date": "2026-12-20"
-    },
-    {
-      "source": "Global News",
-      "title": "Toronto shoppers race to secure last-minute Christmas gifts - Global News",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWkV6bUZSOWV5QXNwbkZXYTFoOG43YUtnanRxaXRoM2g2UU1xcWsxdXg5WHdUNmNGdksza2F6WkpJdnVEUjl1MlNmZTkyN19PU2pkQ0d6MkRfX2ZoLUE5RWluRFV6dUMyMzNxdVB0dVN6WnltSVNZVmlrSGpLSXlIQzN6Mnd4MUFYbk0wQVVHdVMybkY0WmNSeEJ1eDJTZw?oc=5",
-      "published": "2026-12-20T22:57:35",
-      "date": "2026-12-20"
-    },
-    {
-      "source": "Global News",
-      "title": "Global News at 6 Maritimes: Dec. 20 - Global News",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA4U3BXZFhjaVZLLXNPY2dMaWJESzEwRnU5TmtkLWJRb3BuUjlTb29xVzNoVGR0MmY5a0xQT3R2dHdQYzlKdm1CcjlLckdxNnQtUGhkbFZwR2pnUmlBeHJ1NEY1ZkZ5blRpbk4tZVpjekJnX0R5dE9jM1laV0VWUQ?oc=5",
-      "published": "2026-12-20T22:48:00",
-      "date": "2026-12-20"
-    },
-    {
-      "source": "Global News",
-      "title": "Military veteran facing civil trial after home seized in Manitoba - Global News",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTlJPRWpaTndXQmFwRVpWZkNOQVlmb2Zjejh2aGxaZnoxTHB1VEl0ZUFpc2RVV1BnZ2tWUDB6bGZxRDVDLW5nR2FsMGF1TUd6NnlYZXF3MVQzSVVJbWJDMzlISkQ4clVFelVUZUpyWHRfa3E0cW5ERndELWlsVWxWZ2Vxc0NMazJKbkYwRzEyZXdxOGFpMlFqWmRYRTNiSTh3VUFvcEd3?oc=5",
-      "published": "2026-12-20T22:46:34",
-      "date": "2026-12-20"
-    },
-    {
-      "source": "Global News",
-      "title": "Last Sunday Christmas shopping rush - Global News",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB2VkhpVkk1Nzc3cjMzdl9yc1UzT19DWjJvbkU5TWxfS2R6dzRwTHIwTGpucTJROFE0bWg5aFBoZ1c2TzZYX1F1SzhyWVhUM1A1YWJ0S1NxaXhFMFlUVTVkZFFUcjBDNEFpNjNBel9fRk1aS0RsN0JwX0RzLTNBQQ?oc=5",
-      "published": "2026-12-20T22:30:14",
-      "date": "2026-12-20"
-    },
-    {
-      "source": "CTV News",
-      "title": "Mississauga house catches fire, no injuries reported - CTV News",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQT0lMY282R1d1Z3Y2LXUzN1lwbmtlNlEtUG94MVFUM0hMZFgtaHNOc280WUZ1T0pJZUwtc2FlZ2VhVzF4SUl6UkxNWkk3SnZtTFdlLXEta0VFdnNXb0R2OElUTGJubzBsLU9xRF9qeW94T1k4NFlJMXY4Z3BCYy1Fd0tSZ3hEeDVOTnVDOXUzQklRZmJEaW52R2c4a2h6TDNDa1gzeA?oc=5",
-      "published": "2026-12-20T22:28:06",
-      "date": "2026-12-20"
-    },
-    {
-      "source": "La Presse",
-      "title": "https://www.lapresse.ca/sitemap-story-2026-10.xml - La Presse",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9LUUZfNTd3eDhIcnA5d2phU0pEMzBISjVsVjYzR1NPRXpPUUUzXzVJYVU4UUNseS1mcUtxLWJjMjJKNUlQajdBTXBBaHEzcjAzUWRyeUxra2NLaUpnZ3c?oc=5",
-      "published": "2026-12-20T22:25:07",
-      "date": "2026-12-20"
-    },
-    {
-      "source": "CTV News",
-      "title": "Tecumseh council approves electronic voting system - CTV News",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObjhXQWdRN1NNT0g1d0VsenJ2RmVnVmJsSXhzTEZLMVRqdm9wM1JER2dQSkJXMkpjZEVfQnJ1ZVQyT0xkbFZrbHIwazdmTjZnZzQ5M0g3VG5qZ3RCQTViM3hFNmUyU1YxclZ1bkpzOU1ENUdwVVRRMFlNLXUwU2RwWUdTd2o2bi1PZ0h6VWRwaGFCMS1G?oc=5",
-      "published": "2026-12-20T22:20:14",
-      "date": "2026-12-20"
-    },
-    {
-      "source": "CTV News",
-      "title": "The death toll in a coastal town in Ecuador battered by El Niño rains rises to 19 - CTV News",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMks1bG52M0hQY2xRYWZsaUZpU0F2ZXpocXIxWllFb21mOUtZSW1nZkR6ZkdwLTdrVGZWNGg1dkgxUTZCaXRyREdhNGc1M1J2TlQyZE1TX2JBdHNvM2Q2anNpekJFU1BnOVI5dzJfQ01ET2g3U3RHeXpZVERjY1gwdWJJWFdRMk84Nk9TTTg2eTNpdGFiNnVDRVctbEtnY0puOVNHdGlJbFZTRVo2enQtSmotVWVyZXE1aU1iclUzeVZnTlVQYTQ3RWVvUHA0d3FfcDNF?oc=5",
-      "published": "2026-12-20T22:12:55",
-      "date": "2026-12-20"
-    },
-    {
-      "source": "CityNews",
-      "title": "The death toll in a coastal town in Ecuador battered by El Niño rains rises to 19 - CityNews Halifax",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeGxvSFVwSm9nbVd2MExndl9BUlloU2pxQkZiN3Q0UWRHZ3RzQTI5a1M5NjB0RndDd2wwaVdtcWVqVmFKUndIS0JadzhiNXRUTk9xRlZUcEU3eV9xb2hfYmcwQVBGb1E3N2xDeFJpekFQcUpJWEhCTjNNbnNHZHdEZHAzdnp5dmp4SEpvc3V5bzlodEJ6U1E0X3BBclNsdVpQV2ZVbnB3RWhMNk1QRmJIZVBxV3RPT2cybG90clNn?oc=5",
-      "published": "2026-12-20T22:08:58",
-      "date": "2026-12-20"
-    },
-    {
-      "source": "CTV News",
-      "title": "Over 120 migrants from Myanmar, Bangladesh found on Thai island - CTV News",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVWxQQ3JTbGp3dFJ2WGpicTV4YTRjV1NxZjFkMG9KMEJxdF9TajF2bFVtZ2dDYmRUM0JVeENIcjBvWE90NUFvMFpIM2Z4YkhLUU85MGpwYWtjeDdjdHR1SkVnWEd0Z3pSLUN4MlN0cENzMHlVTnFlVE1qZDRFdWFTc3pEbTRSMUlwQnZ5eHlXa3dSbng3UkRDWWJQMlpKenY3N0E?oc=5",
-      "published": "2026-12-20T22:00:00",
-      "date": "2026-12-20"
-    },
-    {
-      "source": "Global News",
-      "title": "Northern Manitoba communities hope for cold weather, ice roads - Global News",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaE9PdVJfajFhS1hMbHczQ2Z6bzBFZ0x3alN1T3d3LU5PUktuTHZRYUlKZ2JLRkwxZUFjM1lwQ1FqV2tmOTdpdGdsTVc5WGZMRVp1TWFueUNTZHF4TVZteW5HSUVORG1FeEdZUGl4dmlEMXI0dUxPZUlJT3BQYVd2dlNsMnJRVTh3c1NMOXdvdEVvNnhYZE9oVlBRX0wxMXFq?oc=5",
-      "published": "2026-12-20T21:55:24",
-      "date": "2026-12-20"
-    },
-    {
-      "source": "CityNews",
-      "title": "Four Vermont EMT students deliver baby in stairwell - CityNews Edmonton",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObEIzb3o5MG1SN0JibVNGeE9NLU1JZXREem9STk4tZ3VUd2xsNDRTdkc2el84UXJyeU81WGRHbldzU3pzWVBJNkVPdGMwVF93VGxNUzNMWTZ6a3BpMjZSMXlaNDhuYzNVOWxWdjhhTXRRRmkxTHFwYmNRSHRTQjFfTUZuX1UtbXlCdnRGMGpoOElaMUdsVmRnS2kzeG04bmM?oc=5",
-      "published": "2026-12-20T21:35:00",
-      "date": "2026-12-20"
-    },
-    {
-      "source": "Global News",
-      "title": "Some Canadians ambivalent over Ottawa’s cybersecurity warnings - Global News",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOV29yUnpGVXRkVjlHZ1gzRXhnUllNeXNYRFJ5al9NNUk2SEY1QU1XTk9LOG90MlhVS0M0Q0ZTZnpub1pCSXVpMG1GR0lvdnk4VjY4T0NnVHJBa24wX2FjZEtjWXNSRHFBaGlONmVzQXZEVGVOZnYxQ1M3TmlfNmE2Mw?oc=5",
-      "published": "2026-12-20T21:28:45",
-      "date": "2026-12-20"
-    },
-    {
-      "source": "CTV News",
-      "title": "U.S. Congress rushes to tighten AI export controls in aftermath of Nvidia investigations - CTV News",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQ2tQVEFLVGsyM1pyc1VJN012M1lhMG9kLUt3WjJIdTAtNnBZc0REUi04MHhsV3NWdXBEbU1QTVBfaHoxRldKcTI1S2lyX0NyUnNDR2ZpOXFtLUFjZnMyVUlRVFRPQ3hOT19ldVJnM2J4NE1nV21PVnZlbGY3LWZrNXp1aVozZ0owOFBYRWg5VlpCajRSTGdrbkExSU5BZzYxb0I4NDBVeU5Sa3BhVTZKMk5TQ0VmWTRkX0UwazlUMXZadw?oc=5",
-      "published": "2026-12-20T21:18:56",
-      "date": "2026-12-20"
-    },
-    {
-      "source": "CTV News",
-      "title": "NYPD Commissioner targets recidivists in effort to reduce subway crime: ‘It’s maddening’ - CTV News",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUlVQVXMzbWxpaVZvZE5UVk1DeFRidEk5X1FkMDVKOEM2d3cxZGpHRmlPbEstX29mYkJJVWR1bnRlVnRmZzFRNTZkT1FpWU5JRFZNSThPYjIxNDRkYU9iNUV0ZUdWR29UV0lxSVphOEVZYVhLU21SRDdoQVV2UENURTlCSHE1WXF6Um8tbU95RElVY1NDQ2hxZWlEdUl1cHQzbXZSYi1vMThHby02RWVRYm9qbDFkQW1aOFNuUTBjUQ?oc=5",
-      "published": "2026-12-20T21:10:57",
-      "date": "2026-12-20"
-    },
-    {
-      "source": "The Globe and Mail",
-      "title": "Opinion: Can’t drive your Chinese EV into the U.S.? Domestic automakers may be cheering - The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcEtiNkctdkdTR29ZR25ReFkyN1IxT0JwR3NNc0ZVTXhnTnFSdFBqaVFQSFZ4Zzh3andQSldxS1ROQ29sWlhJZFhSZkhyRWc3R1p5S2VSY2NxRGt4RjRWeUhLNlc2eGhXeDJzeTE1VkJaSFUtTDFsdXpwZzJSbmJJZHA0UDBSTWVVSWc1alhoNzBYV1lGdTd1NVdkaUFCd1o2Uk4tZWpPTlhqaml3TF9qZWdCUkxkYnE4UzlhaDRNTGo?oc=5",
-      "published": "2026-12-20T21:00:00",
-      "date": "2026-12-20"
-    },
-    {
-      "source": "CBC",
-      "title": "The AIH Transcript For December 17, 2026 - CBC",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQX1lHYldqUDVRM0tjUFE2VnZjSU9nQTRWanA4S013QjlGZU90a3pfYW5KamRHOHhsWTZnV1ptcEFBN2lPeFZHb3BzRktNdTIwRlRSZ2xTUWdvZkRHbUUwZV9ka1N1bnh5OVR3WjdxNkt0ZVoyVE9zZ2tmM2NraEpiNG1OdDI5WVhkazlFSVBrYw?oc=5",
-      "published": "2026-12-20T20:55:26",
-      "date": "2026-12-20"
-    },
-    {
-      "source": "CityNews",
-      "title": "Four Vermont EMT students deliver baby in stairwell - CityNews Ottawa",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYU9FLUUtdERhSkM4QmZLWGd2aEFkTXJnYWZUR3RhNS1idHZ6MUVEYkc1QkgwY2xKck42MUQ5R3pmbE5pcXZiRVgtZUg5Z2J4dkpZaV9lUXJ2cGZ6eFFZeWszQVkzYzFoOE1nVVNwTUFQZFZJamlCRE1BZzdrX0h6Y3FXRFdOeFpMZk54b2NSOW82OFkwYVVWV0dCYUo?oc=5",
-      "published": "2026-12-20T20:35:00",
-      "date": "2026-12-20"
-    },
-    {
-      "source": "CityNews",
-      "title": "Four Vermont EMT students deliver baby in stairwell - CityNews Kitchener",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNHJuSTA5bGxGUzltSi1IUmdQMGE3TC01QmhxUmhad3E2QlBxMTlSQzF2eklidUVzUW1DWG9WRnM1SzNoMmY3Qkc2WTJNalk0cS10TXJnR0lvbWpuM1lINUdRWUxIVU9sVHJDam5lVVIwN1N0N1ZZQk9hb3NtdE5jc2c2Ti05M0s1MDNUak5EWG1SLWlPRGd6dkdiNzFpTkYz?oc=5",
-      "published": "2026-12-20T20:35:00",
-      "date": "2026-12-20"
-    },
-    {
-      "source": "CityNews",
-      "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations - CityNews Toronto",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSnBhRFEtNC1ad1FFU0FpMEU2U0twMXRMQk13dFI5ajF4Z1ZEdGctSXJSZm9RcWpaT0hGekd6cGNMOW1tT1hTZEsteFZqeUZVZ0R3NW8xYWFLZnhqbXNFeExicDFEV21naUN3UHNxWUprMDVuRFpNQjFKLXZwU0RZdnlxdDZuVWFTLW12TGxyRmo3UVNtTzhwMXhGQ0ZIZEpFRzNENHd2dU1ZRl9RTmhHcERmZ3ZlNE5pUm9Eb2FNS08?oc=5",
-      "published": "2026-12-20T19:54:00",
-      "date": "2026-12-20"
-    },
-    {
-      "source": "CTV News",
-      "title": "Chinatown’s Yangtze restaurant reopens Sunday after two-year closure - CTV News",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcFl6UHhqY3dBU3lCNzZoS3l2SFdDVFFBazQySndWQ0ktekh5V28wbVVCUEdZTGloUDRUMlBxTXNvSzV5dTNOZ0Rpak91RzBmMi1WQklCbHVVMmEwTzJlcm9NSGpxZXZfaFU0R1BMakxvUmd5YXotT0RJS3BIbFFDeHJrZC16emNVZ0RUZUtrSnRZMlZpQmt0bkVYb0FFMzhXU0Q5NlVCaEQ3UQ?oc=5",
-      "published": "2026-12-20T19:45:51",
-      "date": "2026-12-20"
-    },
-    {
-      "source": "National Post",
-      "title": "Derek H. Burney - National Post",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA4a2NKTDY5dFlJTnYtZmpZOVRhSWdNTkNhdGVYdXo2dzRBTVQzT1dmV1ZzU2czWWtzS2ZXWXZLb3dfeDdSanBmM2tBTThmT04wWGxEZ3F0STBObWJnZWtYNTRnYWk?oc=5",
-      "published": "2026-12-20T19:43:52",
-      "date": "2026-12-20"
-    },
-    {
-      "source": "Global News",
-      "title": "Cybersecurity expert on the rise of AI driven attacks | Watch News Videos Online - Global News",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVk5nWGdkeVRkU19GUERkUlg1cVFrMkFCb0pDZDRHT3ZhQ3VGdHZZd25lSU02YnVFTW9PMXMzZEw5M0lMMU1reS14ZTdlek4yWXE3bXM2Y3lXSFhKYWFDbnJyVnQ0QzZHUzFIcll6MDhfcVlmT2U3RXA2T1hjbVNmckw2bjdiMHBJRmY4UnpuTXMxVlhKMUE?oc=5",
-      "published": "2026-12-20T19:17:32",
-      "date": "2026-12-20"
-    },
-    {
-      "source": "BNN Bloomberg",
-      "title": "Deposit insurance doesn’t cover cyberattack losses: CDIC - BNN Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNY0hrV0RaUWJad3dkT0lfdTk4YnJVbnp1RUdGZS1BaF9adE50d192N3YtMzN4ZTVjSWk2UGVDOFdsdkNRM2VpelZfdFBROWFvLUQxRUVXZU90ZnJLTG1jV2JvNXhMbTJISnNwYTFLdXNodW1lYVNNMVRNRkFvMFltNFZNMjY1R0cxa1VxalAzUHNIeDZRaEhTYy1Ta3pyVnYwMVJRYmJYMGw?oc=5",
-      "published": "2026-12-20T19:16:05",
-      "date": "2026-12-20"
-    },
-    {
-      "source": "Financial Post",
-      "title": "Mark Carney - Page 90 - Financial Post",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5TR21WQmxZSUppMk4tVlNWZFdhWE5uaHlpU3hWQVlhUlhlQkM5V1BnaE1aSWRMQURiemtGRVVHby1XZG81aXFzVUVfN21MZG00eDNKSUF4Q2hSOWZ4ZnFN?oc=5",
-      "published": "2026-12-20T19:14:18",
-      "date": "2026-12-20"
-    },
-    {
-      "source": "CBC",
-      "title": "It’s beginning to look a lot like a white Christmas for southern Alberta: Environment Canada - CBC",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUDE4cHZhdmo3RmpOc1BsNzZROWxOOTZBMjExRU5rQ0RFVUI0RHhlOEg2eWdpQUJsX2J4TWZTVVE4bElOS0FnRVZLUlRtWm4xOGJPd2NjT0tSd1EwanNBeFI3Y0xwc2JycGp3Yk9oc0I0NElXNXNZX2ZwRi05dnhBd3ExT2VRdXNwT0FKY0FleXFUTUlkcG01VDFyd3BiNHA3ZjFz?oc=5",
-      "published": "2026-12-20T19:02:19",
-      "date": "2026-12-20"
     }
   ]
 }
